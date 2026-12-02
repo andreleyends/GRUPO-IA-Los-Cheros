@@ -1,0 +1,97 @@
+# =====================================================================
+# Fase 2 · Ingeniería de Datos  (CRISP-ML(Q))
+# Asistente RAG sobre normativa peruana
+# ---------------------------------------------------------------------
+# Corpus: 7 normas seleccionadas en la Fase 1 (criterios D1-D5).
+# Fuente única: Legalize.pe (crafter-research/legalize-pe).
+# Fecha de corte: 2026-12-01.
+# =====================================================================
+
+corpus:
+  source_repo: "https://github.com/crafter-research/legalize-pe"
+  raw_base_url: "https://raw.githubusercontent.com/crafter-research/legalize-pe/main/pe"
+  website: "https://legalize-pe.vercel.app/laws"
+  cutoff_date: "2026-12-01"
+  license: "Dominio público (D.Leg. 822, Art. 9); código MIT"
+  total_norms: 21244
+  total_national_fulltext: 11045
+
+# Normas N01-N07 tal como quedaron fijadas en la Fase 1.
+norms:
+  - id: N01
+    identifier: LEY-29733-2011
+    title: "Ley N.° 29733, Ley de Protección de Datos Personales"
+    short_title: "Ley 29733"
+    rank: ley
+    source_tier: lpderecho
+    publication_date: "2011-07-03"
+    file: LEY-29733-2011.md
+  - id: N02
+    identifier: DS-016-2024-JUS
+    title: "Reglamento de la Ley N.° 29733 (D.S. N.° 016-2024-JUS)"
+    short_title: "D.S. 016-2024-JUS"
+    rank: decreto_supremo
+    source_tier: lpderecho
+    publication_date: "2024-11-30"
+    file: DS-016-2024-JUS.md
+  - id: N03
+    identifier: LEY-30220-2014
+    title: "Ley N.° 30220, Ley Universitaria"
+    short_title: "Ley 30220"
+    rank: ley
+    source_tier: lpderecho
+    publication_date: "2014-07-09"
+    file: LEY-30220-2014.md
+  - id: N04
+    identifier: RESOLUCION-SUNEDU-006-2017-SUNEDU-CD
+    title: "Res. 006-2017-SUNEDU-CD, Reglamento de Supervisión"
+    short_title: "Res. 006-2017-SUNEDU/CD"
+    rank: resolucion_sunedu
+    source_tier: spij
+    publication_date: "2017-02-02"
+    file: RESOLUCION-SUNEDU-006-2017-SUNEDU-CD.md
+  - id: N05
+    identifier: LEY-28740-2006
+    title: "Ley N.° 28740, Ley del SINEACE"
+    short_title: "Ley 28740"
+    rank: ley
+    source_tier: spij
+    publication_date: "2006-05-23"
+    file: LEY-28740-2006.md
+  - id: N06
+    identifier: RESOLUCION-VARIAS-000030-2021-SINEACE-CDAH
+    title: "Res. 000030-2021-SINEACE/CDAH, Reglamento del Procedimiento Administrativo Sancionador"
+    short_title: "Res. 000030-2021-SINEACE/CDAH"
+    rank: resolucion
+    source_tier: spij
+    publication_date: "2021-10-24"
+    file: RESOLUCION-VARIAS-000030-2021-SINEACE-CDAH.md
+  - id: N07
+    identifier: DS-004-2019-JUS
+    title: "TUO de la Ley N.° 27444 (D.S. N.° 004-2019-JUS)"
+    short_title: "TUO Ley 27444"
+    rank: decreto_supremo
+    source_tier: lpderecho
+    publication_date: "2019-01-25"
+    file: DS-004-2019-JUS.md
+
+# Parámetros de fragmentación (el recuperador dense multilingual-e5 admite 512 tokens).
+chunking:
+  max_words: 300        # ~ 390-420 tokens en español; queda holgura bajo 512
+  overlap_words: 60     # solapamiento entre fragmentos de un mismo artículo
+  min_words: 8          # fragmentos por debajo de este umbral se descartan
+  max_group_chunks: 50  # si un grupo norma+capítulo excede este tamaño se subdivide
+
+# Parámetros del conjunto pregunta-respuesta (OE1).
+qa:
+  target_total: 1300        # en bruto; el objetivo es >= 1000 tras revisión
+  unanswerable_ratio: 0.12  # 10-15 % de preguntas sin respuesta (H3)
+  max_answer_words: 70
+  styles: ["literal", "paraphrased"]
+
+# Partición 70/15/15 por grupo de artículos (norma + capítulo), estratificada por norma.
+split:
+  train: 0.70
+  val: 0.15
+  test: 0.15
+  seed: 42

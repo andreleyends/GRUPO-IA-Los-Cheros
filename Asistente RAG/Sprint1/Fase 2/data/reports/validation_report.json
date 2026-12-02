@@ -1,0 +1,88 @@
+{
+  "overall": "pass",
+  "summary": {
+    "passed": 9,
+    "warn": 0,
+    "failed": 0,
+    "pending_manual": 2
+  },
+  "checks": [
+    {
+      "id": "C1",
+      "description": "Normas incluidas con fecha de corte",
+      "value": 7,
+      "target": "7",
+      "status": "pass"
+    },
+    {
+      "id": "C2",
+      "description": "Normas con URL de origen, fecha y SHA-256",
+      "value": "7/7",
+      "target": "100%",
+      "status": "pass"
+    },
+    {
+      "id": "C3",
+      "description": "Fragmentos con metadatos completos",
+      "value": "100.0%",
+      "target": "100%",
+      "status": "pass"
+    },
+    {
+      "id": "C4",
+      "description": "Pares pregunta-respuesta generados",
+      "value": 1620,
+      "target": ">= 1000",
+      "status": "pass"
+    },
+    {
+      "id": "C5",
+      "description": "Preguntas únicas",
+      "value": "1620/1620",
+      "target": "100%",
+      "status": "pass"
+    },
+    {
+      "id": "C6",
+      "description": "Pares respondibles enlazados a un fragmento existente",
+      "value": "1620/1620",
+      "target": "100%",
+      "status": "pass"
+    },
+    {
+      "id": "C7",
+      "description": "Fuga entre particiones (grupos y fragmentos compartidos)",
+      "value": "grupos=0, chunks=0",
+      "target": "0 y 0",
+      "status": "pass"
+    },
+    {
+      "id": "C8",
+      "description": "Particiones train/val/test no vacías",
+      "value": "ninguna",
+      "target": "ninguna",
+      "status": "pass"
+    },
+    {
+      "id": "C9",
+      "description": "Proporción de preguntas sin respuesta",
+      "value": "11.98%",
+      "target": "10% - 15%",
+      "status": "pass"
+    },
+    {
+      "id": "M1",
+      "description": "Artículos bien segmentados (muestreo 10/norma, revisión manual)",
+      "value": "plantilla generada: segmentation_review_sample.csv",
+      "target": ">= 95%",
+      "status": "pending"
+    },
+    {
+      "id": "M2",
+      "description": "Acuerdo entre revisores (kappa, 50 ítems)",
+      "value": "plantilla generada: kappa_review_50.csv",
+      "target": ">= 0.6",
+      "status": "pending"
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "elapsed_seconds": 1.57,
+  "norms": 7,
+  "articles": 713,
+  "chunks": 824,
+  "qa_total": 1620,
+  "qa_answerable": 1426,
+  "qa_unanswerable": 194,
+  "qa_styles": {
+    "literal": 713,
+    "paraphrased": 713
+  },
+  "split_totals": {
+    "train": {
+      "pairs": 1132,
+      "answerable": 996,
+      "unanswerable": 136,
+      "chunks": 565,
+      "groups": 55
+    },
+    "val": {
+      "pairs": 245,
+      "answerable": 216,
+      "unanswerable": 29,
+      "chunks": 140,
+      "groups": 26
+    },
+    "test": {
+      "pairs": 243,
+      "answerable": 214,
+      "unanswerable": 29,
+      "chunks": 119,
+      "groups": 27
+    }
+  },
+  "leakage_ok": true,
+  "validation_overall": "pass",
+  "eda": {
+    "corpus": {
+      "norms": 7,
+      "raw_chars": 813712,
+      "clean_chars": 736998,
+      "pct_removed": 9.43,
+      "notes_extracted": 10,
+      "articles": 713,
+      "chunks": 824,
+      "chunk_words": 116831,
+      "article_words": 110074
+    },
+    "article_length_words": {
+      "min": 12,
+      "median": 111.0,
+      "mean": 154.38,
+      "max": 2214
+    },
+    "chunk_length_words": {
+      "min": 12,
+      "median": 119.5,
+      "mean": 141.79,
+      "max": 326
+    },
+    "qa": {
+      "total": 1620,
+      "answerable": 1426,
+      "unanswerable": 194,
+      "pct_unanswerable": 11.98,
+      "by_style": {
+        "literal": 713,
+        "paraphrased": 713,
+        "in respuesta": 194
+      },
+      "by_split": {
+        "train": 1132,
+        "test": 243,
+        "val": 245
+      },
+      "by_norm": {
+        "N01": 82,
+        "N02": 302,
+        "N03": 290,
+        "N04": 58,
+        "N05": 68,
+        "N06": 76,
+        "N07": 550,
+        "sin_respuesta": 194
+      }
+    },
+    "leakage_check": {
+      "shared_groups": 0,
+      "shared_chunks": 0,
+      "ok": true
+    }
+  }
+}
