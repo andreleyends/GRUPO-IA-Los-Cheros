@@ -1,0 +1,20 @@
+# Fase 3 · Ingeniería del Modelo — dependencias
+# Base (BM25, métricas, umbral, pruebas): corren sin GPU
+numpy>=1.24
+pandas>=2.0
+pyyaml>=6.0
+matplotlib>=3.7
+pytest>=8.0
+
+# Recuperador denso y generadores (GPU recomendada: Colab T4, Kaggle o local con CUDA)
+torch>=2.1
+transformers>=4.44
+sentence-transformers>=3.0
+faiss-cpu>=1.7.4
+accelerate>=0.30
+bitsandbytes>=0.43      # cuantización 4 bits (requiere CUDA)
+peft>=0.11              # LoRA / QLoRA (opcional mínimo)
+
+# Demo y registro de experimentos
+gradio>=4.0
+mlflow>=2.12            # opcional (tracking.mlflow: true en la config)

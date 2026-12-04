@@ -1,0 +1,2 @@
+sistema,n,n_con_respuesta,n_sin_respuesta,rechazo_correcto,rechazo_indebido,con_cita,cita_correcta,latencia_total_p50_ms,latencia_total_p95_ms,latencia_generacion_p50_ms,tokens_prompt_media,vram_pico_mb,carga_modelo_s,dispositivo
+rag_qwen_lora,149,120,29,1.0000,0.0167,0.0000,0.0000,9981.7018,16936.1701,11537.2801,718.6779,2421.3823,14.9998,NVIDIA GeForce RTX 3060 Laptop GPU

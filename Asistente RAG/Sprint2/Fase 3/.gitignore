@@ -1,0 +1,7 @@
+# Artefactos pesados que se regeneran con los scripts
+indexes/
+models/
+mlruns/
+__pycache__/
+.pytest_cache/
+.venv/

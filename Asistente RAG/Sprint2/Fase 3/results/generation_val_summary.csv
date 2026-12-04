@@ -1,0 +1,5 @@
+sistema,n,n_con_respuesta,n_sin_respuesta,rechazo_correcto,rechazo_indebido,con_cita,cita_correcta,latencia_total_p50_ms,latencia_total_p95_ms,latencia_generacion_p50_ms,tokens_prompt_media,vram_pico_mb,carga_modelo_s,dispositivo
+B_bm25_extractivo,149,120,29,0.9310,0.0583,1.0000,0.8496,1.1908,1.7804,0.1035,0.0000,,,NVIDIA GeForce RTX 3060 Laptop GPU
+A_qwen,149,120,29,0.0000,0.0000,0.2167,0.1750,3645.6498,8892.3875,3645.6498,143.9195,1148.8052,9.2980,NVIDIA GeForce RTX 3060 Laptop GPU
+rag_qwen,149,120,29,1.0000,0.0167,0.9068,0.8136,8694.4631,22838.1309,10662.4189,718.6779,2415.3208,9.2980,NVIDIA GeForce RTX 3060 Laptop GPU
+rag_qwen_sin_rechazo,149,120,29,0.0000,0.0000,0.9000,0.8167,14738.7819,21296.8133,14727.2055,895.3826,2483.7466,9.2980,NVIDIA GeForce RTX 3060 Laptop GPU

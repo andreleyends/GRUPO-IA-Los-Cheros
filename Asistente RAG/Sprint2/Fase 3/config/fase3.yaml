@@ -1,0 +1,64 @@
+# =====================================================================
+# Fase 3 · Ingeniería del Modelo  (CRISP-ML(Q))
+# Asistente RAG sobre normativa peruana · Sprint 2 (30/11 – 05/12/2026)
+# ---------------------------------------------------------------------
+# Entrada: los productos de la Fase 2 (Sprint1/Fase 2/data/processed).
+# Regla: la configuración final se elige SOLO con el conjunto de validación.
+#        El conjunto de prueba queda congelado hasta la Fase 4 (Sprint 3).
+# =====================================================================
+
+paths:
+  fase2_dir: "../../Sprint1/Fase 2"            # relativo a esta carpeta (Fase 3)
+  chunks: "data/processed/chunks.jsonl"         # relativo a fase2_dir
+  splits_dir: "data/processed/splits"           # relativo a fase2_dir
+  results_dir: "results"                        # relativo a Fase 3
+  index_dir: "indexes"
+  models_dir: "models"
+
+seed: 42
+seeds_runs: [42, 123, 2026]   # 3 corridas cuando hay entrenamiento (LoRA)
+
+retrieval:
+  text_field: "contextual_text"   # incluye "Norma — Artículo N. Título" + texto
+  ks: [1, 3, 5, 10]
+  bm25:
+    k1: 1.5
+    b: 0.75
+  dense:
+    model: "intfloat/multilingual-e5-base"   # variante de costo: -small / -large
+    batch_size: 32
+    query_prefix: "query: "
+    passage_prefix: "passage: "
+  hybrid:
+    rrf_k: 60          # fusión por rango recíproco (Reciprocal Rank Fusion)
+    depth: 50
+
+generation:
+  refusal_text: "No encuentro esta información en las normas indexadas."
+  context_k: 3
+  max_new_tokens: 256
+  load_in_4bit: true
+  models:
+    qwen: "Qwen/Qwen2.5-1.5B-Instruct"
+    llama: "meta-llama/Llama-3.2-1B-Instruct"   # requiere aceptar la licencia en Hugging Face y un token
+
+experiments:
+  val_answerable_limit: 120     # preguntas con respuesta para la corrida de generación (todas las sin respuesta se incluyen)
+  retriever_for_rag: "dense"
+
+lora:
+  model: "qwen"
+  r: 8
+  alpha: 16
+  dropout: 0.05
+  target_modules: ["q_proj", "k_proj", "v_proj", "o_proj"]
+  lr: 0.0002
+  epochs: 2
+  grad_accum: 8
+  max_train_examples: 600
+  max_val_examples: 120
+  max_seq_len: 1024
+  eval_every_steps: 25
+
+tracking:
+  mlflow: false        # true para registrar también en MLflow (si está instalado)
