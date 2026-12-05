@@ -1,0 +1,5 @@
+# Fase 4 · además de ../../Sprint2/Fase 3/requirements.txt
+scipy>=1.10          # McNemar, Wilcoxon
+bert-score>=0.3.13   # BERTScore-F1
+sentencepiece        # tokenizador del modelo NLI (mDeBERTa)
+protobuf
