@@ -196,6 +196,49 @@ Fase 3 (`../Fase 5/results/demo_pruebas_colab.jsonl`):
   - P03 y P04: recupera el artículo, pero no lo cita.
 - **Sin recuperación (P14):** falla. Era lo esperado, porque muestra al modelo solo, sin fuentes.
 
+### 5.7 Vinculación con los ODS (criterios 3 y 10)
+
+La Fase 1 (sección 2.8) vinculó el proyecto con dos ODS:
+
+- **ODS 16**, meta 16.6 (instituciones eficaces, transparentes y que rinden cuentas) y meta 16.10 (acceso público a
+  la información).
+- **ODS 4**, meta 4.3 (acceso igualitario a una educación superior de calidad, incluida la universitaria).
+
+Como **indicador del proyecto** fijó el **porcentaje de respuestas con la cita correcta**. Su valor medido en el
+conjunto de prueba es:
+
+| Indicador ODS (prueba) | Sin recuperación (A) | **Sistema final (RAG + umbral)** |
+|---|---|---|
+| Respuestas con la cita correcta (sobre 214 preguntas con respuesta) | 30.8 % [24.8–36.9] | **73.4 % [67.3–79.4]** |
+| Preguntas fuera del corpus rechazadas en lugar de inventar una respuesta | 0 % | **100 %** (29 de 29) |
+
+**Aporte al ODS 16 (meta 16.10, acceso a la información):** el sistema acerca normas públicas a personas que no están
+familiarizadas con textos legales. Lo hace con tres elementos de transparencia:
+
+- cita el artículo en 3 de cada 4 respuestas, frente a menos de 1 de cada 3 del mismo modelo sin recuperación;
+- muestra siempre los fragmentos que usó, para que el usuario verifique la fuente;
+- responde "No encuentro esta información" en lugar de inventar, lo que evita una información falsa que parezca
+  oficial.
+
+**Aporte al ODS 4 (meta 4.3):** el corpus incluye las normas que regulan la universidad peruana (Ley Universitaria
+30220, Ley 28740 del SINEACE y las resoluciones de SUNEDU y SINEACE). Así, estudiantes y docentes pueden conocer sus
+derechos y deberes. En las preguntas de la Ley 30220 la cita correcta llega a 86.4 %.
+
+**Límites del aporte (visión holística):**
+
+- **Equidad entre normas.** La meta 4.3 habla de acceso *igualitario*, y el sistema no rinde igual con todas las
+  normas. La resolución del SINEACE, que regula la calidad universitaria, solo alcanza 8.3 % de cita correcta. La
+  Ley 28740 tiene 40 % de rechazos indebidos. Quien consulte justo esas normas recibe un servicio peor. Antes de un
+  uso real, hay que mejorar la recuperación en esas normas (sección 5.5, punto 4).
+- **Responsabilidad.** Una respuesta de cada cuatro no trae la cita correcta. Por eso el sistema **orienta y no
+  sustituye** la asesoría legal; la demo lo advierte en un aviso visible. Esto es coherente con la Recomendación
+  sobre la Ética de la IA de la UNESCO (2021), que pide supervisión humana y transparencia.
+- **Privacidad (Ley N.° 29733).** La demo no guarda las consultas y el corpus solo contiene normas públicas. Así,
+  el acceso a la información no se paga con datos personales del usuario.
+- **Sostenibilidad.** El sistema final corre en una GPU gratuita (T4, 2.4 GB de VRAM). El baseline BM25 extractivo
+  responde sin GPU y cita bien el 86.9 % con estas preguntas. Para una institución con pocos recursos sería una opción
+  de bajo costo, aunque sin la redacción adaptada a la pregunta.
+
 ## 6. Ensayo en validación (verificación del código, **no** son resultados finales)
 
 Antes de abrir la prueba, cada script se corrió con los datos de **validación** de la Fase 3
