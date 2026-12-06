@@ -1,0 +1,5 @@
+sistema,n,n_con_respuesta,n_sin_respuesta,rechazo_correcto,rechazo_indebido,con_cita,cita_correcta,latencia_total_p50_ms,latencia_total_p95_ms,latencia_generacion_p50_ms,tokens_prompt_media,vram_pico_mb,carga_modelo_s,dispositivo
+B_bm25_extractivo,243,214,29,0.8621,0.0140,1.0000,0.8815,3.0020,4.9052,0.2410,0.0000,,,Tesla T4
+A_qwen,243,214,29,0.0000,0.0000,0.3411,0.3084,3810.4670,10051.7335,3810.4670,145.8189,2227.8008,42.9956,Tesla T4
+rag_qwen,243,214,29,1.0000,0.0327,0.8744,0.7585,8279.8312,18412.8954,9349.0833,730.4609,2396.1733,42.9956,Tesla T4
+rag_qwen_sin_rechazo,243,214,29,0.0000,0.0000,0.9019,0.7804,12116.1435,18922.3187,12103.5645,842.1070,2429.1836,42.9956,Tesla T4

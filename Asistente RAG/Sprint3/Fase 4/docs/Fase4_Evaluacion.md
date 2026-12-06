@@ -91,8 +91,110 @@ Ensayo sin GPU (validación, solo BM25 y el extractivo):
 
 ## 5. Resultados en prueba
 
-> **Pendiente de la corrida en Colab.** Al terminar, copiar `results/` aquí y completar esta sección con
-> `results/report_test.md` (tablas y decisiones) y `results/error_analysis_test.md`.
+**Corrida oficial:** Colab con GPU Tesla T4, 05–06/12/2026, una sola corrida.
+
+- 243 preguntas × 4 sistemas = 972 respuestas, sin duplicados.
+- Métricas de calidad sobre las 214 preguntas con respuesta.
+
+Detalle completo en `results/report_test.md` y `results/error_analysis_test.md`; figuras en `results/figures/`.
+
+### 5.1 Comparación de sistemas (IC 95 % bootstrap)
+
+| Sistema | Rechazo correcto | Rechazo indebido | Cita correcta (global) | BERTScore-F1 | ROUGE-L | Fidelidad NLI* | Latencia p50 | VRAM pico |
+|---|---|---|---|---|---|---|---|---|
+| A · Qwen sin recuperación | 0 % | 0 % | 30.8 % [24.8–36.9] | 0.676 | 0.163 | 14.0 % | 3.8 s | 2.2 GB |
+| B · BM25 extractivo | 86.2 % [72.4–96.6] | 1.4 % | **86.9 %** [82.2–91.1] | **0.885** | **0.716** | 31.0 % | **3 ms** | — (CPU) |
+| **RAG Qwen + umbral (final)** | **100 %** | 3.3 % [1.4–5.6] | 73.4 % [67.3–79.4] | 0.791 | 0.493 | **44.6 %** | 8.3 s | 2.3 GB |
+| RAG Qwen sin rechazo | 0 % | 0 % | 78.0 % [72.4–83.6] | 0.771 | 0.437 | 40.5 % | 12.1 s | 2.4 GB |
+
+\* La fidelidad NLI subestima: ver la sección 7, punto 3. Sirve para comparar sistemas, no como valor absoluto.
+
+### 5.2 Hipótesis (α = 0.05)
+
+| Hipótesis | Decisión | Evidencia principal |
+|---|---|---|
+| **H1** RAG > mismo generador sin recuperación | **Se acepta** | BERTScore +0.116 [0.104, 0.128], p = 7·10⁻³³; fidelidad +30.6 pp [24.6, 36.7], p = 4·10⁻¹⁵; cita correcta +42.5 pp [34.1, 50.5], McNemar p = 1·10⁻¹⁹ |
+| **H2** Denso > BM25 en parafraseadas, empate en literales | **No se acepta** | BM25 gana en **ambos** subconjuntos. Parafraseadas: recall@5 96.3 % frente a 84.1 % (p = 0.001). Literales: 95.3 % frente a 83.2 % (p = 0.002) |
+| **H3** El umbral reduce las alucinaciones | **Se acepta** | Alucinación en preguntas sin respuesta: 100 % → 0 % (29/29 discordantes, p = 4·10⁻⁹). Costo: rechazo indebido 0 % → 3.3 % (7/214, p = 0.016) |
+
+### 5.3 Recuperación (214 preguntas con respuesta)
+
+| Recuperador | recall@1 | recall@3 | recall@5 | MRR | Rechazo correcto / indebido con τ de validación | Indexación (T4) |
+|---|---|---|---|---|---|---|
+| BM25 | 0.883 | 0.953 | 0.958 | 0.918 | 86.2 % / 1.4 % | 0.2 s |
+| Denso e5-base (final) | 0.715 | 0.799 | 0.836 | 0.769 | **100 % / 3.3 %** | 54.6 s |
+| Híbrido RRF | 0.804 | 0.869 | 0.902 | 0.847 | 89.7 % / 17.3 % | — |
+
+El τ calibrado en validación se **transfiere bien** a prueba:
+
+- En validación, el denso rechazaba 100 % / 1.9 %; en prueba, 100 % / 3.3 %.
+- El híbrido sigue siendo el peor para rechazar. Esto confirma la elección del denso por el rechazo y no por el
+  recall.
+
+### 5.4 Análisis de errores del sistema final (`results/error_analysis_test.md`)
+
+| Categoría | n | % de 243 |
+|---|---|---|
+| Correcta (recupera la fuente y la cita bien) | 141 | 58.0 % |
+| Rechazo correcto | 29 | 11.9 % |
+| Falla de recuperación (no trae el artículo y no lo cita) | 23 | 9.5 % |
+| Sin cita | 22 | 9.1 % |
+| Cita copiada de la pregunta (no recuperó la fuente, pero la pregunta trae el número) | 16 | 6.6 % |
+| Rechazo indebido por el umbral | 7 | 2.9 % |
+| Cita incorrecta | 5 | 2.1 % |
+
+**Matriz de confusión del rechazo:**
+
+| | Rechazó | Respondió |
+|---|---|---|
+| Con respuesta | 7 | 207 |
+| Sin respuesta | 29 | 0 |
+
+- Precisión del rechazo: 29/36 = 80.6 %.
+- Sensibilidad del rechazo: 29/29 = 100 %.
+
+**Sesgo por norma:** el rendimiento no es uniforme.
+
+- **Res. 000030-2021-SINEACE/CDAH: 8.3 % de cita correcta** (1 de 12). El recuperador denso devuelve siempre sus
+  artículos 1, 4 y 5 en lugar de los artículos 20–24 que se preguntan, y el modelo termina citando "Artículo 2".
+  Esto se revisó a mano: es un error real, no del verificador de citas.
+- **Ley 28740:** 40 % de rechazo indebido (4 de 10).
+- **TUO Ley 27444 y Ley 30220:** 82–86 %.
+
+Las normas con menos fragmentos y con artículos de redacción parecida salen perjudicadas. Muestras pequeñas: n = 8–14.
+
+**Literal frente a "parafraseada":** 72.9 % frente a 73.8 % de cita correcta. No hay diferencia, porque las dos
+formas de pregunta llevan el número del artículo (ver la sección 7, punto 1).
+
+### 5.5 Lectura de los resultados (criterio 10)
+
+1. **La recuperación es lo que más aporta.** Con el mismo modelo, recuperar sube la cita correcta de 30.8 % a 73.4 %
+   y la fidelidad de 14 % a 45 %. Sin recuperación, Qwen solo acierta cuando repite el artículo que trae la pregunta.
+2. **El umbral elimina las alucinaciones en preguntas fuera del corpus**, a un costo pequeño pero significativo:
+   7 preguntas válidas rechazadas, 4 de ellas de la Ley 28740. Es el compromiso esperado para un asistente legal:
+   es preferible "no sé" a inventar un artículo.
+3. **Hallazgo honesto: el baseline B (BM25 extractivo) supera al RAG** en cita correcta (86.9 % frente a 73.4 %),
+   BERTScore y ROUGE. Además responde en 3 ms y sin GPU. Hay dos razones:
+   - BM25 recupera mejor con estas preguntas (H2).
+   - La referencia es el inicio del artículo, que es justo lo que B copia.
+
+   El RAG tiene mayor fidelidad (45 % frente a 31 %) y rechaza mejor (100 % frente a 86 %). Además, redacta la
+   respuesta para la pregunta, cosa que B no hace. Con preguntas reales, sin el número de artículo, la ventaja de BM25
+   debería reducirse (Fase 3, sección 5), pero este conjunto no permite comprobarlo.
+4. **H2 no se acepta y no se puede generalizar**: es la consecuencia directa de las preguntas de plantilla. La
+   mejora inmediata sería un recuperador **híbrido para buscar + el umbral del denso para rechazar**, o volver a
+   generar las preguntas sin el número de artículo. Queda como trabajo futuro.
+
+### 5.6 Demo desplegada (Fase 5)
+
+Las 14 pruebas de humo contra la demo publicada desde Colab dieron **9/14 correctas**, el mismo resultado que en la
+Fase 3 (`../Fase 5/results/demo_pruebas_colab.jsonl`):
+
+- **Fuera del corpus:** rechaza las 3 preguntas, en menos de 0.2 s.
+- **Naturales:** acierta 5 de 9. Las 4 fallas se reparten así:
+  - P06 y P09: no recupera el artículo esperado;
+  - P03 y P04: recupera el artículo, pero no lo cita.
+- **Sin recuperación (P14):** falla. Era lo esperado, porque muestra al modelo solo, sin fuentes.
 
 ## 6. Ensayo en validación (verificación del código, **no** son resultados finales)
 
@@ -121,7 +223,12 @@ Antes de abrir la prueba, cada script se corrió con los datos de **validación*
 2. **Un solo generador:** Llama 3.2 1B no se evaluó por falta de `HF_TOKEN`. Si se consigue, se agrega
    `rag_llama` en la celda 2 del notebook.
 3. **Las métricas automáticas son aproximaciones:** BERTScore y ROUGE premian parecerse a la referencia (el inicio del
-   artículo), no responder bien. El juez NLI también se equivoca, sobre todo con oraciones largas truncadas a 512
-   tokens. Se recomienda una revisión manual de 50 respuestas para validar el juez.
+   artículo), no responder bien.
+   - **El juez NLI subestima mucho la fidelidad:** en 186 respuestas de B que copian literalmente el artículo
+     correcto, solo marcó como respaldado el 34 %, cuando debería acercarse al 100 %.
+   - Por eso la fidelidad se usa para **comparar** sistemas con el mismo juez (H1), no como porcentaje absoluto.
+     H1 no depende solo de ella: BERTScore y la cita correcta también la sostienen.
+   - Para corregirlo, conviene una revisión manual de 50 respuestas, en la línea de `kappa_review_50.csv` de la
+     Fase 2.
 4. **El corpus tiene fecha de corte (01/12/2026)** y la respuesta puede quedar desactualizada si una norma cambia.
    Eso se trata en la Fase 6 (monitoreo).

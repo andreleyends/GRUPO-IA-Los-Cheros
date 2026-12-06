@@ -52,13 +52,17 @@ Para publicarlo:
 
 ## 2. Requerimientos computacionales del despliegue (criterio 8)
 
-| Recurso | Medido / esperado | Fuente |
+Medido en prueba con una Tesla T4 de Colab; entre paréntesis, la RTX 3060 de la Fase 3.
+
+| Recurso | Medido | Fuente |
 |---|---|---|
-| VRAM pico (Qwen 4 bits + e5) | ≈ 2.4 GB | Fase 3: RTX 3060. En prueba: `generation_test_meta.json` |
-| Latencia de recuperación | ≈ 10–15 ms por consulta | `retrieval_test.csv` |
-| Latencia de generación (GPU) | p50 ≈ 8.7 s, p95 ≈ 23 s | Fase 3. En prueba: `summary_test.csv` |
-| Indexación del corpus (e5-base) | ≈ 18 s en GPU, una sola vez (queda en caché en `indexes/`) | `retrieval_test.csv` |
-| Carga del modelo | ≈ 9 s en GPU | `generation_test_meta.json` |
+| VRAM pico (Qwen 4 bits + e5) | 2.4 GB de 16 GB (2.4 GB) | `Fase 4/results/generation_test_meta.json` |
+| Latencia de recuperación (denso) | 12 ms p50 por consulta | `Fase 4/results/retrieval_test.csv` |
+| Latencia total del RAG | p50 8.3 s, p95 18.4 s (8.7 s / 22.8 s) | `Fase 4/results/generation_test_summary.csv` |
+| Rechazo por umbral | < 0.2 s, porque no llama al generador | `results/demo_pruebas_colab.jsonl` |
+| Indexación del corpus (e5-base, 824 fragmentos) | 54.6 s (17.7 s), una sola vez; queda en caché en `indexes/` | `Fase 4/results/retrieval_test.csv` |
+| Carga del modelo | 43 s (9.3 s) | `Fase 4/results/generation_test_meta.json` |
+| Demo de punta a punta (14 pruebas) | 0.1–38 s por consulta; la primera incluye calentamiento | `results/demo_pruebas_colab.jsonl` |
 
 **Compromiso:**
 
