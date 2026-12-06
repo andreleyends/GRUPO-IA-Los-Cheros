@@ -1,0 +1,5 @@
+sistema,n,rechazo_correcto,rechazo_correcto_lo,rechazo_correcto_hi,rechazo_indebido,rechazo_indebido_lo,rechazo_indebido_hi,cita_correcta_respondidas,cita_correcta_respondidas_lo,cita_correcta_respondidas_hi,cita_correcta_global,cita_correcta_global_lo,cita_correcta_global_hi,rougeL,rougeL_lo,rougeL_hi,latencia_p50_ms,latencia_p95_ms,vram_pico_mb
+A_qwen,149,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.1750,0.1083,0.2417,0.1750,0.1083,0.2417,0.1591,0.1505,0.1680,3645.6498,8892.3875,
+B_bm25_extractivo,149,0.9310,0.8276,1.0000,0.0583,0.0167,0.1000,0.8496,0.7876,0.9115,0.8000,0.7250,0.8667,0.6072,0.5469,0.6673,1.1908,1.7804,
+rag_qwen,149,1.0000,1.0000,1.0000,0.0167,0.0000,0.0417,0.8136,0.7456,0.8814,0.8000,0.7250,0.8667,0.4428,0.4010,0.4850,8694.4631,22838.1309,
+rag_qwen_sin_rechazo,149,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.8167,0.7417,0.8833,0.8167,0.7417,0.8833,0.3898,0.3561,0.4244,14738.7819,21296.8133,

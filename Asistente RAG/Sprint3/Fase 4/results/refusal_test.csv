@@ -1,0 +1,4 @@
+recuperador,tau,rechazo_correcto,rechazo_indebido,exactitud_balanceada
+bm25,10.6109,0.8621,0.0140,0.9240
+dense,0.8490,1.0000,0.0327,0.9836
+hybrid,0.0323,0.8966,0.1729,0.8618

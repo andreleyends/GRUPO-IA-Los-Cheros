@@ -1,0 +1,30 @@
+{
+  "B_bm25_extractivo": {
+    "tau": 10.610851902985264,
+    "k": 3,
+    "vram_pico_mb": null,
+    "carga_modelo_s": null,
+    "dispositivo": "Tesla T4"
+  },
+  "A_qwen": {
+    "tau": null,
+    "k": 3,
+    "vram_pico_mb": 2227.80078125,
+    "carga_modelo_s": 42.99563945099999,
+    "dispositivo": "Tesla T4"
+  },
+  "rag_qwen": {
+    "tau": 0.849037766456604,
+    "k": 3,
+    "vram_pico_mb": 2396.17333984375,
+    "carga_modelo_s": 42.99563945099999,
+    "dispositivo": "Tesla T4"
+  },
+  "rag_qwen_sin_rechazo": {
+    "tau": null,
+    "k": 3,
+    "vram_pico_mb": 2429.18359375,
+    "carga_modelo_s": 42.99563945099999,
+    "dispositivo": "Tesla T4"
+  }
+}

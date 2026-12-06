@@ -1,0 +1,184 @@
+{
+  "split": "test",
+  "alfa": 0.05,
+  "H1": {
+    "compara": "rag_qwen (a) frente a A_qwen (b), preguntas con respuesta",
+    "metricas": {
+      "cita_correcta": {
+        "a": 0.7336448598130841,
+        "b": 0.308411214953271,
+        "dif": 0.4252336448598131,
+        "ic95": [
+          0.3411214953271028,
+          0.5046728971962616
+        ],
+        "prueba": "McNemar exacto",
+        "solo_a": 102,
+        "solo_b": 11,
+        "p": 1.2518282545755144e-19
+      },
+      "bertscore": {
+        "a": 0.7914559440078023,
+        "b": 0.6755066903952126,
+        "dif": 0.11594925361258962,
+        "ic95": [
+          0.10351243663196251,
+          0.1281108174020442
+        ],
+        "prueba": "Wilcoxon pareado",
+        "p": 6.910026483306423e-33
+      },
+      "fidelidad": {
+        "a": 0.4462394303515799,
+        "b": 0.14012016021361814,
+        "dif": 0.30611927013796175,
+        "ic95": [
+          0.24566004672897196,
+          0.3673230974632844
+        ],
+        "prueba": "Wilcoxon pareado",
+        "p": 4.271744951402751e-15
+      },
+      "respaldada": {
+        "a": 0.2523364485981308,
+        "b": 0.09813084112149532,
+        "dif": 0.1542056074766355,
+        "ic95": [
+          0.08878504672897196,
+          0.22429906542056074
+        ],
+        "prueba": "McNemar exacto",
+        "solo_a": 46,
+        "solo_b": 13,
+        "p": 1.9167786796225883e-05
+      },
+      "rougeL": {
+        "a": 0.4932873293807037,
+        "b": 0.16293750292920575,
+        "dif": 0.33034982645149796,
+        "ic95": [
+          0.2954807324469543,
+          0.36503854741285485
+        ],
+        "prueba": "Wilcoxon pareado",
+        "p": 4.6348539565641816e-33
+      }
+    },
+    "decision": "SE ACEPTA"
+  },
+  "H2": {
+    "compara": "dense (a) frente a bm25 (b), por subconjunto",
+    "subconjuntos": {
+      "parafraseada": {
+        "recall@3": {
+          "a": 0.794392523364486,
+          "b": 0.9626168224299065,
+          "dif": -0.16822429906542055,
+          "ic95": [
+            -0.24299065420560748,
+            -0.102803738317757
+          ],
+          "prueba": "McNemar exacto",
+          "solo_a": 0,
+          "solo_b": 18,
+          "p": 7.62939453125e-06
+        },
+        "recall@5": {
+          "a": 0.8411214953271028,
+          "b": 0.9626168224299065,
+          "dif": -0.12149532710280374,
+          "ic95": [
+            -0.18691588785046728,
+            -0.056074766355140186
+          ],
+          "prueba": "McNemar exacto",
+          "solo_a": 1,
+          "solo_b": 14,
+          "p": 0.0009765625
+        },
+        "MRR": {
+          "a": 0.764886515353805,
+          "b": 0.9125500667556742,
+          "dif": -0.14766355140186915,
+          "ic95": [
+            -0.2165131286159324,
+            -0.08099521584334671
+          ],
+          "prueba": "Wilcoxon pareado",
+          "p": 9.237458339920376e-05
+        }
+      },
+      "literal": {
+        "recall@3": {
+          "a": 0.8037383177570093,
+          "b": 0.9439252336448598,
+          "dif": -0.14018691588785046,
+          "ic95": [
+            -0.21495327102803738,
+            -0.06542056074766354
+          ],
+          "prueba": "McNemar exacto",
+          "solo_a": 2,
+          "solo_b": 17,
+          "p": 0.000728607177734375
+        },
+        "recall@5": {
+          "a": 0.8317757009345794,
+          "b": 0.9532710280373832,
+          "dif": -0.12149532710280374,
+          "ic95": [
+            -0.19626168224299065,
+            -0.056074766355140186
+          ],
+          "prueba": "McNemar exacto",
+          "solo_a": 2,
+          "solo_b": 15,
+          "p": 0.002349853515625
+        },
+        "MRR": {
+          "a": 0.7725077881619938,
+          "b": 0.9244548286604362,
+          "dif": -0.15194704049844238,
+          "ic95": [
+            -0.22243185358255452,
+            -0.08278816199376948
+          ],
+          "prueba": "Wilcoxon pareado",
+          "p": 0.00012708415554765797
+        }
+      }
+    },
+    "decision": "NO SE ACEPTA",
+    "validez": "Limitación: las preguntas son de plantilla y todas incluyen el número y el título del artículo (las 'parafraseadas' también), lo que favorece a BM25. El resultado no generaliza a consultas reales; ver Fase 3, sección 5."
+  },
+  "H3": {
+    "compara": "rag_qwen (a, con umbral) frente a rag_qwen_sin_rechazo (b)",
+    "alucinacion_sin_respuesta": {
+      "a": 0.0,
+      "b": 1.0,
+      "dif": -1.0,
+      "ic95": [
+        -1.0,
+        -1.0
+      ],
+      "prueba": "McNemar exacto",
+      "solo_a": 0,
+      "solo_b": 29,
+      "p": 3.725290298461914e-09
+    },
+    "rechazo_indebido_con_respuesta": {
+      "a": 0.03271028037383177,
+      "b": 0.0,
+      "dif": 0.03271028037383177,
+      "ic95": [
+        0.014018691588785047,
+        0.056074766355140186
+      ],
+      "prueba": "McNemar exacto",
+      "solo_a": 7,
+      "solo_b": 0,
+      "p": 0.015625
+    },
+    "decision": "SE ACEPTA"
+  }
+}

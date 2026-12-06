@@ -1,0 +1,149 @@
+{
+  "split": "val",
+  "alfa": 0.05,
+  "H1": {
+    "compara": "rag_qwen (a) frente a A_qwen (b), preguntas con respuesta",
+    "metricas": {
+      "cita_correcta": {
+        "a": 0.8,
+        "b": 0.175,
+        "dif": 0.625,
+        "ic95": [
+          0.525,
+          0.725
+        ],
+        "prueba": "McNemar exacto",
+        "solo_a": 80,
+        "solo_b": 5,
+        "p": 1.8057729139211306e-18
+      },
+      "rougeL": {
+        "a": 0.44275036971502846,
+        "b": 0.1591258481241264,
+        "dif": 0.28362452159090196,
+        "ic95": [
+          0.2432887695863414,
+          0.32567929903513115
+        ],
+        "prueba": "Wilcoxon pareado",
+        "p": 1.1432501908953314e-19
+      }
+    },
+    "decision": "PENDIENTE: faltan BERTScore y/o fidelidad (corra quality_metrics.py en GPU)"
+  },
+  "H2": {
+    "compara": "dense (a) frente a bm25 (b), por subconjunto",
+    "subconjuntos": {
+      "parafraseada": {
+        "recall@3": {
+          "a": 0.7962962962962963,
+          "b": 0.8981481481481481,
+          "dif": -0.10185185185185185,
+          "ic95": [
+            -0.17592592592592593,
+            -0.027777777777777776
+          ],
+          "prueba": "McNemar exacto",
+          "solo_a": 4,
+          "solo_b": 15,
+          "p": 0.0192108154296875
+        },
+        "recall@5": {
+          "a": 0.8333333333333334,
+          "b": 0.9444444444444444,
+          "dif": -0.1111111111111111,
+          "ic95": [
+            -0.18518518518518517,
+            -0.046296296296296294
+          ],
+          "prueba": "McNemar exacto",
+          "solo_a": 2,
+          "solo_b": 14,
+          "p": 0.004180908203125
+        },
+        "MRR": {
+          "a": 0.7394620811287477,
+          "b": 0.8341380070546736,
+          "dif": -0.09467592592592593,
+          "ic95": [
+            -0.16122437169312173,
+            -0.026080246913580244
+          ],
+          "prueba": "Wilcoxon pareado",
+          "p": 0.011969075703956101
+        }
+      },
+      "literal": {
+        "recall@3": {
+          "a": 0.7777777777777778,
+          "b": 0.9074074074074074,
+          "dif": -0.12962962962962962,
+          "ic95": [
+            -0.21296296296296297,
+            -0.046296296296296294
+          ],
+          "prueba": "McNemar exacto",
+          "solo_a": 4,
+          "solo_b": 18,
+          "p": 0.004343509674072266
+        },
+        "recall@5": {
+          "a": 0.8333333333333334,
+          "b": 0.9351851851851852,
+          "dif": -0.10185185185185185,
+          "ic95": [
+            -0.17592592592592593,
+            -0.027777777777777776
+          ],
+          "prueba": "McNemar exacto",
+          "solo_a": 3,
+          "solo_b": 14,
+          "p": 0.012725830078125
+        },
+        "MRR": {
+          "a": 0.7251249265138154,
+          "b": 0.8716380070546739,
+          "dif": -0.14651308054085832,
+          "ic95": [
+            -0.2192682613168724,
+            -0.07456597222222223
+          ],
+          "prueba": "Wilcoxon pareado",
+          "p": 0.00025742510485441924
+        }
+      }
+    },
+    "decision": "NO SE ACEPTA",
+    "validez": "Limitación: las preguntas son de plantilla y todas incluyen el número y el título del artículo (las 'parafraseadas' también), lo que favorece a BM25. El resultado no generaliza a consultas reales; ver Fase 3, sección 5."
+  },
+  "H3": {
+    "compara": "rag_qwen (a, con umbral) frente a rag_qwen_sin_rechazo (b)",
+    "alucinacion_sin_respuesta": {
+      "a": 0.0,
+      "b": 1.0,
+      "dif": -1.0,
+      "ic95": [
+        -1.0,
+        -1.0
+      ],
+      "prueba": "McNemar exacto",
+      "solo_a": 0,
+      "solo_b": 29,
+      "p": 3.725290298461914e-09
+    },
+    "rechazo_indebido_con_respuesta": {
+      "a": 0.016666666666666666,
+      "b": 0.0,
+      "dif": 0.016666666666666666,
+      "ic95": [
+        0.0,
+        0.041666666666666664
+      ],
+      "prueba": "McNemar exacto",
+      "solo_a": 2,
+      "solo_b": 0,
+      "p": 0.5
+    },
+    "decision": "SE ACEPTA"
+  }
+}

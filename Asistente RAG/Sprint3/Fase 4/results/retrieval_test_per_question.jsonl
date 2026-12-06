@@ -1,0 +1,729 @@
+{"retriever": "bm25", "qa_id": "QA00057", "style": "literal", "answerable": true, "norm_id": "N01", "top_score": 41.793524229853524, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA00058", "style": "paraphrased", "answerable": true, "norm_id": "N01", "top_score": 41.793524229853524, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA00059", "style": "literal", "answerable": true, "norm_id": "N01", "top_score": 25.332975406136477, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA00060", "style": "paraphrased", "answerable": true, "norm_id": "N01", "top_score": 26.090367681546912, "hit@1": 0, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 0.5}
+{"retriever": "bm25", "qa_id": "QA00061", "style": "literal", "answerable": true, "norm_id": "N01", "top_score": 26.011058415234025, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA00062", "style": "paraphrased", "answerable": true, "norm_id": "N01", "top_score": 26.011058415234025, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA00073", "style": "literal", "answerable": true, "norm_id": "N01", "top_score": 16.459149023589873, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA00074", "style": "paraphrased", "answerable": true, "norm_id": "N01", "top_score": 16.459149023589873, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA00075", "style": "literal", "answerable": true, "norm_id": "N01", "top_score": 14.70240215314567, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA00076", "style": "paraphrased", "answerable": true, "norm_id": "N01", "top_score": 14.70240215314567, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA00077", "style": "literal", "answerable": true, "norm_id": "N01", "top_score": 13.638279521947094, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA00078", "style": "paraphrased", "answerable": true, "norm_id": "N01", "top_score": 13.638279521947094, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA00079", "style": "literal", "answerable": true, "norm_id": "N01", "top_score": 26.0485398906238, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA00080", "style": "paraphrased", "answerable": true, "norm_id": "N01", "top_score": 26.0485398906238, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA00083", "style": "literal", "answerable": true, "norm_id": "N02", "top_score": 15.544593372524835, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA00084", "style": "paraphrased", "answerable": true, "norm_id": "N02", "top_score": 15.544593372524835, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA00085", "style": "literal", "answerable": true, "norm_id": "N02", "top_score": 16.46414813528022, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA00086", "style": "paraphrased", "answerable": true, "norm_id": "N02", "top_score": 16.46414813528022, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA00087", "style": "literal", "answerable": true, "norm_id": "N02", "top_score": 20.137271549103794, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA00088", "style": "paraphrased", "answerable": true, "norm_id": "N02", "top_score": 20.137271549103794, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA00089", "style": "literal", "answerable": true, "norm_id": "N02", "top_score": 25.273329010996367, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA00090", "style": "paraphrased", "answerable": true, "norm_id": "N02", "top_score": 25.273329010996367, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA00131", "style": "literal", "answerable": true, "norm_id": "N02", "top_score": 15.539056175882664, "hit@1": 0, "hit@3": 0, "hit@5": 0, "hit@10": 1, "rr": 0.16666666666666666}
+{"retriever": "bm25", "qa_id": "QA00132", "style": "paraphrased", "answerable": true, "norm_id": "N02", "top_score": 16.608451244394978, "hit@1": 0, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 0.3333333333333333}
+{"retriever": "bm25", "qa_id": "QA00133", "style": "literal", "answerable": true, "norm_id": "N02", "top_score": 40.690840459633854, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA00134", "style": "paraphrased", "answerable": true, "norm_id": "N02", "top_score": 40.690840459633854, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA00135", "style": "literal", "answerable": true, "norm_id": "N02", "top_score": 36.78495166331839, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA00136", "style": "paraphrased", "answerable": true, "norm_id": "N02", "top_score": 36.78495166331839, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA00137", "style": "literal", "answerable": true, "norm_id": "N02", "top_score": 19.81553607368668, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA00138", "style": "paraphrased", "answerable": true, "norm_id": "N02", "top_score": 15.521191270445266, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA00139", "style": "literal", "answerable": true, "norm_id": "N02", "top_score": 44.9089475871812, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA00140", "style": "paraphrased", "answerable": true, "norm_id": "N02", "top_score": 44.9089475871812, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA00141", "style": "literal", "answerable": true, "norm_id": "N02", "top_score": 29.44755660676744, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA00142", "style": "paraphrased", "answerable": true, "norm_id": "N02", "top_score": 29.44755660676744, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA00143", "style": "literal", "answerable": true, "norm_id": "N02", "top_score": 39.41716395766014, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA00144", "style": "paraphrased", "answerable": true, "norm_id": "N02", "top_score": 39.41716395766014, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA00145", "style": "literal", "answerable": true, "norm_id": "N02", "top_score": 35.475693910876984, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA00146", "style": "paraphrased", "answerable": true, "norm_id": "N02", "top_score": 35.475693910876984, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA00147", "style": "literal", "answerable": true, "norm_id": "N02", "top_score": 15.108710247778069, "hit@1": 0, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 0.5}
+{"retriever": "bm25", "qa_id": "QA00148", "style": "paraphrased", "answerable": true, "norm_id": "N02", "top_score": 13.223305911331789, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA00149", "style": "literal", "answerable": true, "norm_id": "N02", "top_score": 36.744406282095284, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA00150", "style": "paraphrased", "answerable": true, "norm_id": "N02", "top_score": 36.744406282095284, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA00151", "style": "literal", "answerable": true, "norm_id": "N02", "top_score": 44.695075673052536, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA00152", "style": "paraphrased", "answerable": true, "norm_id": "N02", "top_score": 47.19637704606483, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA00285", "style": "literal", "answerable": true, "norm_id": "N02", "top_score": 31.44995661839252, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA00286", "style": "paraphrased", "answerable": true, "norm_id": "N02", "top_score": 31.44995661839252, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA00287", "style": "literal", "answerable": true, "norm_id": "N02", "top_score": 35.14238548480095, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA00288", "style": "paraphrased", "answerable": true, "norm_id": "N02", "top_score": 35.14238548480095, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA00289", "style": "literal", "answerable": true, "norm_id": "N02", "top_score": 33.26000000382775, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA00290", "style": "paraphrased", "answerable": true, "norm_id": "N02", "top_score": 33.26000000382775, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA00291", "style": "literal", "answerable": true, "norm_id": "N02", "top_score": 18.849687838933267, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA00292", "style": "paraphrased", "answerable": true, "norm_id": "N02", "top_score": 18.849687838933267, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA00293", "style": "literal", "answerable": true, "norm_id": "N02", "top_score": 20.111964560984063, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA00294", "style": "paraphrased", "answerable": true, "norm_id": "N02", "top_score": 20.995264995009602, "hit@1": 0, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 0.5}
+{"retriever": "bm25", "qa_id": "QA00295", "style": "literal", "answerable": true, "norm_id": "N02", "top_score": 29.91237774726996, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA00296", "style": "paraphrased", "answerable": true, "norm_id": "N02", "top_score": 29.91237774726996, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA00297", "style": "literal", "answerable": true, "norm_id": "N02", "top_score": 28.226076935405974, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA00298", "style": "paraphrased", "answerable": true, "norm_id": "N02", "top_score": 28.226076935405974, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA00407", "style": "literal", "answerable": true, "norm_id": "N03", "top_score": 12.532345430292475, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA00408", "style": "paraphrased", "answerable": true, "norm_id": "N03", "top_score": 12.532345430292475, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA00409", "style": "literal", "answerable": true, "norm_id": "N03", "top_score": 13.745097728864986, "hit@1": 0, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 0.5}
+{"retriever": "bm25", "qa_id": "QA00410", "style": "paraphrased", "answerable": true, "norm_id": "N03", "top_score": 11.049470730924893, "hit@1": 0, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 0.5}
+{"retriever": "bm25", "qa_id": "QA00411", "style": "literal", "answerable": true, "norm_id": "N03", "top_score": 10.981851226020845, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA00412", "style": "paraphrased", "answerable": true, "norm_id": "N03", "top_score": 13.571490523916344, "hit@1": 0, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 0.5}
+{"retriever": "bm25", "qa_id": "QA00413", "style": "literal", "answerable": true, "norm_id": "N03", "top_score": 11.956883809241527, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA00414", "style": "paraphrased", "answerable": true, "norm_id": "N03", "top_score": 14.159286602081062, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA00415", "style": "literal", "answerable": true, "norm_id": "N03", "top_score": 26.111471425812308, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA00416", "style": "paraphrased", "answerable": true, "norm_id": "N03", "top_score": 26.111471425812308, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA00433", "style": "literal", "answerable": true, "norm_id": "N03", "top_score": 23.508154942369437, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA00434", "style": "paraphrased", "answerable": true, "norm_id": "N03", "top_score": 23.508154942369437, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA00435", "style": "literal", "answerable": true, "norm_id": "N03", "top_score": 19.999386057494256, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA00436", "style": "paraphrased", "answerable": true, "norm_id": "N03", "top_score": 19.999386057494256, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA00445", "style": "literal", "answerable": true, "norm_id": "N03", "top_score": 32.66454527343042, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA00446", "style": "paraphrased", "answerable": true, "norm_id": "N03", "top_score": 29.36601429305947, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA00483", "style": "literal", "answerable": true, "norm_id": "N03", "top_score": 13.610265383549466, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA00484", "style": "paraphrased", "answerable": true, "norm_id": "N03", "top_score": 13.610265383549466, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA00485", "style": "literal", "answerable": true, "norm_id": "N03", "top_score": 20.021137913198373, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA00486", "style": "paraphrased", "answerable": true, "norm_id": "N03", "top_score": 20.021137913198373, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA00487", "style": "literal", "answerable": true, "norm_id": "N03", "top_score": 21.65625110395471, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA00488", "style": "paraphrased", "answerable": true, "norm_id": "N03", "top_score": 21.65625110395471, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA00489", "style": "literal", "answerable": true, "norm_id": "N03", "top_score": 28.841985011955224, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA00490", "style": "paraphrased", "answerable": true, "norm_id": "N03", "top_score": 28.841985011955224, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA00491", "style": "literal", "answerable": true, "norm_id": "N03", "top_score": 31.3288448475215, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA00492", "style": "paraphrased", "answerable": true, "norm_id": "N03", "top_score": 31.3288448475215, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA00493", "style": "literal", "answerable": true, "norm_id": "N03", "top_score": 28.242744000810298, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA00494", "style": "paraphrased", "answerable": true, "norm_id": "N03", "top_score": 28.242744000810298, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA00495", "style": "literal", "answerable": true, "norm_id": "N03", "top_score": 36.413909233926404, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA00496", "style": "paraphrased", "answerable": true, "norm_id": "N03", "top_score": 36.413909233926404, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA00615", "style": "literal", "answerable": true, "norm_id": "N03", "top_score": 25.558429643332033, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA00616", "style": "paraphrased", "answerable": true, "norm_id": "N03", "top_score": 25.558429643332033, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA00617", "style": "literal", "answerable": true, "norm_id": "N03", "top_score": 22.609897583901912, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA00618", "style": "paraphrased", "answerable": true, "norm_id": "N03", "top_score": 22.609897583901912, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA00619", "style": "literal", "answerable": true, "norm_id": "N03", "top_score": 33.0560053431482, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA00620", "style": "paraphrased", "answerable": true, "norm_id": "N03", "top_score": 33.0560053431482, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA00621", "style": "literal", "answerable": true, "norm_id": "N03", "top_score": 26.8558690306931, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA00622", "style": "paraphrased", "answerable": true, "norm_id": "N03", "top_score": 26.8558690306931, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA00623", "style": "literal", "answerable": true, "norm_id": "N03", "top_score": 23.32658450764061, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA00624", "style": "paraphrased", "answerable": true, "norm_id": "N03", "top_score": 23.32658450764061, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA00661", "style": "literal", "answerable": true, "norm_id": "N03", "top_score": 28.5549422430263, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA00662", "style": "paraphrased", "answerable": true, "norm_id": "N03", "top_score": 28.5549422430263, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA00673", "style": "literal", "answerable": true, "norm_id": "N03", "top_score": 12.743634119304215, "hit@1": 0, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 0.5}
+{"retriever": "bm25", "qa_id": "QA00674", "style": "paraphrased", "answerable": true, "norm_id": "N03", "top_score": 12.743634119304215, "hit@1": 0, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 0.5}
+{"retriever": "bm25", "qa_id": "QA00715", "style": "literal", "answerable": true, "norm_id": "N04", "top_score": 28.1587188127182, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA00716", "style": "paraphrased", "answerable": true, "norm_id": "N04", "top_score": 28.1587188127182, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA00717", "style": "literal", "answerable": true, "norm_id": "N04", "top_score": 28.471305908417012, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA00718", "style": "paraphrased", "answerable": true, "norm_id": "N04", "top_score": 28.471305908417012, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA00719", "style": "literal", "answerable": true, "norm_id": "N04", "top_score": 55.89613446756416, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA00720", "style": "paraphrased", "answerable": true, "norm_id": "N04", "top_score": 55.89613446756416, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA00731", "style": "literal", "answerable": true, "norm_id": "N04", "top_score": 31.312403155407473, "hit@1": 0, "hit@3": 0, "hit@5": 0, "hit@10": 0, "rr": 0.0}
+{"retriever": "bm25", "qa_id": "QA00732", "style": "paraphrased", "answerable": true, "norm_id": "N04", "top_score": 31.312403155407473, "hit@1": 0, "hit@3": 0, "hit@5": 0, "hit@10": 0, "rr": 0.0}
+{"retriever": "bm25", "qa_id": "QA00781", "style": "literal", "answerable": true, "norm_id": "N05", "top_score": 9.768578989711763, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA00782", "style": "paraphrased", "answerable": true, "norm_id": "N05", "top_score": 11.599998976415467, "hit@1": 0, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 0.3333333333333333}
+{"retriever": "bm25", "qa_id": "QA00783", "style": "literal", "answerable": true, "norm_id": "N05", "top_score": 17.534707494561587, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA00784", "style": "paraphrased", "answerable": true, "norm_id": "N05", "top_score": 17.534707494561587, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA00785", "style": "literal", "answerable": true, "norm_id": "N05", "top_score": 15.775619302383223, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA00786", "style": "paraphrased", "answerable": true, "norm_id": "N05", "top_score": 15.775619302383223, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA00787", "style": "literal", "answerable": true, "norm_id": "N05", "top_score": 30.405088614539004, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA00788", "style": "paraphrased", "answerable": true, "norm_id": "N05", "top_score": 30.405088614539004, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA00799", "style": "literal", "answerable": true, "norm_id": "N05", "top_score": 16.996524696895797, "hit@1": 0, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 0.5}
+{"retriever": "bm25", "qa_id": "QA00800", "style": "paraphrased", "answerable": true, "norm_id": "N05", "top_score": 16.996524696895797, "hit@1": 0, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 0.5}
+{"retriever": "bm25", "qa_id": "QA00847", "style": "literal", "answerable": true, "norm_id": "N06", "top_score": 29.16453174801016, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA00848", "style": "paraphrased", "answerable": true, "norm_id": "N06", "top_score": 29.16453174801016, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA00849", "style": "literal", "answerable": true, "norm_id": "N06", "top_score": 21.751669398104895, "hit@1": 0, "hit@3": 0, "hit@5": 0, "hit@10": 1, "rr": 0.16666666666666666}
+{"retriever": "bm25", "qa_id": "QA00850", "style": "paraphrased", "answerable": true, "norm_id": "N06", "top_score": 25.113199083187382, "hit@1": 0, "hit@3": 0, "hit@5": 0, "hit@10": 1, "rr": 0.14285714285714285}
+{"retriever": "bm25", "qa_id": "QA00851", "style": "literal", "answerable": true, "norm_id": "N06", "top_score": 21.751669398104895, "hit@1": 0, "hit@3": 0, "hit@5": 0, "hit@10": 0, "rr": 0.0}
+{"retriever": "bm25", "qa_id": "QA00852", "style": "paraphrased", "answerable": true, "norm_id": "N06", "top_score": 25.113199083187382, "hit@1": 0, "hit@3": 0, "hit@5": 0, "hit@10": 0, "rr": 0.0}
+{"retriever": "bm25", "qa_id": "QA00853", "style": "literal", "answerable": true, "norm_id": "N06", "top_score": 21.751669398104895, "hit@1": 0, "hit@3": 0, "hit@5": 0, "hit@10": 0, "rr": 0.0}
+{"retriever": "bm25", "qa_id": "QA00854", "style": "paraphrased", "answerable": true, "norm_id": "N06", "top_score": 25.113199083187382, "hit@1": 0, "hit@3": 0, "hit@5": 0, "hit@10": 0, "rr": 0.0}
+{"retriever": "bm25", "qa_id": "QA00855", "style": "literal", "answerable": true, "norm_id": "N06", "top_score": 28.75335639391951, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA00856", "style": "paraphrased", "answerable": true, "norm_id": "N06", "top_score": 28.753356393919514, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA00875", "style": "literal", "answerable": true, "norm_id": "N06", "top_score": 22.12279315887492, "hit@1": 0, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 0.3333333333333333}
+{"retriever": "bm25", "qa_id": "QA00876", "style": "paraphrased", "answerable": true, "norm_id": "N06", "top_score": 22.12279315887492, "hit@1": 0, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 0.3333333333333333}
+{"retriever": "bm25", "qa_id": "QA01013", "style": "literal", "answerable": true, "norm_id": "N07", "top_score": 16.31463514210016, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA01014", "style": "paraphrased", "answerable": true, "norm_id": "N07", "top_score": 16.31463514210016, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA01065", "style": "literal", "answerable": true, "norm_id": "N07", "top_score": 22.269289737348416, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA01066", "style": "paraphrased", "answerable": true, "norm_id": "N07", "top_score": 22.269289737348416, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA01067", "style": "literal", "answerable": true, "norm_id": "N07", "top_score": 31.925068651928434, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA01068", "style": "paraphrased", "answerable": true, "norm_id": "N07", "top_score": 31.925068651928434, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA01069", "style": "literal", "answerable": true, "norm_id": "N07", "top_score": 31.063266115219008, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA01070", "style": "paraphrased", "answerable": true, "norm_id": "N07", "top_score": 31.063266115219008, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA01071", "style": "literal", "answerable": true, "norm_id": "N07", "top_score": 28.007933202483017, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA01072", "style": "paraphrased", "answerable": true, "norm_id": "N07", "top_score": 28.007933202483017, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA01103", "style": "literal", "answerable": true, "norm_id": "N07", "top_score": 28.52606130465285, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA01104", "style": "paraphrased", "answerable": true, "norm_id": "N07", "top_score": 28.52606130465285, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA01105", "style": "literal", "answerable": true, "norm_id": "N07", "top_score": 25.911784494844923, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA01106", "style": "paraphrased", "answerable": true, "norm_id": "N07", "top_score": 25.911784494844923, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA01107", "style": "literal", "answerable": true, "norm_id": "N07", "top_score": 17.73354730087898, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA01108", "style": "paraphrased", "answerable": true, "norm_id": "N07", "top_score": 17.73354730087898, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA01109", "style": "literal", "answerable": true, "norm_id": "N07", "top_score": 22.337172722321657, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA01110", "style": "paraphrased", "answerable": true, "norm_id": "N07", "top_score": 22.337172722321657, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA01111", "style": "literal", "answerable": true, "norm_id": "N07", "top_score": 28.70704420637155, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA01112", "style": "paraphrased", "answerable": true, "norm_id": "N07", "top_score": 28.70704420637155, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA01113", "style": "literal", "answerable": true, "norm_id": "N07", "top_score": 30.299982339858985, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA01114", "style": "paraphrased", "answerable": true, "norm_id": "N07", "top_score": 30.299982339858985, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA01115", "style": "literal", "answerable": true, "norm_id": "N07", "top_score": 29.591004429748892, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA01116", "style": "paraphrased", "answerable": true, "norm_id": "N07", "top_score": 29.591004429748892, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA01117", "style": "literal", "answerable": true, "norm_id": "N07", "top_score": 26.610721624893262, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA01118", "style": "paraphrased", "answerable": true, "norm_id": "N07", "top_score": 26.610721624893262, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA01285", "style": "literal", "answerable": true, "norm_id": "N07", "top_score": 21.626893500373086, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA01286", "style": "paraphrased", "answerable": true, "norm_id": "N07", "top_score": 21.626893500373086, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA01287", "style": "literal", "answerable": true, "norm_id": "N07", "top_score": 22.925892432241405, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA01288", "style": "paraphrased", "answerable": true, "norm_id": "N07", "top_score": 22.925892432241405, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA01289", "style": "literal", "answerable": true, "norm_id": "N07", "top_score": 12.027867542296311, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA01290", "style": "paraphrased", "answerable": true, "norm_id": "N07", "top_score": 12.027867542296311, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA01291", "style": "literal", "answerable": true, "norm_id": "N07", "top_score": 34.67360959330793, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA01292", "style": "paraphrased", "answerable": true, "norm_id": "N07", "top_score": 34.67360959330793, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA01293", "style": "literal", "answerable": true, "norm_id": "N07", "top_score": 33.62692656965513, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA01294", "style": "paraphrased", "answerable": true, "norm_id": "N07", "top_score": 33.62692656965513, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA01295", "style": "literal", "answerable": true, "norm_id": "N07", "top_score": 41.7895903961381, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA01296", "style": "paraphrased", "answerable": true, "norm_id": "N07", "top_score": 41.7895903961381, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA01297", "style": "literal", "answerable": true, "norm_id": "N07", "top_score": 27.762646015054496, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA01298", "style": "paraphrased", "answerable": true, "norm_id": "N07", "top_score": 27.762646015054496, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA01299", "style": "literal", "answerable": true, "norm_id": "N07", "top_score": 38.19067653453192, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA01300", "style": "paraphrased", "answerable": true, "norm_id": "N07", "top_score": 38.19067653453192, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA01301", "style": "literal", "answerable": true, "norm_id": "N07", "top_score": 19.716624056361617, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA01302", "style": "paraphrased", "answerable": true, "norm_id": "N07", "top_score": 19.716624056361617, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA01303", "style": "literal", "answerable": true, "norm_id": "N07", "top_score": 35.22754661450961, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA01304", "style": "paraphrased", "answerable": true, "norm_id": "N07", "top_score": 35.22754661450961, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA01305", "style": "literal", "answerable": true, "norm_id": "N07", "top_score": 31.8514981353058, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA01306", "style": "paraphrased", "answerable": true, "norm_id": "N07", "top_score": 31.8514981353058, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA01307", "style": "literal", "answerable": true, "norm_id": "N07", "top_score": 27.477944798920888, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA01308", "style": "paraphrased", "answerable": true, "norm_id": "N07", "top_score": 27.477944798920888, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA01309", "style": "literal", "answerable": true, "norm_id": "N07", "top_score": 10.263052778856283, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA01310", "style": "paraphrased", "answerable": true, "norm_id": "N07", "top_score": 10.263052778856283, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA01311", "style": "literal", "answerable": true, "norm_id": "N07", "top_score": 28.806977174733227, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA01312", "style": "paraphrased", "answerable": true, "norm_id": "N07", "top_score": 28.806977174733227, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA01313", "style": "literal", "answerable": true, "norm_id": "N07", "top_score": 25.319764323798847, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA01314", "style": "paraphrased", "answerable": true, "norm_id": "N07", "top_score": 25.319764323798847, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA01323", "style": "literal", "answerable": true, "norm_id": "N07", "top_score": 25.131199865144893, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA01324", "style": "paraphrased", "answerable": true, "norm_id": "N07", "top_score": 25.13119986514489, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA01325", "style": "literal", "answerable": true, "norm_id": "N07", "top_score": 19.48376702067469, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA01326", "style": "paraphrased", "answerable": true, "norm_id": "N07", "top_score": 19.48376702067469, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA01327", "style": "literal", "answerable": true, "norm_id": "N07", "top_score": 24.913646287083857, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA01328", "style": "paraphrased", "answerable": true, "norm_id": "N07", "top_score": 24.913646287083857, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA01329", "style": "literal", "answerable": true, "norm_id": "N07", "top_score": 26.116195407173784, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA01330", "style": "paraphrased", "answerable": true, "norm_id": "N07", "top_score": 26.116195407173784, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA01331", "style": "literal", "answerable": true, "norm_id": "N07", "top_score": 17.488275942452958, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA01332", "style": "paraphrased", "answerable": true, "norm_id": "N07", "top_score": 17.488275942452958, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA01333", "style": "literal", "answerable": true, "norm_id": "N07", "top_score": 25.725528642990437, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA01334", "style": "paraphrased", "answerable": true, "norm_id": "N07", "top_score": 25.725528642990437, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA01335", "style": "literal", "answerable": true, "norm_id": "N07", "top_score": 29.320070282199083, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA01336", "style": "paraphrased", "answerable": true, "norm_id": "N07", "top_score": 29.320070282199083, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA01337", "style": "literal", "answerable": true, "norm_id": "N07", "top_score": 25.434657930119695, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA01338", "style": "paraphrased", "answerable": true, "norm_id": "N07", "top_score": 25.43465793011969, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA01339", "style": "literal", "answerable": true, "norm_id": "N07", "top_score": 31.523515120011425, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA01340", "style": "paraphrased", "answerable": true, "norm_id": "N07", "top_score": 31.523515120011425, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA01341", "style": "literal", "answerable": true, "norm_id": "N07", "top_score": 26.429697076295344, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA01342", "style": "paraphrased", "answerable": true, "norm_id": "N07", "top_score": 26.429697076295344, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA01343", "style": "literal", "answerable": true, "norm_id": "N07", "top_score": 17.038556028672303, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA01344", "style": "paraphrased", "answerable": true, "norm_id": "N07", "top_score": 17.038556028672303, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA01345", "style": "literal", "answerable": true, "norm_id": "N07", "top_score": 27.038573456189404, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA01346", "style": "paraphrased", "answerable": true, "norm_id": "N07", "top_score": 29.266761908764543, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "bm25", "qa_id": "QA01423", "style": "literal", "answerable": true, "norm_id": "N07", "top_score": 12.962336151512662, "hit@1": 0, "hit@3": 0, "hit@5": 1, "hit@10": 1, "rr": 0.25}
+{"retriever": "bm25", "qa_id": "QA01424", "style": "paraphrased", "answerable": true, "norm_id": "N07", "top_score": 12.962336151512662, "hit@1": 0, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 0.5}
+{"retriever": "bm25", "qa_id": "QA01433", "style": "literal", "answerable": false, "norm_id": null, "top_score": 6.125076319963125}
+{"retriever": "bm25", "qa_id": "QA01434", "style": "paraphrased", "answerable": false, "norm_id": null, "top_score": 8.029151187729639}
+{"retriever": "bm25", "qa_id": "QA01435", "style": "literal", "answerable": false, "norm_id": null, "top_score": 7.7694636092276745}
+{"retriever": "bm25", "qa_id": "QA01449", "style": "literal", "answerable": false, "norm_id": null, "top_score": 9.779299602289665}
+{"retriever": "bm25", "qa_id": "QA01450", "style": "paraphrased", "answerable": false, "norm_id": null, "top_score": 11.08012796308103}
+{"retriever": "bm25", "qa_id": "QA01453", "style": "literal", "answerable": false, "norm_id": null, "top_score": 6.125076319963125}
+{"retriever": "bm25", "qa_id": "QA01455", "style": "literal", "answerable": false, "norm_id": null, "top_score": 8.029151187729639}
+{"retriever": "bm25", "qa_id": "QA01462", "style": "paraphrased", "answerable": false, "norm_id": null, "top_score": 6.125076319963125}
+{"retriever": "bm25", "qa_id": "QA01477", "style": "literal", "answerable": false, "norm_id": null, "top_score": 6.125076319963125}
+{"retriever": "bm25", "qa_id": "QA01482", "style": "paraphrased", "answerable": false, "norm_id": null, "top_score": 8.029151187729639}
+{"retriever": "bm25", "qa_id": "QA01483", "style": "literal", "answerable": false, "norm_id": null, "top_score": 7.512220933738364}
+{"retriever": "bm25", "qa_id": "QA01484", "style": "paraphrased", "answerable": false, "norm_id": null, "top_score": 6.125076319963125}
+{"retriever": "bm25", "qa_id": "QA01486", "style": "paraphrased", "answerable": false, "norm_id": null, "top_score": 6.125076319963125}
+{"retriever": "bm25", "qa_id": "QA01489", "style": "literal", "answerable": false, "norm_id": null, "top_score": 6.125076319963125}
+{"retriever": "bm25", "qa_id": "QA01497", "style": "literal", "answerable": false, "norm_id": null, "top_score": 11.584794882682854}
+{"retriever": "bm25", "qa_id": "QA01534", "style": "paraphrased", "answerable": false, "norm_id": null, "top_score": 7.310109407287668}
+{"retriever": "bm25", "qa_id": "QA01535", "style": "literal", "answerable": false, "norm_id": null, "top_score": 9.315507141203984}
+{"retriever": "bm25", "qa_id": "QA01541", "style": "literal", "answerable": false, "norm_id": null, "top_score": 13.687825652913261}
+{"retriever": "bm25", "qa_id": "QA01556", "style": "paraphrased", "answerable": false, "norm_id": null, "top_score": 6.125076319963125}
+{"retriever": "bm25", "qa_id": "QA01566", "style": "paraphrased", "answerable": false, "norm_id": null, "top_score": 10.115341108264595}
+{"retriever": "bm25", "qa_id": "QA01570", "style": "paraphrased", "answerable": false, "norm_id": null, "top_score": 9.497895903897119}
+{"retriever": "bm25", "qa_id": "QA01578", "style": "paraphrased", "answerable": false, "norm_id": null, "top_score": 9.42543596367809}
+{"retriever": "bm25", "qa_id": "QA01581", "style": "literal", "answerable": false, "norm_id": null, "top_score": 8.36487012187348}
+{"retriever": "bm25", "qa_id": "QA01590", "style": "paraphrased", "answerable": false, "norm_id": null, "top_score": 12.310888380690436}
+{"retriever": "bm25", "qa_id": "QA01593", "style": "literal", "answerable": false, "norm_id": null, "top_score": 8.029151187729639}
+{"retriever": "bm25", "qa_id": "QA01600", "style": "paraphrased", "answerable": false, "norm_id": null, "top_score": 7.414532900317377}
+{"retriever": "bm25", "qa_id": "QA01610", "style": "paraphrased", "answerable": false, "norm_id": null, "top_score": 8.210661288059711}
+{"retriever": "bm25", "qa_id": "QA01616", "style": "paraphrased", "answerable": false, "norm_id": null, "top_score": 6.125076319963125}
+{"retriever": "bm25", "qa_id": "QA01618", "style": "paraphrased", "answerable": false, "norm_id": null, "top_score": 7.904026120661948}
+{"retriever": "dense", "qa_id": "QA00057", "style": "literal", "answerable": true, "norm_id": "N01", "top_score": 0.936038613319397, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "dense", "qa_id": "QA00058", "style": "paraphrased", "answerable": true, "norm_id": "N01", "top_score": 0.936165452003479, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "dense", "qa_id": "QA00059", "style": "literal", "answerable": true, "norm_id": "N01", "top_score": 0.9142217636108398, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "dense", "qa_id": "QA00060", "style": "paraphrased", "answerable": true, "norm_id": "N01", "top_score": 0.9153197407722473, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "dense", "qa_id": "QA00061", "style": "literal", "answerable": true, "norm_id": "N01", "top_score": 0.9106637835502625, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "dense", "qa_id": "QA00062", "style": "paraphrased", "answerable": true, "norm_id": "N01", "top_score": 0.9127243161201477, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "dense", "qa_id": "QA00073", "style": "literal", "answerable": true, "norm_id": "N01", "top_score": 0.8990185260772705, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "dense", "qa_id": "QA00074", "style": "paraphrased", "answerable": true, "norm_id": "N01", "top_score": 0.8984153270721436, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "dense", "qa_id": "QA00075", "style": "literal", "answerable": true, "norm_id": "N01", "top_score": 0.86900794506073, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "dense", "qa_id": "QA00076", "style": "paraphrased", "answerable": true, "norm_id": "N01", "top_score": 0.8523212671279907, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "dense", "qa_id": "QA00077", "style": "literal", "answerable": true, "norm_id": "N01", "top_score": 0.8600566983222961, "hit@1": 0, "hit@3": 0, "hit@5": 0, "hit@10": 0, "rr": 0.0}
+{"retriever": "dense", "qa_id": "QA00078", "style": "paraphrased", "answerable": true, "norm_id": "N01", "top_score": 0.8454204201698303, "hit@1": 0, "hit@3": 0, "hit@5": 0, "hit@10": 0, "rr": 0.0}
+{"retriever": "dense", "qa_id": "QA00079", "style": "literal", "answerable": true, "norm_id": "N01", "top_score": 0.8953130841255188, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "dense", "qa_id": "QA00080", "style": "paraphrased", "answerable": true, "norm_id": "N01", "top_score": 0.8953400254249573, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "dense", "qa_id": "QA00083", "style": "literal", "answerable": true, "norm_id": "N02", "top_score": 0.8713366985321045, "hit@1": 0, "hit@3": 0, "hit@5": 0, "hit@10": 1, "rr": 0.16666666666666666}
+{"retriever": "dense", "qa_id": "QA00084", "style": "paraphrased", "answerable": true, "norm_id": "N02", "top_score": 0.8716471195220947, "hit@1": 0, "hit@3": 0, "hit@5": 0, "hit@10": 1, "rr": 0.16666666666666666}
+{"retriever": "dense", "qa_id": "QA00085", "style": "literal", "answerable": true, "norm_id": "N02", "top_score": 0.8896350264549255, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "dense", "qa_id": "QA00086", "style": "paraphrased", "answerable": true, "norm_id": "N02", "top_score": 0.8914607763290405, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "dense", "qa_id": "QA00087", "style": "literal", "answerable": true, "norm_id": "N02", "top_score": 0.9088850021362305, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "dense", "qa_id": "QA00088", "style": "paraphrased", "answerable": true, "norm_id": "N02", "top_score": 0.9094173908233643, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "dense", "qa_id": "QA00089", "style": "literal", "answerable": true, "norm_id": "N02", "top_score": 0.9042424559593201, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "dense", "qa_id": "QA00090", "style": "paraphrased", "answerable": true, "norm_id": "N02", "top_score": 0.9043534994125366, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "dense", "qa_id": "QA00131", "style": "literal", "answerable": true, "norm_id": "N02", "top_score": 0.866736114025116, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "dense", "qa_id": "QA00132", "style": "paraphrased", "answerable": true, "norm_id": "N02", "top_score": 0.8659992814064026, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "dense", "qa_id": "QA00133", "style": "literal", "answerable": true, "norm_id": "N02", "top_score": 0.9328324794769287, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "dense", "qa_id": "QA00134", "style": "paraphrased", "answerable": true, "norm_id": "N02", "top_score": 0.9318056106567383, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "dense", "qa_id": "QA00135", "style": "literal", "answerable": true, "norm_id": "N02", "top_score": 0.9273238778114319, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "dense", "qa_id": "QA00136", "style": "paraphrased", "answerable": true, "norm_id": "N02", "top_score": 0.925632894039154, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "dense", "qa_id": "QA00137", "style": "literal", "answerable": true, "norm_id": "N02", "top_score": 0.8595428466796875, "hit@1": 0, "hit@3": 0, "hit@5": 0, "hit@10": 0, "rr": 0.0}
+{"retriever": "dense", "qa_id": "QA00138", "style": "paraphrased", "answerable": true, "norm_id": "N02", "top_score": 0.8594273328781128, "hit@1": 0, "hit@3": 0, "hit@5": 0, "hit@10": 0, "rr": 0.0}
+{"retriever": "dense", "qa_id": "QA00139", "style": "literal", "answerable": true, "norm_id": "N02", "top_score": 0.9032264947891235, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "dense", "qa_id": "QA00140", "style": "paraphrased", "answerable": true, "norm_id": "N02", "top_score": 0.9042249917984009, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "dense", "qa_id": "QA00141", "style": "literal", "answerable": true, "norm_id": "N02", "top_score": 0.925703763961792, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "dense", "qa_id": "QA00142", "style": "paraphrased", "answerable": true, "norm_id": "N02", "top_score": 0.9258473515510559, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "dense", "qa_id": "QA00143", "style": "literal", "answerable": true, "norm_id": "N02", "top_score": 0.9179166555404663, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "dense", "qa_id": "QA00144", "style": "paraphrased", "answerable": true, "norm_id": "N02", "top_score": 0.917911946773529, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "dense", "qa_id": "QA00145", "style": "literal", "answerable": true, "norm_id": "N02", "top_score": 0.938728392124176, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "dense", "qa_id": "QA00146", "style": "paraphrased", "answerable": true, "norm_id": "N02", "top_score": 0.9390593767166138, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "dense", "qa_id": "QA00147", "style": "literal", "answerable": true, "norm_id": "N02", "top_score": 0.8586617708206177, "hit@1": 0, "hit@3": 0, "hit@5": 0, "hit@10": 0, "rr": 0.0}
+{"retriever": "dense", "qa_id": "QA00148", "style": "paraphrased", "answerable": true, "norm_id": "N02", "top_score": 0.8590943217277527, "hit@1": 0, "hit@3": 0, "hit@5": 0, "hit@10": 0, "rr": 0.0}
+{"retriever": "dense", "qa_id": "QA00149", "style": "literal", "answerable": true, "norm_id": "N02", "top_score": 0.9293880462646484, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "dense", "qa_id": "QA00150", "style": "paraphrased", "answerable": true, "norm_id": "N02", "top_score": 0.929800808429718, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "dense", "qa_id": "QA00151", "style": "literal", "answerable": true, "norm_id": "N02", "top_score": 0.9341984391212463, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "dense", "qa_id": "QA00152", "style": "paraphrased", "answerable": true, "norm_id": "N02", "top_score": 0.9327436685562134, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "dense", "qa_id": "QA00285", "style": "literal", "answerable": true, "norm_id": "N02", "top_score": 0.9093702435493469, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "dense", "qa_id": "QA00286", "style": "paraphrased", "answerable": true, "norm_id": "N02", "top_score": 0.9079799056053162, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "dense", "qa_id": "QA00287", "style": "literal", "answerable": true, "norm_id": "N02", "top_score": 0.9096523523330688, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "dense", "qa_id": "QA00288", "style": "paraphrased", "answerable": true, "norm_id": "N02", "top_score": 0.9083149433135986, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "dense", "qa_id": "QA00289", "style": "literal", "answerable": true, "norm_id": "N02", "top_score": 0.8656197786331177, "hit@1": 0, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 0.5}
+{"retriever": "dense", "qa_id": "QA00290", "style": "paraphrased", "answerable": true, "norm_id": "N02", "top_score": 0.8658356666564941, "hit@1": 0, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 0.5}
+{"retriever": "dense", "qa_id": "QA00291", "style": "literal", "answerable": true, "norm_id": "N02", "top_score": 0.8606688976287842, "hit@1": 0, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 0.3333333333333333}
+{"retriever": "dense", "qa_id": "QA00292", "style": "paraphrased", "answerable": true, "norm_id": "N02", "top_score": 0.8586958646774292, "hit@1": 0, "hit@3": 0, "hit@5": 1, "hit@10": 1, "rr": 0.25}
+{"retriever": "dense", "qa_id": "QA00293", "style": "literal", "answerable": true, "norm_id": "N02", "top_score": 0.8756865859031677, "hit@1": 0, "hit@3": 0, "hit@5": 0, "hit@10": 0, "rr": 0.0}
+{"retriever": "dense", "qa_id": "QA00294", "style": "paraphrased", "answerable": true, "norm_id": "N02", "top_score": 0.8783203959465027, "hit@1": 0, "hit@3": 0, "hit@5": 0, "hit@10": 1, "rr": 0.1}
+{"retriever": "dense", "qa_id": "QA00295", "style": "literal", "answerable": true, "norm_id": "N02", "top_score": 0.8994330763816833, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "dense", "qa_id": "QA00296", "style": "paraphrased", "answerable": true, "norm_id": "N02", "top_score": 0.9000393748283386, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "dense", "qa_id": "QA00297", "style": "literal", "answerable": true, "norm_id": "N02", "top_score": 0.8971054553985596, "hit@1": 0, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 0.5}
+{"retriever": "dense", "qa_id": "QA00298", "style": "paraphrased", "answerable": true, "norm_id": "N02", "top_score": 0.8981767296791077, "hit@1": 0, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 0.5}
+{"retriever": "dense", "qa_id": "QA00407", "style": "literal", "answerable": true, "norm_id": "N03", "top_score": 0.8601019382476807, "hit@1": 0, "hit@3": 0, "hit@5": 0, "hit@10": 1, "rr": 0.16666666666666666}
+{"retriever": "dense", "qa_id": "QA00408", "style": "paraphrased", "answerable": true, "norm_id": "N03", "top_score": 0.8605359196662903, "hit@1": 0, "hit@3": 0, "hit@5": 1, "hit@10": 1, "rr": 0.2}
+{"retriever": "dense", "qa_id": "QA00409", "style": "literal", "answerable": true, "norm_id": "N03", "top_score": 0.8440306186676025, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "dense", "qa_id": "QA00410", "style": "paraphrased", "answerable": true, "norm_id": "N03", "top_score": 0.8436094522476196, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "dense", "qa_id": "QA00411", "style": "literal", "answerable": true, "norm_id": "N03", "top_score": 0.8553194999694824, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "dense", "qa_id": "QA00412", "style": "paraphrased", "answerable": true, "norm_id": "N03", "top_score": 0.8588281869888306, "hit@1": 0, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 0.3333333333333333}
+{"retriever": "dense", "qa_id": "QA00413", "style": "literal", "answerable": true, "norm_id": "N03", "top_score": 0.8576309680938721, "hit@1": 0, "hit@3": 0, "hit@5": 0, "hit@10": 0, "rr": 0.0}
+{"retriever": "dense", "qa_id": "QA00414", "style": "paraphrased", "answerable": true, "norm_id": "N03", "top_score": 0.8627731800079346, "hit@1": 0, "hit@3": 0, "hit@5": 0, "hit@10": 0, "rr": 0.0}
+{"retriever": "dense", "qa_id": "QA00415", "style": "literal", "answerable": true, "norm_id": "N03", "top_score": 0.8507704138755798, "hit@1": 0, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 0.5}
+{"retriever": "dense", "qa_id": "QA00416", "style": "paraphrased", "answerable": true, "norm_id": "N03", "top_score": 0.8510749340057373, "hit@1": 0, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 0.5}
+{"retriever": "dense", "qa_id": "QA00433", "style": "literal", "answerable": true, "norm_id": "N03", "top_score": 0.8816320896148682, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "dense", "qa_id": "QA00434", "style": "paraphrased", "answerable": true, "norm_id": "N03", "top_score": 0.8813587427139282, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "dense", "qa_id": "QA00435", "style": "literal", "answerable": true, "norm_id": "N03", "top_score": 0.917628288269043, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "dense", "qa_id": "QA00436", "style": "paraphrased", "answerable": true, "norm_id": "N03", "top_score": 0.9158557653427124, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "dense", "qa_id": "QA00445", "style": "literal", "answerable": true, "norm_id": "N03", "top_score": 0.9213624000549316, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "dense", "qa_id": "QA00446", "style": "paraphrased", "answerable": true, "norm_id": "N03", "top_score": 0.921596884727478, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "dense", "qa_id": "QA00483", "style": "literal", "answerable": true, "norm_id": "N03", "top_score": 0.8978191018104553, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "dense", "qa_id": "QA00484", "style": "paraphrased", "answerable": true, "norm_id": "N03", "top_score": 0.8957939147949219, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "dense", "qa_id": "QA00485", "style": "literal", "answerable": true, "norm_id": "N03", "top_score": 0.9082605838775635, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "dense", "qa_id": "QA00486", "style": "paraphrased", "answerable": true, "norm_id": "N03", "top_score": 0.9084689021110535, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "dense", "qa_id": "QA00487", "style": "literal", "answerable": true, "norm_id": "N03", "top_score": 0.8905993700027466, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "dense", "qa_id": "QA00488", "style": "paraphrased", "answerable": true, "norm_id": "N03", "top_score": 0.890178382396698, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "dense", "qa_id": "QA00489", "style": "literal", "answerable": true, "norm_id": "N03", "top_score": 0.8783149123191833, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "dense", "qa_id": "QA00490", "style": "paraphrased", "answerable": true, "norm_id": "N03", "top_score": 0.8779539465904236, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "dense", "qa_id": "QA00491", "style": "literal", "answerable": true, "norm_id": "N03", "top_score": 0.9111535549163818, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "dense", "qa_id": "QA00492", "style": "paraphrased", "answerable": true, "norm_id": "N03", "top_score": 0.9103156328201294, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "dense", "qa_id": "QA00493", "style": "literal", "answerable": true, "norm_id": "N03", "top_score": 0.8795070648193359, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "dense", "qa_id": "QA00494", "style": "paraphrased", "answerable": true, "norm_id": "N03", "top_score": 0.8781116604804993, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "dense", "qa_id": "QA00495", "style": "literal", "answerable": true, "norm_id": "N03", "top_score": 0.9056204557418823, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "dense", "qa_id": "QA00496", "style": "paraphrased", "answerable": true, "norm_id": "N03", "top_score": 0.9033453464508057, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "dense", "qa_id": "QA00615", "style": "literal", "answerable": true, "norm_id": "N03", "top_score": 0.8896360397338867, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "dense", "qa_id": "QA00616", "style": "paraphrased", "answerable": true, "norm_id": "N03", "top_score": 0.8901979923248291, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "dense", "qa_id": "QA00617", "style": "literal", "answerable": true, "norm_id": "N03", "top_score": 0.9059561491012573, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "dense", "qa_id": "QA00618", "style": "paraphrased", "answerable": true, "norm_id": "N03", "top_score": 0.9067113399505615, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "dense", "qa_id": "QA00619", "style": "literal", "answerable": true, "norm_id": "N03", "top_score": 0.8947298526763916, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "dense", "qa_id": "QA00620", "style": "paraphrased", "answerable": true, "norm_id": "N03", "top_score": 0.8928453326225281, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "dense", "qa_id": "QA00621", "style": "literal", "answerable": true, "norm_id": "N03", "top_score": 0.891653299331665, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "dense", "qa_id": "QA00622", "style": "paraphrased", "answerable": true, "norm_id": "N03", "top_score": 0.890039324760437, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "dense", "qa_id": "QA00623", "style": "literal", "answerable": true, "norm_id": "N03", "top_score": 0.8749138116836548, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "dense", "qa_id": "QA00624", "style": "paraphrased", "answerable": true, "norm_id": "N03", "top_score": 0.8736200928688049, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "dense", "qa_id": "QA00661", "style": "literal", "answerable": true, "norm_id": "N03", "top_score": 0.9094303846359253, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "dense", "qa_id": "QA00662", "style": "paraphrased", "answerable": true, "norm_id": "N03", "top_score": 0.9101395606994629, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "dense", "qa_id": "QA00673", "style": "literal", "answerable": true, "norm_id": "N03", "top_score": 0.8923391103744507, "hit@1": 0, "hit@3": 0, "hit@5": 0, "hit@10": 0, "rr": 0.0}
+{"retriever": "dense", "qa_id": "QA00674", "style": "paraphrased", "answerable": true, "norm_id": "N03", "top_score": 0.8920531868934631, "hit@1": 0, "hit@3": 0, "hit@5": 0, "hit@10": 0, "rr": 0.0}
+{"retriever": "dense", "qa_id": "QA00715", "style": "literal", "answerable": true, "norm_id": "N04", "top_score": 0.903106689453125, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "dense", "qa_id": "QA00716", "style": "paraphrased", "answerable": true, "norm_id": "N04", "top_score": 0.9039996862411499, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "dense", "qa_id": "QA00717", "style": "literal", "answerable": true, "norm_id": "N04", "top_score": 0.9081739187240601, "hit@1": 0, "hit@3": 0, "hit@5": 0, "hit@10": 1, "rr": 0.16666666666666666}
+{"retriever": "dense", "qa_id": "QA00718", "style": "paraphrased", "answerable": true, "norm_id": "N04", "top_score": 0.9091658592224121, "hit@1": 0, "hit@3": 0, "hit@5": 0, "hit@10": 1, "rr": 0.16666666666666666}
+{"retriever": "dense", "qa_id": "QA00719", "style": "literal", "answerable": true, "norm_id": "N04", "top_score": 0.9453909397125244, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "dense", "qa_id": "QA00720", "style": "paraphrased", "answerable": true, "norm_id": "N04", "top_score": 0.9475342035293579, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "dense", "qa_id": "QA00731", "style": "literal", "answerable": true, "norm_id": "N04", "top_score": 0.8960810899734497, "hit@1": 0, "hit@3": 0, "hit@5": 0, "hit@10": 1, "rr": 0.16666666666666666}
+{"retriever": "dense", "qa_id": "QA00732", "style": "paraphrased", "answerable": true, "norm_id": "N04", "top_score": 0.8957456350326538, "hit@1": 0, "hit@3": 0, "hit@5": 0, "hit@10": 1, "rr": 0.16666666666666666}
+{"retriever": "dense", "qa_id": "QA00781", "style": "literal", "answerable": true, "norm_id": "N05", "top_score": 0.842708945274353, "hit@1": 0, "hit@3": 0, "hit@5": 0, "hit@10": 0, "rr": 0.0}
+{"retriever": "dense", "qa_id": "QA00782", "style": "paraphrased", "answerable": true, "norm_id": "N05", "top_score": 0.8256978392601013, "hit@1": 0, "hit@3": 0, "hit@5": 0, "hit@10": 0, "rr": 0.0}
+{"retriever": "dense", "qa_id": "QA00783", "style": "literal", "answerable": true, "norm_id": "N05", "top_score": 0.8433930277824402, "hit@1": 0, "hit@3": 0, "hit@5": 1, "hit@10": 1, "rr": 0.25}
+{"retriever": "dense", "qa_id": "QA00784", "style": "paraphrased", "answerable": true, "norm_id": "N05", "top_score": 0.8417762517929077, "hit@1": 0, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 0.3333333333333333}
+{"retriever": "dense", "qa_id": "QA00785", "style": "literal", "answerable": true, "norm_id": "N05", "top_score": 0.8713433146476746, "hit@1": 0, "hit@3": 0, "hit@5": 0, "hit@10": 1, "rr": 0.125}
+{"retriever": "dense", "qa_id": "QA00786", "style": "paraphrased", "answerable": true, "norm_id": "N05", "top_score": 0.8701517581939697, "hit@1": 0, "hit@3": 0, "hit@5": 0, "hit@10": 1, "rr": 0.14285714285714285}
+{"retriever": "dense", "qa_id": "QA00787", "style": "literal", "answerable": true, "norm_id": "N05", "top_score": 0.8851379156112671, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "dense", "qa_id": "QA00788", "style": "paraphrased", "answerable": true, "norm_id": "N05", "top_score": 0.8856989145278931, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "dense", "qa_id": "QA00799", "style": "literal", "answerable": true, "norm_id": "N05", "top_score": 0.8530259728431702, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "dense", "qa_id": "QA00800", "style": "paraphrased", "answerable": true, "norm_id": "N05", "top_score": 0.8530022501945496, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "dense", "qa_id": "QA00847", "style": "literal", "answerable": true, "norm_id": "N06", "top_score": 0.91587895154953, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "dense", "qa_id": "QA00848", "style": "paraphrased", "answerable": true, "norm_id": "N06", "top_score": 0.9173837304115295, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "dense", "qa_id": "QA00849", "style": "literal", "answerable": true, "norm_id": "N06", "top_score": 0.8966619372367859, "hit@1": 0, "hit@3": 0, "hit@5": 1, "hit@10": 1, "rr": 0.2}
+{"retriever": "dense", "qa_id": "QA00850", "style": "paraphrased", "answerable": true, "norm_id": "N06", "top_score": 0.8953155279159546, "hit@1": 0, "hit@3": 0, "hit@5": 1, "hit@10": 1, "rr": 0.2}
+{"retriever": "dense", "qa_id": "QA00851", "style": "literal", "answerable": true, "norm_id": "N06", "top_score": 0.8932270407676697, "hit@1": 0, "hit@3": 0, "hit@5": 0, "hit@10": 0, "rr": 0.0}
+{"retriever": "dense", "qa_id": "QA00852", "style": "paraphrased", "answerable": true, "norm_id": "N06", "top_score": 0.8921305537223816, "hit@1": 0, "hit@3": 0, "hit@5": 0, "hit@10": 0, "rr": 0.0}
+{"retriever": "dense", "qa_id": "QA00853", "style": "literal", "answerable": true, "norm_id": "N06", "top_score": 0.8968173265457153, "hit@1": 0, "hit@3": 0, "hit@5": 0, "hit@10": 0, "rr": 0.0}
+{"retriever": "dense", "qa_id": "QA00854", "style": "paraphrased", "answerable": true, "norm_id": "N06", "top_score": 0.8956371545791626, "hit@1": 0, "hit@3": 0, "hit@5": 0, "hit@10": 0, "rr": 0.0}
+{"retriever": "dense", "qa_id": "QA00855", "style": "literal", "answerable": true, "norm_id": "N06", "top_score": 0.9013066291809082, "hit@1": 0, "hit@3": 0, "hit@5": 0, "hit@10": 0, "rr": 0.0}
+{"retriever": "dense", "qa_id": "QA00856", "style": "paraphrased", "answerable": true, "norm_id": "N06", "top_score": 0.8828365802764893, "hit@1": 0, "hit@3": 0, "hit@5": 0, "hit@10": 0, "rr": 0.0}
+{"retriever": "dense", "qa_id": "QA00875", "style": "literal", "answerable": true, "norm_id": "N06", "top_score": 0.8914824724197388, "hit@1": 0, "hit@3": 0, "hit@5": 0, "hit@10": 0, "rr": 0.0}
+{"retriever": "dense", "qa_id": "QA00876", "style": "paraphrased", "answerable": true, "norm_id": "N06", "top_score": 0.8935450315475464, "hit@1": 0, "hit@3": 0, "hit@5": 0, "hit@10": 0, "rr": 0.0}
+{"retriever": "dense", "qa_id": "QA01013", "style": "literal", "answerable": true, "norm_id": "N07", "top_score": 0.8825517892837524, "hit@1": 0, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 0.5}
+{"retriever": "dense", "qa_id": "QA01014", "style": "paraphrased", "answerable": true, "norm_id": "N07", "top_score": 0.8800494074821472, "hit@1": 0, "hit@3": 0, "hit@5": 1, "hit@10": 1, "rr": 0.2}
+{"retriever": "dense", "qa_id": "QA01065", "style": "literal", "answerable": true, "norm_id": "N07", "top_score": 0.9034931659698486, "hit@1": 0, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 0.3333333333333333}
+{"retriever": "dense", "qa_id": "QA01066", "style": "paraphrased", "answerable": true, "norm_id": "N07", "top_score": 0.9037404656410217, "hit@1": 0, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 0.3333333333333333}
+{"retriever": "dense", "qa_id": "QA01067", "style": "literal", "answerable": true, "norm_id": "N07", "top_score": 0.9205764532089233, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "dense", "qa_id": "QA01068", "style": "paraphrased", "answerable": true, "norm_id": "N07", "top_score": 0.9210759401321411, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "dense", "qa_id": "QA01069", "style": "literal", "answerable": true, "norm_id": "N07", "top_score": 0.9278022050857544, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "dense", "qa_id": "QA01070", "style": "paraphrased", "answerable": true, "norm_id": "N07", "top_score": 0.9286633729934692, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "dense", "qa_id": "QA01071", "style": "literal", "answerable": true, "norm_id": "N07", "top_score": 0.8893846273422241, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "dense", "qa_id": "QA01072", "style": "paraphrased", "answerable": true, "norm_id": "N07", "top_score": 0.8905103206634521, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "dense", "qa_id": "QA01103", "style": "literal", "answerable": true, "norm_id": "N07", "top_score": 0.9144725799560547, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "dense", "qa_id": "QA01104", "style": "paraphrased", "answerable": true, "norm_id": "N07", "top_score": 0.9149772524833679, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "dense", "qa_id": "QA01105", "style": "literal", "answerable": true, "norm_id": "N07", "top_score": 0.9094035029411316, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "dense", "qa_id": "QA01106", "style": "paraphrased", "answerable": true, "norm_id": "N07", "top_score": 0.9066294431686401, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "dense", "qa_id": "QA01107", "style": "literal", "answerable": true, "norm_id": "N07", "top_score": 0.896888256072998, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "dense", "qa_id": "QA01108", "style": "paraphrased", "answerable": true, "norm_id": "N07", "top_score": 0.896132230758667, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "dense", "qa_id": "QA01109", "style": "literal", "answerable": true, "norm_id": "N07", "top_score": 0.9214112758636475, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "dense", "qa_id": "QA01110", "style": "paraphrased", "answerable": true, "norm_id": "N07", "top_score": 0.9212193489074707, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "dense", "qa_id": "QA01111", "style": "literal", "answerable": true, "norm_id": "N07", "top_score": 0.9045220613479614, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "dense", "qa_id": "QA01112", "style": "paraphrased", "answerable": true, "norm_id": "N07", "top_score": 0.9023922681808472, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "dense", "qa_id": "QA01113", "style": "literal", "answerable": true, "norm_id": "N07", "top_score": 0.9026830196380615, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "dense", "qa_id": "QA01114", "style": "paraphrased", "answerable": true, "norm_id": "N07", "top_score": 0.9021953344345093, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "dense", "qa_id": "QA01115", "style": "literal", "answerable": true, "norm_id": "N07", "top_score": 0.8940061926841736, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "dense", "qa_id": "QA01116", "style": "paraphrased", "answerable": true, "norm_id": "N07", "top_score": 0.8949942588806152, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "dense", "qa_id": "QA01117", "style": "literal", "answerable": true, "norm_id": "N07", "top_score": 0.9150190949440002, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "dense", "qa_id": "QA01118", "style": "paraphrased", "answerable": true, "norm_id": "N07", "top_score": 0.9142481088638306, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "dense", "qa_id": "QA01285", "style": "literal", "answerable": true, "norm_id": "N07", "top_score": 0.9072365760803223, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "dense", "qa_id": "QA01286", "style": "paraphrased", "answerable": true, "norm_id": "N07", "top_score": 0.9050685167312622, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "dense", "qa_id": "QA01287", "style": "literal", "answerable": true, "norm_id": "N07", "top_score": 0.9041786789894104, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "dense", "qa_id": "QA01288", "style": "paraphrased", "answerable": true, "norm_id": "N07", "top_score": 0.9021819829940796, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "dense", "qa_id": "QA01289", "style": "literal", "answerable": true, "norm_id": "N07", "top_score": 0.865978479385376, "hit@1": 0, "hit@3": 0, "hit@5": 0, "hit@10": 0, "rr": 0.0}
+{"retriever": "dense", "qa_id": "QA01290", "style": "paraphrased", "answerable": true, "norm_id": "N07", "top_score": 0.8668023347854614, "hit@1": 0, "hit@3": 0, "hit@5": 0, "hit@10": 0, "rr": 0.0}
+{"retriever": "dense", "qa_id": "QA01291", "style": "literal", "answerable": true, "norm_id": "N07", "top_score": 0.9041223526000977, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "dense", "qa_id": "QA01292", "style": "paraphrased", "answerable": true, "norm_id": "N07", "top_score": 0.8987277746200562, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "dense", "qa_id": "QA01293", "style": "literal", "answerable": true, "norm_id": "N07", "top_score": 0.9236095547676086, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "dense", "qa_id": "QA01294", "style": "paraphrased", "answerable": true, "norm_id": "N07", "top_score": 0.9249715209007263, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "dense", "qa_id": "QA01295", "style": "literal", "answerable": true, "norm_id": "N07", "top_score": 0.9369785785675049, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "dense", "qa_id": "QA01296", "style": "paraphrased", "answerable": true, "norm_id": "N07", "top_score": 0.9321118593215942, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "dense", "qa_id": "QA01297", "style": "literal", "answerable": true, "norm_id": "N07", "top_score": 0.9226279258728027, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "dense", "qa_id": "QA01298", "style": "paraphrased", "answerable": true, "norm_id": "N07", "top_score": 0.9241652488708496, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "dense", "qa_id": "QA01299", "style": "literal", "answerable": true, "norm_id": "N07", "top_score": 0.9237604737281799, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "dense", "qa_id": "QA01300", "style": "paraphrased", "answerable": true, "norm_id": "N07", "top_score": 0.9257828593254089, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "dense", "qa_id": "QA01301", "style": "literal", "answerable": true, "norm_id": "N07", "top_score": 0.8966412544250488, "hit@1": 0, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 0.5}
+{"retriever": "dense", "qa_id": "QA01302", "style": "paraphrased", "answerable": true, "norm_id": "N07", "top_score": 0.8965644240379333, "hit@1": 0, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 0.5}
+{"retriever": "dense", "qa_id": "QA01303", "style": "literal", "answerable": true, "norm_id": "N07", "top_score": 0.9313707947731018, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "dense", "qa_id": "QA01304", "style": "paraphrased", "answerable": true, "norm_id": "N07", "top_score": 0.9318398833274841, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "dense", "qa_id": "QA01305", "style": "literal", "answerable": true, "norm_id": "N07", "top_score": 0.910952627658844, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "dense", "qa_id": "QA01306", "style": "paraphrased", "answerable": true, "norm_id": "N07", "top_score": 0.9126660823822021, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "dense", "qa_id": "QA01307", "style": "literal", "answerable": true, "norm_id": "N07", "top_score": 0.903572678565979, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "dense", "qa_id": "QA01308", "style": "paraphrased", "answerable": true, "norm_id": "N07", "top_score": 0.9050496816635132, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "dense", "qa_id": "QA01309", "style": "literal", "answerable": true, "norm_id": "N07", "top_score": 0.8590251207351685, "hit@1": 0, "hit@3": 0, "hit@5": 0, "hit@10": 0, "rr": 0.0}
+{"retriever": "dense", "qa_id": "QA01310", "style": "paraphrased", "answerable": true, "norm_id": "N07", "top_score": 0.8575097322463989, "hit@1": 0, "hit@3": 0, "hit@5": 0, "hit@10": 0, "rr": 0.0}
+{"retriever": "dense", "qa_id": "QA01311", "style": "literal", "answerable": true, "norm_id": "N07", "top_score": 0.9119395017623901, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "dense", "qa_id": "QA01312", "style": "paraphrased", "answerable": true, "norm_id": "N07", "top_score": 0.9130316972732544, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "dense", "qa_id": "QA01313", "style": "literal", "answerable": true, "norm_id": "N07", "top_score": 0.9121253490447998, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "dense", "qa_id": "QA01314", "style": "paraphrased", "answerable": true, "norm_id": "N07", "top_score": 0.9131114482879639, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "dense", "qa_id": "QA01323", "style": "literal", "answerable": true, "norm_id": "N07", "top_score": 0.8808202743530273, "hit@1": 0, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 0.5}
+{"retriever": "dense", "qa_id": "QA01324", "style": "paraphrased", "answerable": true, "norm_id": "N07", "top_score": 0.8807337284088135, "hit@1": 0, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 0.5}
+{"retriever": "dense", "qa_id": "QA01325", "style": "literal", "answerable": true, "norm_id": "N07", "top_score": 0.8894748687744141, "hit@1": 0, "hit@3": 0, "hit@5": 1, "hit@10": 1, "rr": 0.25}
+{"retriever": "dense", "qa_id": "QA01326", "style": "paraphrased", "answerable": true, "norm_id": "N07", "top_score": 0.8898289799690247, "hit@1": 0, "hit@3": 0, "hit@5": 1, "hit@10": 1, "rr": 0.25}
+{"retriever": "dense", "qa_id": "QA01327", "style": "literal", "answerable": true, "norm_id": "N07", "top_score": 0.9148719310760498, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "dense", "qa_id": "QA01328", "style": "paraphrased", "answerable": true, "norm_id": "N07", "top_score": 0.91569983959198, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "dense", "qa_id": "QA01329", "style": "literal", "answerable": true, "norm_id": "N07", "top_score": 0.8999972343444824, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "dense", "qa_id": "QA01330", "style": "paraphrased", "answerable": true, "norm_id": "N07", "top_score": 0.9006960391998291, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "dense", "qa_id": "QA01331", "style": "literal", "answerable": true, "norm_id": "N07", "top_score": 0.8701997995376587, "hit@1": 0, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 0.5}
+{"retriever": "dense", "qa_id": "QA01332", "style": "paraphrased", "answerable": true, "norm_id": "N07", "top_score": 0.870226263999939, "hit@1": 0, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 0.5}
+{"retriever": "dense", "qa_id": "QA01333", "style": "literal", "answerable": true, "norm_id": "N07", "top_score": 0.8936247229576111, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "dense", "qa_id": "QA01334", "style": "paraphrased", "answerable": true, "norm_id": "N07", "top_score": 0.8930031061172485, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "dense", "qa_id": "QA01335", "style": "literal", "answerable": true, "norm_id": "N07", "top_score": 0.9041024446487427, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "dense", "qa_id": "QA01336", "style": "paraphrased", "answerable": true, "norm_id": "N07", "top_score": 0.9035253524780273, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "dense", "qa_id": "QA01337", "style": "literal", "answerable": true, "norm_id": "N07", "top_score": 0.8922585248947144, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "dense", "qa_id": "QA01338", "style": "paraphrased", "answerable": true, "norm_id": "N07", "top_score": 0.8911678791046143, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "dense", "qa_id": "QA01339", "style": "literal", "answerable": true, "norm_id": "N07", "top_score": 0.9422304630279541, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "dense", "qa_id": "QA01340", "style": "paraphrased", "answerable": true, "norm_id": "N07", "top_score": 0.9427390098571777, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "dense", "qa_id": "QA01341", "style": "literal", "answerable": true, "norm_id": "N07", "top_score": 0.9069663286209106, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "dense", "qa_id": "QA01342", "style": "paraphrased", "answerable": true, "norm_id": "N07", "top_score": 0.9086495637893677, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "dense", "qa_id": "QA01343", "style": "literal", "answerable": true, "norm_id": "N07", "top_score": 0.8796019554138184, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "dense", "qa_id": "QA01344", "style": "paraphrased", "answerable": true, "norm_id": "N07", "top_score": 0.8792968392372131, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "dense", "qa_id": "QA01345", "style": "literal", "answerable": true, "norm_id": "N07", "top_score": 0.8993000984191895, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "dense", "qa_id": "QA01346", "style": "paraphrased", "answerable": true, "norm_id": "N07", "top_score": 0.8981553316116333, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "dense", "qa_id": "QA01423", "style": "literal", "answerable": true, "norm_id": "N07", "top_score": 0.8711008429527283, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "dense", "qa_id": "QA01424", "style": "paraphrased", "answerable": true, "norm_id": "N07", "top_score": 0.8694800138473511, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "dense", "qa_id": "QA01433", "style": "literal", "answerable": false, "norm_id": null, "top_score": 0.8217349052429199}
+{"retriever": "dense", "qa_id": "QA01434", "style": "paraphrased", "answerable": false, "norm_id": null, "top_score": 0.8121759295463562}
+{"retriever": "dense", "qa_id": "QA01435", "style": "literal", "answerable": false, "norm_id": null, "top_score": 0.8186213374137878}
+{"retriever": "dense", "qa_id": "QA01449", "style": "literal", "answerable": false, "norm_id": null, "top_score": 0.811028242111206}
+{"retriever": "dense", "qa_id": "QA01450", "style": "paraphrased", "answerable": false, "norm_id": null, "top_score": 0.812347412109375}
+{"retriever": "dense", "qa_id": "QA01453", "style": "literal", "answerable": false, "norm_id": null, "top_score": 0.8179527521133423}
+{"retriever": "dense", "qa_id": "QA01455", "style": "literal", "answerable": false, "norm_id": null, "top_score": 0.8159242868423462}
+{"retriever": "dense", "qa_id": "QA01462", "style": "paraphrased", "answerable": false, "norm_id": null, "top_score": 0.8100842237472534}
+{"retriever": "dense", "qa_id": "QA01477", "style": "literal", "answerable": false, "norm_id": null, "top_score": 0.8272181749343872}
+{"retriever": "dense", "qa_id": "QA01482", "style": "paraphrased", "answerable": false, "norm_id": null, "top_score": 0.8160948157310486}
+{"retriever": "dense", "qa_id": "QA01483", "style": "literal", "answerable": false, "norm_id": null, "top_score": 0.8045384883880615}
+{"retriever": "dense", "qa_id": "QA01484", "style": "paraphrased", "answerable": false, "norm_id": null, "top_score": 0.8311820030212402}
+{"retriever": "dense", "qa_id": "QA01486", "style": "paraphrased", "answerable": false, "norm_id": null, "top_score": 0.8227041959762573}
+{"retriever": "dense", "qa_id": "QA01489", "style": "literal", "answerable": false, "norm_id": null, "top_score": 0.8259454965591431}
+{"retriever": "dense", "qa_id": "QA01497", "style": "literal", "answerable": false, "norm_id": null, "top_score": 0.8081387281417847}
+{"retriever": "dense", "qa_id": "QA01534", "style": "paraphrased", "answerable": false, "norm_id": null, "top_score": 0.8160780072212219}
+{"retriever": "dense", "qa_id": "QA01535", "style": "literal", "answerable": false, "norm_id": null, "top_score": 0.817486047744751}
+{"retriever": "dense", "qa_id": "QA01541", "style": "literal", "answerable": false, "norm_id": null, "top_score": 0.8250019550323486}
+{"retriever": "dense", "qa_id": "QA01556", "style": "paraphrased", "answerable": false, "norm_id": null, "top_score": 0.8136829137802124}
+{"retriever": "dense", "qa_id": "QA01566", "style": "paraphrased", "answerable": false, "norm_id": null, "top_score": 0.830255389213562}
+{"retriever": "dense", "qa_id": "QA01570", "style": "paraphrased", "answerable": false, "norm_id": null, "top_score": 0.8381379842758179}
+{"retriever": "dense", "qa_id": "QA01578", "style": "paraphrased", "answerable": false, "norm_id": null, "top_score": 0.803149938583374}
+{"retriever": "dense", "qa_id": "QA01581", "style": "literal", "answerable": false, "norm_id": null, "top_score": 0.8080393075942993}
+{"retriever": "dense", "qa_id": "QA01590", "style": "paraphrased", "answerable": false, "norm_id": null, "top_score": 0.7950936555862427}
+{"retriever": "dense", "qa_id": "QA01593", "style": "literal", "answerable": false, "norm_id": null, "top_score": 0.7931801676750183}
+{"retriever": "dense", "qa_id": "QA01600", "style": "paraphrased", "answerable": false, "norm_id": null, "top_score": 0.8017336130142212}
+{"retriever": "dense", "qa_id": "QA01610", "style": "paraphrased", "answerable": false, "norm_id": null, "top_score": 0.8323714733123779}
+{"retriever": "dense", "qa_id": "QA01616", "style": "paraphrased", "answerable": false, "norm_id": null, "top_score": 0.8277373909950256}
+{"retriever": "dense", "qa_id": "QA01618", "style": "paraphrased", "answerable": false, "norm_id": null, "top_score": 0.8084886074066162}
+{"retriever": "hybrid", "qa_id": "QA00057", "style": "literal", "answerable": true, "norm_id": "N01", "top_score": 0.03278688524590164, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA00058", "style": "paraphrased", "answerable": true, "norm_id": "N01", "top_score": 0.03278688524590164, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA00059", "style": "literal", "answerable": true, "norm_id": "N01", "top_score": 0.03278688524590164, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA00060", "style": "paraphrased", "answerable": true, "norm_id": "N01", "top_score": 0.03252247488101534, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA00061", "style": "literal", "answerable": true, "norm_id": "N01", "top_score": 0.03278688524590164, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA00062", "style": "paraphrased", "answerable": true, "norm_id": "N01", "top_score": 0.03278688524590164, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA00073", "style": "literal", "answerable": true, "norm_id": "N01", "top_score": 0.03278688524590164, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA00074", "style": "paraphrased", "answerable": true, "norm_id": "N01", "top_score": 0.03278688524590164, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA00075", "style": "literal", "answerable": true, "norm_id": "N01", "top_score": 0.03278688524590164, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA00076", "style": "paraphrased", "answerable": true, "norm_id": "N01", "top_score": 0.03278688524590164, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA00077", "style": "literal", "answerable": true, "norm_id": "N01", "top_score": 0.032018442622950824, "hit@1": 0, "hit@3": 0, "hit@5": 0, "hit@10": 1, "rr": 0.14285714285714285}
+{"retriever": "hybrid", "qa_id": "QA00078", "style": "paraphrased", "answerable": true, "norm_id": "N01", "top_score": 0.031099324975891997, "hit@1": 0, "hit@3": 0, "hit@5": 0, "hit@10": 0, "rr": 0.0}
+{"retriever": "hybrid", "qa_id": "QA00079", "style": "literal", "answerable": true, "norm_id": "N01", "top_score": 0.03278688524590164, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA00080", "style": "paraphrased", "answerable": true, "norm_id": "N01", "top_score": 0.03278688524590164, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA00083", "style": "literal", "answerable": true, "norm_id": "N02", "top_score": 0.031544957774465976, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA00084", "style": "paraphrased", "answerable": true, "norm_id": "N02", "top_score": 0.031754032258064516, "hit@1": 0, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 0.5}
+{"retriever": "hybrid", "qa_id": "QA00085", "style": "literal", "answerable": true, "norm_id": "N02", "top_score": 0.03278688524590164, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA00086", "style": "paraphrased", "answerable": true, "norm_id": "N02", "top_score": 0.03278688524590164, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA00087", "style": "literal", "answerable": true, "norm_id": "N02", "top_score": 0.03278688524590164, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA00088", "style": "paraphrased", "answerable": true, "norm_id": "N02", "top_score": 0.03278688524590164, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA00089", "style": "literal", "answerable": true, "norm_id": "N02", "top_score": 0.03278688524590164, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA00090", "style": "paraphrased", "answerable": true, "norm_id": "N02", "top_score": 0.03278688524590164, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA00131", "style": "literal", "answerable": true, "norm_id": "N02", "top_score": 0.031544957774465976, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA00132", "style": "paraphrased", "answerable": true, "norm_id": "N02", "top_score": 0.032266458495966696, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA00133", "style": "literal", "answerable": true, "norm_id": "N02", "top_score": 0.03278688524590164, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA00134", "style": "paraphrased", "answerable": true, "norm_id": "N02", "top_score": 0.03278688524590164, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA00135", "style": "literal", "answerable": true, "norm_id": "N02", "top_score": 0.03278688524590164, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA00136", "style": "paraphrased", "answerable": true, "norm_id": "N02", "top_score": 0.03278688524590164, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA00137", "style": "literal", "answerable": true, "norm_id": "N02", "top_score": 0.030776515151515152, "hit@1": 0, "hit@3": 0, "hit@5": 0, "hit@10": 0, "rr": 0.0}
+{"retriever": "hybrid", "qa_id": "QA00138", "style": "paraphrased", "answerable": true, "norm_id": "N02", "top_score": 0.03252247488101534, "hit@1": 0, "hit@3": 0, "hit@5": 0, "hit@10": 0, "rr": 0.0}
+{"retriever": "hybrid", "qa_id": "QA00139", "style": "literal", "answerable": true, "norm_id": "N02", "top_score": 0.03278688524590164, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA00140", "style": "paraphrased", "answerable": true, "norm_id": "N02", "top_score": 0.03278688524590164, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA00141", "style": "literal", "answerable": true, "norm_id": "N02", "top_score": 0.03278688524590164, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA00142", "style": "paraphrased", "answerable": true, "norm_id": "N02", "top_score": 0.03278688524590164, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA00143", "style": "literal", "answerable": true, "norm_id": "N02", "top_score": 0.03278688524590164, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA00144", "style": "paraphrased", "answerable": true, "norm_id": "N02", "top_score": 0.03278688524590164, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA00145", "style": "literal", "answerable": true, "norm_id": "N02", "top_score": 0.03278688524590164, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA00146", "style": "paraphrased", "answerable": true, "norm_id": "N02", "top_score": 0.03278688524590164, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA00147", "style": "literal", "answerable": true, "norm_id": "N02", "top_score": 0.030117753623188408, "hit@1": 0, "hit@3": 0, "hit@5": 0, "hit@10": 0, "rr": 0.0}
+{"retriever": "hybrid", "qa_id": "QA00148", "style": "paraphrased", "answerable": true, "norm_id": "N02", "top_score": 0.02928692699490662, "hit@1": 0, "hit@3": 0, "hit@5": 0, "hit@10": 0, "rr": 0.0}
+{"retriever": "hybrid", "qa_id": "QA00149", "style": "literal", "answerable": true, "norm_id": "N02", "top_score": 0.03278688524590164, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA00150", "style": "paraphrased", "answerable": true, "norm_id": "N02", "top_score": 0.03278688524590164, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA00151", "style": "literal", "answerable": true, "norm_id": "N02", "top_score": 0.03278688524590164, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA00152", "style": "paraphrased", "answerable": true, "norm_id": "N02", "top_score": 0.03278688524590164, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA00285", "style": "literal", "answerable": true, "norm_id": "N02", "top_score": 0.03278688524590164, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA00286", "style": "paraphrased", "answerable": true, "norm_id": "N02", "top_score": 0.03278688524590164, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA00287", "style": "literal", "answerable": true, "norm_id": "N02", "top_score": 0.03278688524590164, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA00288", "style": "paraphrased", "answerable": true, "norm_id": "N02", "top_score": 0.03278688524590164, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA00289", "style": "literal", "answerable": true, "norm_id": "N02", "top_score": 0.03252247488101534, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA00290", "style": "paraphrased", "answerable": true, "norm_id": "N02", "top_score": 0.03252247488101534, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA00291", "style": "literal", "answerable": true, "norm_id": "N02", "top_score": 0.032266458495966696, "hit@1": 0, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 0.5}
+{"retriever": "hybrid", "qa_id": "QA00292", "style": "paraphrased", "answerable": true, "norm_id": "N02", "top_score": 0.03225806451612903, "hit@1": 0, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 0.5}
+{"retriever": "hybrid", "qa_id": "QA00293", "style": "literal", "answerable": true, "norm_id": "N02", "top_score": 0.03252247488101534, "hit@1": 0, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 0.3333333333333333}
+{"retriever": "hybrid", "qa_id": "QA00294", "style": "paraphrased", "answerable": true, "norm_id": "N02", "top_score": 0.03278688524590164, "hit@1": 0, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 0.3333333333333333}
+{"retriever": "hybrid", "qa_id": "QA00295", "style": "literal", "answerable": true, "norm_id": "N02", "top_score": 0.03278688524590164, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA00296", "style": "paraphrased", "answerable": true, "norm_id": "N02", "top_score": 0.03278688524590164, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA00297", "style": "literal", "answerable": true, "norm_id": "N02", "top_score": 0.03252247488101534, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA00298", "style": "paraphrased", "answerable": true, "norm_id": "N02", "top_score": 0.03252247488101534, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA00407", "style": "literal", "answerable": true, "norm_id": "N03", "top_score": 0.03177805800756621, "hit@1": 0, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 0.5}
+{"retriever": "hybrid", "qa_id": "QA00408", "style": "paraphrased", "answerable": true, "norm_id": "N03", "top_score": 0.03200204813108039, "hit@1": 0, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 0.5}
+{"retriever": "hybrid", "qa_id": "QA00409", "style": "literal", "answerable": true, "norm_id": "N03", "top_score": 0.032018442622950824, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA00410", "style": "paraphrased", "answerable": true, "norm_id": "N03", "top_score": 0.031544957774465976, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA00411", "style": "literal", "answerable": true, "norm_id": "N03", "top_score": 0.03278688524590164, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA00412", "style": "paraphrased", "answerable": true, "norm_id": "N03", "top_score": 0.03200204813108039, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA00413", "style": "literal", "answerable": true, "norm_id": "N03", "top_score": 0.03177805800756621, "hit@1": 0, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 0.3333333333333333}
+{"retriever": "hybrid", "qa_id": "QA00414", "style": "paraphrased", "answerable": true, "norm_id": "N03", "top_score": 0.030536130536130537, "hit@1": 0, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 0.3333333333333333}
+{"retriever": "hybrid", "qa_id": "QA00415", "style": "literal", "answerable": true, "norm_id": "N03", "top_score": 0.03252247488101534, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA00416", "style": "paraphrased", "answerable": true, "norm_id": "N03", "top_score": 0.03252247488101534, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA00433", "style": "literal", "answerable": true, "norm_id": "N03", "top_score": 0.03278688524590164, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA00434", "style": "paraphrased", "answerable": true, "norm_id": "N03", "top_score": 0.03278688524590164, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA00435", "style": "literal", "answerable": true, "norm_id": "N03", "top_score": 0.03278688524590164, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA00436", "style": "paraphrased", "answerable": true, "norm_id": "N03", "top_score": 0.03278688524590164, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA00445", "style": "literal", "answerable": true, "norm_id": "N03", "top_score": 0.03278688524590164, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA00446", "style": "paraphrased", "answerable": true, "norm_id": "N03", "top_score": 0.03278688524590164, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA00483", "style": "literal", "answerable": true, "norm_id": "N03", "top_score": 0.03278688524590164, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA00484", "style": "paraphrased", "answerable": true, "norm_id": "N03", "top_score": 0.03278688524590164, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA00485", "style": "literal", "answerable": true, "norm_id": "N03", "top_score": 0.03278688524590164, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA00486", "style": "paraphrased", "answerable": true, "norm_id": "N03", "top_score": 0.03278688524590164, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA00487", "style": "literal", "answerable": true, "norm_id": "N03", "top_score": 0.03278688524590164, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA00488", "style": "paraphrased", "answerable": true, "norm_id": "N03", "top_score": 0.03278688524590164, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA00489", "style": "literal", "answerable": true, "norm_id": "N03", "top_score": 0.03278688524590164, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA00490", "style": "paraphrased", "answerable": true, "norm_id": "N03", "top_score": 0.03278688524590164, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA00491", "style": "literal", "answerable": true, "norm_id": "N03", "top_score": 0.03278688524590164, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA00492", "style": "paraphrased", "answerable": true, "norm_id": "N03", "top_score": 0.03278688524590164, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA00493", "style": "literal", "answerable": true, "norm_id": "N03", "top_score": 0.03278688524590164, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA00494", "style": "paraphrased", "answerable": true, "norm_id": "N03", "top_score": 0.03278688524590164, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA00495", "style": "literal", "answerable": true, "norm_id": "N03", "top_score": 0.03278688524590164, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA00496", "style": "paraphrased", "answerable": true, "norm_id": "N03", "top_score": 0.03278688524590164, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA00615", "style": "literal", "answerable": true, "norm_id": "N03", "top_score": 0.03278688524590164, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA00616", "style": "paraphrased", "answerable": true, "norm_id": "N03", "top_score": 0.03278688524590164, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA00617", "style": "literal", "answerable": true, "norm_id": "N03", "top_score": 0.03278688524590164, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA00618", "style": "paraphrased", "answerable": true, "norm_id": "N03", "top_score": 0.03278688524590164, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA00619", "style": "literal", "answerable": true, "norm_id": "N03", "top_score": 0.03278688524590164, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA00620", "style": "paraphrased", "answerable": true, "norm_id": "N03", "top_score": 0.03278688524590164, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA00621", "style": "literal", "answerable": true, "norm_id": "N03", "top_score": 0.03278688524590164, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA00622", "style": "paraphrased", "answerable": true, "norm_id": "N03", "top_score": 0.03278688524590164, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA00623", "style": "literal", "answerable": true, "norm_id": "N03", "top_score": 0.03278688524590164, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA00624", "style": "paraphrased", "answerable": true, "norm_id": "N03", "top_score": 0.03278688524590164, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA00661", "style": "literal", "answerable": true, "norm_id": "N03", "top_score": 0.03278688524590164, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA00662", "style": "paraphrased", "answerable": true, "norm_id": "N03", "top_score": 0.03278688524590164, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA00673", "style": "literal", "answerable": true, "norm_id": "N03", "top_score": 0.03200204813108039, "hit@1": 0, "hit@3": 0, "hit@5": 0, "hit@10": 1, "rr": 0.14285714285714285}
+{"retriever": "hybrid", "qa_id": "QA00674", "style": "paraphrased", "answerable": true, "norm_id": "N03", "top_score": 0.03125763125763126, "hit@1": 0, "hit@3": 0, "hit@5": 1, "hit@10": 1, "rr": 0.2}
+{"retriever": "hybrid", "qa_id": "QA00715", "style": "literal", "answerable": true, "norm_id": "N04", "top_score": 0.03278688524590164, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA00716", "style": "paraphrased", "answerable": true, "norm_id": "N04", "top_score": 0.03278688524590164, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA00717", "style": "literal", "answerable": true, "norm_id": "N04", "top_score": 0.032018442622950824, "hit@1": 0, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 0.5}
+{"retriever": "hybrid", "qa_id": "QA00718", "style": "paraphrased", "answerable": true, "norm_id": "N04", "top_score": 0.032018442622950824, "hit@1": 0, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 0.5}
+{"retriever": "hybrid", "qa_id": "QA00719", "style": "literal", "answerable": true, "norm_id": "N04", "top_score": 0.03278688524590164, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA00720", "style": "paraphrased", "answerable": true, "norm_id": "N04", "top_score": 0.03278688524590164, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA00731", "style": "literal", "answerable": true, "norm_id": "N04", "top_score": 0.03278688524590164, "hit@1": 0, "hit@3": 0, "hit@5": 0, "hit@10": 1, "rr": 0.16666666666666666}
+{"retriever": "hybrid", "qa_id": "QA00732", "style": "paraphrased", "answerable": true, "norm_id": "N04", "top_score": 0.03278688524590164, "hit@1": 0, "hit@3": 0, "hit@5": 0, "hit@10": 1, "rr": 0.16666666666666666}
+{"retriever": "hybrid", "qa_id": "QA00781", "style": "literal", "answerable": true, "norm_id": "N05", "top_score": 0.02803921568627451, "hit@1": 0, "hit@3": 0, "hit@5": 0, "hit@10": 0, "rr": 0.0}
+{"retriever": "hybrid", "qa_id": "QA00782", "style": "paraphrased", "answerable": true, "norm_id": "N05", "top_score": 0.029551337359792925, "hit@1": 0, "hit@3": 0, "hit@5": 0, "hit@10": 0, "rr": 0.0}
+{"retriever": "hybrid", "qa_id": "QA00783", "style": "literal", "answerable": true, "norm_id": "N05", "top_score": 0.032018442622950824, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA00784", "style": "paraphrased", "answerable": true, "norm_id": "N05", "top_score": 0.032266458495966696, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA00785", "style": "literal", "answerable": true, "norm_id": "N05", "top_score": 0.03200204813108039, "hit@1": 0, "hit@3": 0, "hit@5": 1, "hit@10": 1, "rr": 0.25}
+{"retriever": "hybrid", "qa_id": "QA00786", "style": "paraphrased", "answerable": true, "norm_id": "N05", "top_score": 0.03177805800756621, "hit@1": 0, "hit@3": 0, "hit@5": 1, "hit@10": 1, "rr": 0.25}
+{"retriever": "hybrid", "qa_id": "QA00787", "style": "literal", "answerable": true, "norm_id": "N05", "top_score": 0.03278688524590164, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA00788", "style": "paraphrased", "answerable": true, "norm_id": "N05", "top_score": 0.03278688524590164, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA00799", "style": "literal", "answerable": true, "norm_id": "N05", "top_score": 0.03252247488101534, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA00800", "style": "paraphrased", "answerable": true, "norm_id": "N05", "top_score": 0.03252247488101534, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA00847", "style": "literal", "answerable": true, "norm_id": "N06", "top_score": 0.03278688524590164, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA00848", "style": "paraphrased", "answerable": true, "norm_id": "N06", "top_score": 0.03278688524590164, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA00849", "style": "literal", "answerable": true, "norm_id": "N06", "top_score": 0.032018442622950824, "hit@1": 0, "hit@3": 0, "hit@5": 1, "hit@10": 1, "rr": 0.25}
+{"retriever": "hybrid", "qa_id": "QA00850", "style": "paraphrased", "answerable": true, "norm_id": "N06", "top_score": 0.03177805800756621, "hit@1": 0, "hit@3": 0, "hit@5": 1, "hit@10": 1, "rr": 0.25}
+{"retriever": "hybrid", "qa_id": "QA00851", "style": "literal", "answerable": true, "norm_id": "N06", "top_score": 0.032266458495966696, "hit@1": 0, "hit@3": 0, "hit@5": 0, "hit@10": 0, "rr": 0.0}
+{"retriever": "hybrid", "qa_id": "QA00852", "style": "paraphrased", "answerable": true, "norm_id": "N06", "top_score": 0.031544957774465976, "hit@1": 0, "hit@3": 0, "hit@5": 0, "hit@10": 0, "rr": 0.0}
+{"retriever": "hybrid", "qa_id": "QA00853", "style": "literal", "answerable": true, "norm_id": "N06", "top_score": 0.032266458495966696, "hit@1": 0, "hit@3": 0, "hit@5": 0, "hit@10": 0, "rr": 0.0}
+{"retriever": "hybrid", "qa_id": "QA00854", "style": "paraphrased", "answerable": true, "norm_id": "N06", "top_score": 0.03177805800756621, "hit@1": 0, "hit@3": 0, "hit@5": 0, "hit@10": 0, "rr": 0.0}
+{"retriever": "hybrid", "qa_id": "QA00855", "style": "literal", "answerable": true, "norm_id": "N06", "top_score": 0.03177805800756621, "hit@1": 0, "hit@3": 0, "hit@5": 1, "hit@10": 1, "rr": 0.25}
+{"retriever": "hybrid", "qa_id": "QA00856", "style": "paraphrased", "answerable": true, "norm_id": "N06", "top_score": 0.032266458495966696, "hit@1": 0, "hit@3": 0, "hit@5": 0, "hit@10": 1, "rr": 0.1}
+{"retriever": "hybrid", "qa_id": "QA00875", "style": "literal", "answerable": true, "norm_id": "N06", "top_score": 0.03252247488101534, "hit@1": 0, "hit@3": 0, "hit@5": 0, "hit@10": 1, "rr": 0.1111111111111111}
+{"retriever": "hybrid", "qa_id": "QA00876", "style": "paraphrased", "answerable": true, "norm_id": "N06", "top_score": 0.03252247488101534, "hit@1": 0, "hit@3": 0, "hit@5": 0, "hit@10": 0, "rr": 0.0}
+{"retriever": "hybrid", "qa_id": "QA01013", "style": "literal", "answerable": true, "norm_id": "N07", "top_score": 0.03252247488101534, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA01014", "style": "paraphrased", "answerable": true, "norm_id": "N07", "top_score": 0.03225806451612903, "hit@1": 0, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 0.5}
+{"retriever": "hybrid", "qa_id": "QA01065", "style": "literal", "answerable": true, "norm_id": "N07", "top_score": 0.032266458495966696, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA01066", "style": "paraphrased", "answerable": true, "norm_id": "N07", "top_score": 0.032266458495966696, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA01067", "style": "literal", "answerable": true, "norm_id": "N07", "top_score": 0.03278688524590164, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA01068", "style": "paraphrased", "answerable": true, "norm_id": "N07", "top_score": 0.03278688524590164, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA01069", "style": "literal", "answerable": true, "norm_id": "N07", "top_score": 0.03278688524590164, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA01070", "style": "paraphrased", "answerable": true, "norm_id": "N07", "top_score": 0.03278688524590164, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA01071", "style": "literal", "answerable": true, "norm_id": "N07", "top_score": 0.03278688524590164, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA01072", "style": "paraphrased", "answerable": true, "norm_id": "N07", "top_score": 0.03278688524590164, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA01103", "style": "literal", "answerable": true, "norm_id": "N07", "top_score": 0.03278688524590164, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA01104", "style": "paraphrased", "answerable": true, "norm_id": "N07", "top_score": 0.03278688524590164, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA01105", "style": "literal", "answerable": true, "norm_id": "N07", "top_score": 0.03278688524590164, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA01106", "style": "paraphrased", "answerable": true, "norm_id": "N07", "top_score": 0.03278688524590164, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA01107", "style": "literal", "answerable": true, "norm_id": "N07", "top_score": 0.03278688524590164, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA01108", "style": "paraphrased", "answerable": true, "norm_id": "N07", "top_score": 0.03278688524590164, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA01109", "style": "literal", "answerable": true, "norm_id": "N07", "top_score": 0.03278688524590164, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA01110", "style": "paraphrased", "answerable": true, "norm_id": "N07", "top_score": 0.03278688524590164, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA01111", "style": "literal", "answerable": true, "norm_id": "N07", "top_score": 0.03278688524590164, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA01112", "style": "paraphrased", "answerable": true, "norm_id": "N07", "top_score": 0.03278688524590164, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA01113", "style": "literal", "answerable": true, "norm_id": "N07", "top_score": 0.03278688524590164, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA01114", "style": "paraphrased", "answerable": true, "norm_id": "N07", "top_score": 0.03278688524590164, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA01115", "style": "literal", "answerable": true, "norm_id": "N07", "top_score": 0.03278688524590164, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA01116", "style": "paraphrased", "answerable": true, "norm_id": "N07", "top_score": 0.03278688524590164, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA01117", "style": "literal", "answerable": true, "norm_id": "N07", "top_score": 0.03278688524590164, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA01118", "style": "paraphrased", "answerable": true, "norm_id": "N07", "top_score": 0.03278688524590164, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA01285", "style": "literal", "answerable": true, "norm_id": "N07", "top_score": 0.03278688524590164, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA01286", "style": "paraphrased", "answerable": true, "norm_id": "N07", "top_score": 0.03278688524590164, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA01287", "style": "literal", "answerable": true, "norm_id": "N07", "top_score": 0.03278688524590164, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA01288", "style": "paraphrased", "answerable": true, "norm_id": "N07", "top_score": 0.03278688524590164, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA01289", "style": "literal", "answerable": true, "norm_id": "N07", "top_score": 0.03047794966520434, "hit@1": 0, "hit@3": 0, "hit@5": 0, "hit@10": 1, "rr": 0.14285714285714285}
+{"retriever": "hybrid", "qa_id": "QA01290", "style": "paraphrased", "answerable": true, "norm_id": "N07", "top_score": 0.030621785881252923, "hit@1": 0, "hit@3": 0, "hit@5": 0, "hit@10": 1, "rr": 0.125}
+{"retriever": "hybrid", "qa_id": "QA01291", "style": "literal", "answerable": true, "norm_id": "N07", "top_score": 0.03278688524590164, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA01292", "style": "paraphrased", "answerable": true, "norm_id": "N07", "top_score": 0.03278688524590164, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA01293", "style": "literal", "answerable": true, "norm_id": "N07", "top_score": 0.03278688524590164, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA01294", "style": "paraphrased", "answerable": true, "norm_id": "N07", "top_score": 0.03278688524590164, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA01295", "style": "literal", "answerable": true, "norm_id": "N07", "top_score": 0.03278688524590164, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA01296", "style": "paraphrased", "answerable": true, "norm_id": "N07", "top_score": 0.03278688524590164, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA01297", "style": "literal", "answerable": true, "norm_id": "N07", "top_score": 0.03278688524590164, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA01298", "style": "paraphrased", "answerable": true, "norm_id": "N07", "top_score": 0.03278688524590164, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA01299", "style": "literal", "answerable": true, "norm_id": "N07", "top_score": 0.03278688524590164, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA01300", "style": "paraphrased", "answerable": true, "norm_id": "N07", "top_score": 0.03278688524590164, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA01301", "style": "literal", "answerable": true, "norm_id": "N07", "top_score": 0.03252247488101534, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA01302", "style": "paraphrased", "answerable": true, "norm_id": "N07", "top_score": 0.03252247488101534, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA01303", "style": "literal", "answerable": true, "norm_id": "N07", "top_score": 0.03278688524590164, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA01304", "style": "paraphrased", "answerable": true, "norm_id": "N07", "top_score": 0.03278688524590164, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA01305", "style": "literal", "answerable": true, "norm_id": "N07", "top_score": 0.03278688524590164, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA01306", "style": "paraphrased", "answerable": true, "norm_id": "N07", "top_score": 0.03278688524590164, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA01307", "style": "literal", "answerable": true, "norm_id": "N07", "top_score": 0.03278688524590164, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA01308", "style": "paraphrased", "answerable": true, "norm_id": "N07", "top_score": 0.03278688524590164, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA01309", "style": "literal", "answerable": true, "norm_id": "N07", "top_score": 0.030330882352941176, "hit@1": 0, "hit@3": 0, "hit@5": 0, "hit@10": 1, "rr": 0.16666666666666666}
+{"retriever": "hybrid", "qa_id": "QA01310", "style": "paraphrased", "answerable": true, "norm_id": "N07", "top_score": 0.0304147465437788, "hit@1": 0, "hit@3": 0, "hit@5": 1, "hit@10": 1, "rr": 0.25}
+{"retriever": "hybrid", "qa_id": "QA01311", "style": "literal", "answerable": true, "norm_id": "N07", "top_score": 0.03278688524590164, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA01312", "style": "paraphrased", "answerable": true, "norm_id": "N07", "top_score": 0.03278688524590164, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA01313", "style": "literal", "answerable": true, "norm_id": "N07", "top_score": 0.03278688524590164, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA01314", "style": "paraphrased", "answerable": true, "norm_id": "N07", "top_score": 0.03278688524590164, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA01323", "style": "literal", "answerable": true, "norm_id": "N07", "top_score": 0.03252247488101534, "hit@1": 0, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 0.5}
+{"retriever": "hybrid", "qa_id": "QA01324", "style": "paraphrased", "answerable": true, "norm_id": "N07", "top_score": 0.03252247488101534, "hit@1": 0, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 0.5}
+{"retriever": "hybrid", "qa_id": "QA01325", "style": "literal", "answerable": true, "norm_id": "N07", "top_score": 0.032018442622950824, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA01326", "style": "paraphrased", "answerable": true, "norm_id": "N07", "top_score": 0.032018442622950824, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA01327", "style": "literal", "answerable": true, "norm_id": "N07", "top_score": 0.03278688524590164, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA01328", "style": "paraphrased", "answerable": true, "norm_id": "N07", "top_score": 0.03278688524590164, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA01329", "style": "literal", "answerable": true, "norm_id": "N07", "top_score": 0.03278688524590164, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA01330", "style": "paraphrased", "answerable": true, "norm_id": "N07", "top_score": 0.03278688524590164, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA01331", "style": "literal", "answerable": true, "norm_id": "N07", "top_score": 0.03252247488101534, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA01332", "style": "paraphrased", "answerable": true, "norm_id": "N07", "top_score": 0.03252247488101534, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA01333", "style": "literal", "answerable": true, "norm_id": "N07", "top_score": 0.03278688524590164, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA01334", "style": "paraphrased", "answerable": true, "norm_id": "N07", "top_score": 0.03278688524590164, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA01335", "style": "literal", "answerable": true, "norm_id": "N07", "top_score": 0.03278688524590164, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA01336", "style": "paraphrased", "answerable": true, "norm_id": "N07", "top_score": 0.03278688524590164, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA01337", "style": "literal", "answerable": true, "norm_id": "N07", "top_score": 0.03278688524590164, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA01338", "style": "paraphrased", "answerable": true, "norm_id": "N07", "top_score": 0.03278688524590164, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA01339", "style": "literal", "answerable": true, "norm_id": "N07", "top_score": 0.03278688524590164, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA01340", "style": "paraphrased", "answerable": true, "norm_id": "N07", "top_score": 0.03278688524590164, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA01341", "style": "literal", "answerable": true, "norm_id": "N07", "top_score": 0.03278688524590164, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA01342", "style": "paraphrased", "answerable": true, "norm_id": "N07", "top_score": 0.03278688524590164, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA01343", "style": "literal", "answerable": true, "norm_id": "N07", "top_score": 0.03278688524590164, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA01344", "style": "paraphrased", "answerable": true, "norm_id": "N07", "top_score": 0.03278688524590164, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA01345", "style": "literal", "answerable": true, "norm_id": "N07", "top_score": 0.03278688524590164, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA01346", "style": "paraphrased", "answerable": true, "norm_id": "N07", "top_score": 0.03278688524590164, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA01423", "style": "literal", "answerable": true, "norm_id": "N07", "top_score": 0.031544957774465976, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA01424", "style": "paraphrased", "answerable": true, "norm_id": "N07", "top_score": 0.032018442622950824, "hit@1": 1, "hit@3": 1, "hit@5": 1, "hit@10": 1, "rr": 1.0}
+{"retriever": "hybrid", "qa_id": "QA01433", "style": "literal", "answerable": false, "norm_id": null, "top_score": 0.03036576949620428}
+{"retriever": "hybrid", "qa_id": "QA01434", "style": "paraphrased", "answerable": false, "norm_id": null, "top_score": 0.0287391216352965}
+{"retriever": "hybrid", "qa_id": "QA01435", "style": "literal", "answerable": false, "norm_id": null, "top_score": 0.021440036688832834}
+{"retriever": "hybrid", "qa_id": "QA01449", "style": "literal", "answerable": false, "norm_id": null, "top_score": 0.027212143650499815}
+{"retriever": "hybrid", "qa_id": "QA01450", "style": "paraphrased", "answerable": false, "norm_id": null, "top_score": 0.027071520029266508}
+{"retriever": "hybrid", "qa_id": "QA01453", "style": "literal", "answerable": false, "norm_id": null, "top_score": 0.03047794966520434}
+{"retriever": "hybrid", "qa_id": "QA01455", "style": "literal", "answerable": false, "norm_id": null, "top_score": 0.03057889822595705}
+{"retriever": "hybrid", "qa_id": "QA01462", "style": "paraphrased", "answerable": false, "norm_id": null, "top_score": 0.02976190476190476}
+{"retriever": "hybrid", "qa_id": "QA01477", "style": "literal", "answerable": false, "norm_id": null, "top_score": 0.031544957774465976}
+{"retriever": "hybrid", "qa_id": "QA01482", "style": "paraphrased", "answerable": false, "norm_id": null, "top_score": 0.032266458495966696}
+{"retriever": "hybrid", "qa_id": "QA01483", "style": "literal", "answerable": false, "norm_id": null, "top_score": 0.03252247488101534}
+{"retriever": "hybrid", "qa_id": "QA01484", "style": "paraphrased", "answerable": false, "norm_id": null, "top_score": 0.031099324975891997}
+{"retriever": "hybrid", "qa_id": "QA01486", "style": "paraphrased", "answerable": false, "norm_id": null, "top_score": 0.030886196246139225}
+{"retriever": "hybrid", "qa_id": "QA01489", "style": "literal", "answerable": false, "norm_id": null, "top_score": 0.029957522915269395}
+{"retriever": "hybrid", "qa_id": "QA01497", "style": "literal", "answerable": false, "norm_id": null, "top_score": 0.030679156908665108}
+{"retriever": "hybrid", "qa_id": "QA01534", "style": "paraphrased", "answerable": false, "norm_id": null, "top_score": 0.028612012987012988}
+{"retriever": "hybrid", "qa_id": "QA01535", "style": "literal", "answerable": false, "norm_id": null, "top_score": 0.031544957774465976}
+{"retriever": "hybrid", "qa_id": "QA01541", "style": "literal", "answerable": false, "norm_id": null, "top_score": 0.028577260665441927}
+{"retriever": "hybrid", "qa_id": "QA01556", "style": "paraphrased", "answerable": false, "norm_id": null, "top_score": 0.03028233151183971}
+{"retriever": "hybrid", "qa_id": "QA01566", "style": "paraphrased", "answerable": false, "norm_id": null, "top_score": 0.030886196246139225}
+{"retriever": "hybrid", "qa_id": "QA01570", "style": "paraphrased", "answerable": false, "norm_id": null, "top_score": 0.029571646010002173}
+{"retriever": "hybrid", "qa_id": "QA01578", "style": "paraphrased", "answerable": false, "norm_id": null, "top_score": 0.026988636363636364}
+{"retriever": "hybrid", "qa_id": "QA01581", "style": "literal", "answerable": false, "norm_id": null, "top_score": 0.032018442622950824}
+{"retriever": "hybrid", "qa_id": "QA01590", "style": "paraphrased", "answerable": false, "norm_id": null, "top_score": 0.03278688524590164}
+{"retriever": "hybrid", "qa_id": "QA01593", "style": "literal", "answerable": false, "norm_id": null, "top_score": 0.028125}
+{"retriever": "hybrid", "qa_id": "QA01600", "style": "paraphrased", "answerable": false, "norm_id": null, "top_score": 0.029709507042253523}
+{"retriever": "hybrid", "qa_id": "QA01610", "style": "paraphrased", "answerable": false, "norm_id": null, "top_score": 0.03131881575727918}
+{"retriever": "hybrid", "qa_id": "QA01616", "style": "paraphrased", "answerable": false, "norm_id": null, "top_score": 0.027884615384615386}
+{"retriever": "hybrid", "qa_id": "QA01618", "style": "paraphrased", "answerable": false, "norm_id": null, "top_score": 0.029386529386529386}
