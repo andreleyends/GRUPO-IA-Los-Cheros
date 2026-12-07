@@ -4,6 +4,34 @@
 > congelada: denso e5-base + FAISS, k = 3, τ = 0.849 y Qwen2.5-1.5B. Criterios **5** (demostración funcional) y
 > **8** (requerimientos computacionales).
 
+## 0. Interfaz (rediseño del Sprint 3)
+
+`app/app.py` reemplaza la interfaz de la Fase 3 sin cambiar el sistema: mismo recuperador, k, τ y modelo, porque
+importa el código de `Sprint2/Fase 3/src`. La idea central es que **la fuente se vea al lado de la respuesta**.
+
+- **La respuesta y su cita, enlazadas.** La cita aparece marcada dentro de la respuesta. El artículo citado se
+  destaca entre los artículos consultados con un borde azul y la nota "Citado en la respuesta". Su texto se muestra
+  en tipografía de lectura (Literata), para verificarlo sin salir de la página.
+- **El rechazo se explica.** Muestra la similitud del artículo más parecido frente al umbral τ (H3). Los artículos
+  quedan plegados, para no distraer con textos que no responden la pregunta.
+- **El modo sin búsqueda se advierte.** Al desmarcar "Buscar en las normas antes de responder" aparece el aviso de que
+  el modelo responde de memoria. Sirve para mostrar H1 en vivo.
+- **Ayudas para usarla:**
+  - preguntas de ejemplo que la demo responde bien, más una fuera del corpus;
+  - la lista de las 7 normas que conoce;
+  - el tiempo de respuesta.
+- **Calidad de la interfaz:**
+  - funciona en celular: la respuesta aparece justo después de los ejemplos;
+  - el foco del teclado es visible;
+  - respeta la preferencia de movimiento reducido;
+  - la respuesta del modelo se muestra como texto escapado, de modo que no puede inyectar código HTML.
+- **Compatibilidad:** mantiene el endpoint `/responder` de la Fase 3, así que `scripts/test_demo.py` sigue
+  funcionando.
+
+Capturas en `results/capturas/`: `interfaz_respuesta.png`, `interfaz_rechazo.png` e `interfaz_celular.png`. Se
+tomaron en local con BM25 y el generador de prueba, por eso la respuesta es un texto fijo; con Qwen la respuesta es
+real. Para revisar la interfaz sin GPU: `python app/app.py --retriever bm25 --fake-generator`.
+
 ## 1. Dos formas de desplegar
 
 | | **A. Colab con GPU (demo en vivo, feria)** | **B. Hugging Face Space (enlace permanente)** |

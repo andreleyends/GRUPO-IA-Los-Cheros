@@ -1,6 +1,6 @@
 """Fase 5 · Empaqueta la demo de la Fase 3 como un Hugging Face Space (Gradio) autocontenido.
 
-Copia sin modificar el código de Sprint2/Fase 3 (src/ y app/app.py), el corpus de fragmentos, el umbral τ de
+Copia sin modificar el código de Sprint2/Fase 3 (src/) y la interfaz de la Fase 5 (app/app.py), el corpus de fragmentos, el umbral τ de
 validación y, si existe, el índice denso ya calculado. Solo cambia las rutas de la config para que apunten
 dentro del Space. En un Space gratuito (CPU) Qwen corre en float32 sin cuantizar: funciona, pero tarda
 ≈ 30–90 s por respuesta. Para la feria se usa la demo en Colab con GPU (ver docs/Fase5_Despliegue.md).
@@ -22,10 +22,10 @@ ROOT = FASE5.parents[1]
 FASE3 = ROOT / "Sprint2" / "Fase 3"
 CHUNKS = ROOT / "Sprint1" / "Fase 2" / "data" / "processed" / "chunks.jsonl"
 
-ENTRY = '''"""Punto de entrada del Space: la demo de la Fase 3 con el recuperador denso congelado."""
-from demo.app import build_app
+ENTRY = '''"""Punto de entrada del Space: la interfaz de la Fase 5 con el recuperador denso congelado."""
+from demo.app import launch
 
-build_app("dense").queue(default_concurrency_limit=1).launch()
+launch("dense")
 '''
 
 REQUIREMENTS = """torch
@@ -72,7 +72,7 @@ def main() -> None:
 
     shutil.copytree(FASE3 / "src", out / "src", ignore=shutil.ignore_patterns("__pycache__"))
     (out / "demo").mkdir()
-    shutil.copy2(FASE3 / "app" / "app.py", out / "demo" / "app.py")
+    shutil.copy2(FASE5 / "app" / "app.py", out / "demo" / "app.py")  # interfaz rediseñada
     (out / "data").mkdir()
     shutil.copy2(CHUNKS, out / "data" / "chunks.jsonl")
     (out / "results").mkdir()
