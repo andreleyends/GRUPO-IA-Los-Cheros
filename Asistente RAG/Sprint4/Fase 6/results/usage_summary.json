@@ -1,0 +1,7 @@
+{
+  "estado": "sin_datos",
+  "mensaje": "No existe data/usage/daily.csv. Copiar plantilla_diaria.csv y completar solo contadores agregados.",
+  "archivo": "data/usage/daily.csv",
+  "plantilla": "data/usage/plantilla_diaria.csv",
+  "privacidad": "No se guarda texto de consultas ni datos personales."
+}

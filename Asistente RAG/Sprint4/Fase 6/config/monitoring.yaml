@@ -1,0 +1,92 @@
+# =====================================================================
+# Fase 6 - Monitoreo y mantenimiento (CRISP-ML(Q))
+# Asistente RAG sobre normativa peruana
+# ---------------------------------------------------------------------
+# Configuracion congelada para comparar una foto actual contra la
+# referencia de validacion. No se reentrena ni se recalibra aqui.
+# =====================================================================
+
+version: 1
+corte_corpus: "2026-12-01"
+
+rutas:
+  referencia_generacion: "../../Sprint2/Fase 3/results/generation_val.jsonl"
+  referencia_recuperacion: "../../Sprint2/Fase 3/results/retrieval_val_per_question.jsonl"
+  actual_generacion: "../../Sprint3/Fase 4/results/generation_test.jsonl"
+  actual_recuperacion: "../../Sprint3/Fase 4/results/retrieval_test_per_question.jsonl"
+  actual_calidad: "../../Sprint3/Fase 4/results/quality_test.jsonl"
+  actual_resumen: "../../Sprint3/Fase 4/results/generation_test_summary.csv"
+  actual_meta: "../../Sprint3/Fase 4/results/generation_test_meta.json"
+  manifiesto: "../../Sprint1/Fase 2/data/processed/manifest.json"
+  normas: "../../Sprint1/Fase 2/config/norms.yaml"
+  raw_dir: "../../Sprint1/Fase 2/data/raw"
+  uso_diario: "data/usage/daily.csv"
+  plantilla_uso: "data/usage/plantilla_diaria.csv"
+  salida: "results"
+
+sistema_final: rag_qwen
+baseline_extractivo: B_bm25_extractivo
+recuperador_final: dense
+k_contexto: 3
+umbral_rechazo: 0.849037766456604
+
+# Umbrales operativos. Un valor fuera de rango genera alerta; no cambia el modelo.
+umbrales:
+  recall_at_5_min: 0.78
+  mrr_min: 0.72
+  rechazo_correcto_min: 0.90
+  rechazo_indebido_max: 0.08
+  cita_correcta_global_min: 0.65
+  fidelidad_min: 0.35
+  latencia_p95_max_ms: 25000
+  vram_max_mb: 4096
+  alucinacion_max: 0.05
+  caida_max_pp: 8.0
+  aumento_rechazo_indebido_max_pp: 5.0
+  cita_por_norma_min: 0.50
+  minimo_preguntas_norma: 10
+
+# Deriva poblacional entre la referencia (validacion) y la foto actual (prueba).
+# PSI para numericas y TVD para categoricas. La interpretacion es la habitual:
+# < medio = estable; [medio, alto) = revisar; >= alto = accion.
+deriva:
+  bins: 10
+  psi_medio: 0.10
+  psi_alto: 0.25
+  tvd_medio: 0.05
+  tvd_alto: 0.15
+  diferencia_rechazo_pp: 5.0
+  minimo_n: 30
+  caracteristicas:
+    - top_score
+    - longitud_pregunta_palabras
+    - longitud_respuesta_palabras
+    - estilo
+    - norma
+
+# Frescura del corpus: antiguedad del corte y coincidencia de hashes.
+frescura:
+  max_dias: 180
+  aviso_dias: 90
+  verificar_remoto: false
+  timeout_s: 20
+
+# Monitoreo de uso real. La demo no registra consultas (Ley 29733);
+# si se habilita, solo se guardan contadores agregados, nunca el texto.
+monitoreo_uso:
+  habilitado: false
+  retencion_dias: 30
+  agregacion: diaria
+  no_guardar_texto: true
+  ventana_dias: 7
+  tasa_rechazo_referencia: 0.1481
+  max_delta_pp: 5.0
+  campos_permitidos:
+    - fecha
+    - total_consultas
+    - rechazos
+    - respondidas
+    - latencia_p50_ms
+    - latencia_p95_ms
+    - top_score_p50
+    - norma_mas_consultada

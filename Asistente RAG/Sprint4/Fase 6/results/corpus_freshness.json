@@ -1,0 +1,76 @@
+{
+  "fecha_corte": "2026-12-01",
+  "fecha_evaluacion": "2026-12-06",
+  "dias_desde_corte": 5,
+  "estado_antiguedad": "ok",
+  "fuente": "https://github.com/crafter-research/legalize-pe",
+  "normas_en_manifiesto": 7,
+  "total_normas": 7,
+  "articulos": 713,
+  "chunks": 824,
+  "hashes_locales_ok": true,
+  "hashes_remotos_ok": null,
+  "verificacion_remota": false,
+  "estado_integridad": "ok",
+  "estado_global": "ok",
+  "hashes": [
+    {
+      "id": "N01",
+      "archivo": "LEY-29733-2011.md",
+      "hash_manifiesto": "58daf2e3bd54cc22acc8cbaf8d2ecaec9d5ab38c0a69c57dc28ba180d2e4b5c6",
+      "hash_local": "58daf2e3bd54cc22acc8cbaf8d2ecaec9d5ab38c0a69c57dc28ba180d2e4b5c6",
+      "coincide": true,
+      "detalle": "ok"
+    },
+    {
+      "id": "N02",
+      "archivo": "DS-016-2024-JUS.md",
+      "hash_manifiesto": "4b9c7d11999b5f7a47a933305a638aeb470bd01f4e639010b84356052aad038f",
+      "hash_local": "4b9c7d11999b5f7a47a933305a638aeb470bd01f4e639010b84356052aad038f",
+      "coincide": true,
+      "detalle": "ok"
+    },
+    {
+      "id": "N03",
+      "archivo": "LEY-30220-2014.md",
+      "hash_manifiesto": "c124aa4035ac629daa50dd5496365d74ea584a398e9f730edd2dd2fd7502e736",
+      "hash_local": "c124aa4035ac629daa50dd5496365d74ea584a398e9f730edd2dd2fd7502e736",
+      "coincide": true,
+      "detalle": "ok"
+    },
+    {
+      "id": "N04",
+      "archivo": "RESOLUCION-SUNEDU-006-2017-SUNEDU-CD.md",
+      "hash_manifiesto": "33dc867a0c7bcce9e10f1eec4317dda2003b4813df605037b68c835afae2b18b",
+      "hash_local": "33dc867a0c7bcce9e10f1eec4317dda2003b4813df605037b68c835afae2b18b",
+      "coincide": true,
+      "detalle": "ok"
+    },
+    {
+      "id": "N05",
+      "archivo": "LEY-28740-2006.md",
+      "hash_manifiesto": "1e5426e6ff21322bdd894fae2cd0a3f100995c69763d3db59cb76567f1add903",
+      "hash_local": "1e5426e6ff21322bdd894fae2cd0a3f100995c69763d3db59cb76567f1add903",
+      "coincide": true,
+      "detalle": "ok"
+    },
+    {
+      "id": "N06",
+      "archivo": "RESOLUCION-VARIAS-000030-2021-SINEACE-CDAH.md",
+      "hash_manifiesto": "40f20a4a7cb3f5efc9620719e6d298d2e4ef0a74f8cad433d886d48fb156c525",
+      "hash_local": "40f20a4a7cb3f5efc9620719e6d298d2e4ef0a74f8cad433d886d48fb156c525",
+      "coincide": true,
+      "detalle": "ok"
+    },
+    {
+      "id": "N07",
+      "archivo": "DS-004-2019-JUS.md",
+      "hash_manifiesto": "67fd0877d1e22c484cdd8f05213357ecbb27777392bf8f58e27f453eab903953",
+      "hash_local": "67fd0877d1e22c484cdd8f05213357ecbb27777392bf8f58e27f453eab903953",
+      "coincide": true,
+      "detalle": "ok"
+    }
+  ],
+  "remoto": [],
+  "nota": "La comprobacion remota esta desactivada por defecto para que el monitoreo sea reproducible sin red. Activar con --remote antes de actualizar el corpus."
+}

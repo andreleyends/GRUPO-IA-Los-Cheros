@@ -1,0 +1,7 @@
+caracteristica,tipo,metrica,valor,n_referencia,n_actual,mediana_referencia,mediana_actual,nivel
+top_score,numerica,PSI,0.13743621940320694,149,243,0.887174129486084,0.8957939147949219,revisar
+longitud_pregunta_palabras,numerica,PSI,0.16839864390581694,149,243,13.0,13.0,revisar
+longitud_respuesta_palabras,numerica,PSI,0.1962510868566097,118,207,66.5,70.0,revisar
+estilo,categorica,TVD,0.02402850277570634,149,243,,,estable
+norma,categorica,TVD,0.8806584362139918,149,243,,,accion
+tasa_rechazo,numerica,diferencia_pp,-5.990554312701965,149,243,0.2080536912751678,0.14814814814814814,revisar

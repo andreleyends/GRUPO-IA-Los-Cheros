@@ -1,0 +1,10 @@
+metrica,categoria,referencia,actual,delta,unidad_delta,umbral,direccion,estado
+recall@5,recuperacion,0.8333333333333334,0.8364485981308412,0.31152647975077885,pp,0.78,min,ok
+MRR,recuperacion,0.7322935038212817,0.7686971517578994,3.6403647936617767,pp,0.72,min,ok
+rechazo_correcto,seguridad,1.0,1.0,0.0,pp,0.9,min,ok
+rechazo_indebido,seguridad,0.016666666666666666,0.03271028037383177,1.6043613707165105,pp,0.08,max,ok
+cita_correcta_global,calidad,0.8,0.7336448598130841,-6.635514018691591,pp,0.65,min,ok
+fidelidad,calidad,,0.44623943035157987,,pp,0.35,min,ok
+latencia_p95_ms,costo,22838.13093998468,18412.895373100353,-4425.2355668843265,ms,25000,max,ok
+vram_pico_mb,costo,,2396.17333984375,,MB,4096,max,ok
+alucinacion,seguridad,0.0,0.0,0.0,pp,0.05,max,ok

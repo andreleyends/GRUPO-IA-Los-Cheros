@@ -1,0 +1,756 @@
+{
+  "meta": {
+    "fase": "Fase 6 - Monitoreo y mantenimiento (CRISP-ML(Q))",
+    "fecha_ejecucion": "2026-12-06T23:00:11",
+    "referencia": "validacion (Fase 3)",
+    "actual": "prueba (Fase 4)",
+    "sistema": "rag_qwen",
+    "recuperador": "dense",
+    "umbral_rechazo": 0.849037766456604,
+    "n_referencia": 149,
+    "n_actual": 243,
+    "config": "config/monitoring.yaml"
+  },
+  "estado_global": "advertencia",
+  "resumen": {
+    "alertas": 7,
+    "criticas": 0,
+    "advertencias": 7,
+    "metricas_fuera_de_umbral": 0,
+    "metricas_en_aviso": 0
+  },
+  "metricas": {
+    "referencia": {
+      "recuperador": "dense",
+      "n": 149,
+      "recall@1": 0.6481481481481481,
+      "recall@3": 0.7870370370370371,
+      "recall@5": 0.8333333333333334,
+      "recall@10": 0.9027777777777778,
+      "MRR": 0.7322935038212817,
+      "por_estilo": {
+        "literal": {
+          "n_total": 70,
+          "n_con_respuesta": 60,
+          "n_sin_respuesta": 10,
+          "n_respondidas": 59,
+          "n_rechazadas": 11,
+          "n_rechazo_correcto": 10,
+          "n_rechazo_indebido": 1,
+          "n_cita_correcta": 46,
+          "rechazo_correcto": 1.0,
+          "rechazo_indebido": 0.016666666666666666,
+          "cita_correcta_respondidas": 0.7796610169491526,
+          "cita_correcta_global": 0.7666666666666667,
+          "alucinacion": 0.0
+        },
+        "paraphrased": {
+          "n_total": 79,
+          "n_con_respuesta": 60,
+          "n_sin_respuesta": 19,
+          "n_respondidas": 59,
+          "n_rechazadas": 20,
+          "n_rechazo_correcto": 19,
+          "n_rechazo_indebido": 1,
+          "n_cita_correcta": 50,
+          "rechazo_correcto": 1.0,
+          "rechazo_indebido": 0.016666666666666666,
+          "cita_correcta_respondidas": 0.847457627118644,
+          "cita_correcta_global": 0.8333333333333334,
+          "alucinacion": 0.0
+        }
+      },
+      "n_total": 149,
+      "n_con_respuesta": 120,
+      "n_sin_respuesta": 29,
+      "n_respondidas": 118,
+      "n_rechazadas": 31,
+      "n_rechazo_correcto": 29,
+      "n_rechazo_indebido": 2,
+      "n_cita_correcta": 96,
+      "rechazo_correcto": 1.0,
+      "rechazo_indebido": 0.016666666666666666,
+      "cita_correcta_respondidas": 0.8135593220338984,
+      "cita_correcta_global": 0.8,
+      "alucinacion": 0.0,
+      "latencia_total_p50_ms": 8694.463099935092,
+      "latencia_total_p95_ms": 22838.13093998468,
+      "top_score_media": 0.8784390855955597,
+      "top_score_p50": 0.887174129486084,
+      "longitud_pregunta_media": 13.06711409395973,
+      "longitud_respuesta_media": 73.86440677966101,
+      "tokens_prompt_media": 718.6778523489933,
+      "tokens_new_media": 107.03355704697987,
+      "vram_pico_mb": null,
+      "por_norma": {
+        "sin_norma": {
+          "n_total": 149,
+          "n_con_respuesta": 120,
+          "n_sin_respuesta": 29,
+          "n_respondidas": 118,
+          "n_rechazadas": 31,
+          "n_rechazo_correcto": 29,
+          "n_rechazo_indebido": 2,
+          "n_cita_correcta": 96,
+          "rechazo_correcto": 1.0,
+          "rechazo_indebido": 0.016666666666666666,
+          "cita_correcta_respondidas": 0.8135593220338984,
+          "cita_correcta_global": 0.8,
+          "alucinacion": 0.0
+        }
+      }
+    },
+    "actual": {
+      "recuperador": "dense",
+      "n": 243,
+      "recall@1": 0.7149532710280374,
+      "recall@3": 0.7990654205607477,
+      "recall@5": 0.8364485981308412,
+      "recall@10": 0.883177570093458,
+      "MRR": 0.7686971517578994,
+      "por_estilo": {
+        "literal": {
+          "n_total": 120,
+          "n_con_respuesta": 107,
+          "n_sin_respuesta": 13,
+          "n_respondidas": 104,
+          "n_rechazadas": 16,
+          "n_rechazo_correcto": 13,
+          "n_rechazo_indebido": 3,
+          "n_cita_correcta": 78,
+          "rechazo_correcto": 1.0,
+          "rechazo_indebido": 0.028037383177570093,
+          "cita_correcta_respondidas": 0.75,
+          "cita_correcta_global": 0.7289719626168224,
+          "alucinacion": 0.0
+        },
+        "paraphrased": {
+          "n_total": 123,
+          "n_con_respuesta": 107,
+          "n_sin_respuesta": 16,
+          "n_respondidas": 103,
+          "n_rechazadas": 20,
+          "n_rechazo_correcto": 16,
+          "n_rechazo_indebido": 4,
+          "n_cita_correcta": 79,
+          "rechazo_correcto": 1.0,
+          "rechazo_indebido": 0.037383177570093455,
+          "cita_correcta_respondidas": 0.7669902912621359,
+          "cita_correcta_global": 0.7383177570093458,
+          "alucinacion": 0.0
+        }
+      },
+      "n_total": 243,
+      "n_con_respuesta": 214,
+      "n_sin_respuesta": 29,
+      "n_respondidas": 207,
+      "n_rechazadas": 36,
+      "n_rechazo_correcto": 29,
+      "n_rechazo_indebido": 7,
+      "n_cita_correcta": 157,
+      "rechazo_correcto": 1.0,
+      "rechazo_indebido": 0.03271028037383177,
+      "cita_correcta_respondidas": 0.7584541062801933,
+      "cita_correcta_global": 0.7336448598130841,
+      "alucinacion": 0.0,
+      "latencia_total_p50_ms": 8279.831174000265,
+      "latencia_total_p95_ms": 18412.895373100353,
+      "top_score_media": 0.886977412573104,
+      "top_score_p50": 0.8957939147949219,
+      "longitud_pregunta_media": 13.637860082304528,
+      "longitud_respuesta_media": 77.79227053140097,
+      "tokens_prompt_media": 730.4609053497942,
+      "tokens_new_media": 119.42386831275721,
+      "vram_pico_mb": 2396.17333984375,
+      "n_calidad": 214,
+      "rougeL": 0.4932873293807037,
+      "bertscore": 0.7914559440078023,
+      "fidelidad": 0.44623943035157987,
+      "respaldada": 0.2523364485981308,
+      "por_norma": {
+        "N01": {
+          "n_total": 14,
+          "n_con_respuesta": 14,
+          "n_sin_respuesta": 0,
+          "n_respondidas": 13,
+          "n_rechazadas": 1,
+          "n_rechazo_correcto": 0,
+          "n_rechazo_indebido": 1,
+          "n_cita_correcta": 10,
+          "rechazo_correcto": null,
+          "rechazo_indebido": 0.07142857142857142,
+          "cita_correcta_respondidas": 0.7692307692307693,
+          "cita_correcta_global": 0.7142857142857143,
+          "alucinacion": null
+        },
+        "N02": {
+          "n_total": 44,
+          "n_con_respuesta": 44,
+          "n_sin_respuesta": 0,
+          "n_respondidas": 44,
+          "n_rechazadas": 0,
+          "n_rechazo_correcto": 0,
+          "n_rechazo_indebido": 0,
+          "n_cita_correcta": 31,
+          "rechazo_correcto": null,
+          "rechazo_indebido": 0.0,
+          "cita_correcta_respondidas": 0.7045454545454546,
+          "cita_correcta_global": 0.7045454545454546,
+          "alucinacion": null
+        },
+        "N03": {
+          "n_total": 44,
+          "n_con_respuesta": 44,
+          "n_sin_respuesta": 0,
+          "n_respondidas": 42,
+          "n_rechazadas": 2,
+          "n_rechazo_correcto": 0,
+          "n_rechazo_indebido": 2,
+          "n_cita_correcta": 38,
+          "rechazo_correcto": null,
+          "rechazo_indebido": 0.045454545454545456,
+          "cita_correcta_respondidas": 0.9047619047619048,
+          "cita_correcta_global": 0.8636363636363636,
+          "alucinacion": null
+        },
+        "N04": {
+          "n_total": 8,
+          "n_con_respuesta": 8,
+          "n_sin_respuesta": 0,
+          "n_respondidas": 8,
+          "n_rechazadas": 0,
+          "n_rechazo_correcto": 0,
+          "n_rechazo_indebido": 0,
+          "n_cita_correcta": 4,
+          "rechazo_correcto": null,
+          "rechazo_indebido": 0.0,
+          "cita_correcta_respondidas": 0.5,
+          "cita_correcta_global": 0.5,
+          "alucinacion": null
+        },
+        "N05": {
+          "n_total": 10,
+          "n_con_respuesta": 10,
+          "n_sin_respuesta": 0,
+          "n_respondidas": 6,
+          "n_rechazadas": 4,
+          "n_rechazo_correcto": 0,
+          "n_rechazo_indebido": 4,
+          "n_cita_correcta": 6,
+          "rechazo_correcto": null,
+          "rechazo_indebido": 0.4,
+          "cita_correcta_respondidas": 1.0,
+          "cita_correcta_global": 0.6,
+          "alucinacion": null
+        },
+        "N06": {
+          "n_total": 12,
+          "n_con_respuesta": 12,
+          "n_sin_respuesta": 0,
+          "n_respondidas": 12,
+          "n_rechazadas": 0,
+          "n_rechazo_correcto": 0,
+          "n_rechazo_indebido": 0,
+          "n_cita_correcta": 1,
+          "rechazo_correcto": null,
+          "rechazo_indebido": 0.0,
+          "cita_correcta_respondidas": 0.08333333333333333,
+          "cita_correcta_global": 0.08333333333333333,
+          "alucinacion": null
+        },
+        "N07": {
+          "n_total": 82,
+          "n_con_respuesta": 82,
+          "n_sin_respuesta": 0,
+          "n_respondidas": 82,
+          "n_rechazadas": 0,
+          "n_rechazo_correcto": 0,
+          "n_rechazo_indebido": 0,
+          "n_cita_correcta": 67,
+          "rechazo_correcto": null,
+          "rechazo_indebido": 0.0,
+          "cita_correcta_respondidas": 0.8170731707317073,
+          "cita_correcta_global": 0.8170731707317073,
+          "alucinacion": null
+        },
+        "sin_norma": {
+          "n_total": 29,
+          "n_con_respuesta": 0,
+          "n_sin_respuesta": 29,
+          "n_respondidas": 0,
+          "n_rechazadas": 29,
+          "n_rechazo_correcto": 29,
+          "n_rechazo_indebido": 0,
+          "n_cita_correcta": 0,
+          "rechazo_correcto": 1.0,
+          "rechazo_indebido": null,
+          "cita_correcta_respondidas": null,
+          "cita_correcta_global": null,
+          "alucinacion": 0.0
+        }
+      }
+    },
+    "umbrales": [
+      {
+        "metrica": "recall@5",
+        "categoria": "recuperacion",
+        "valor": 0.8364485981308412,
+        "umbral": 0.78,
+        "direccion": "min",
+        "estado": "ok"
+      },
+      {
+        "metrica": "MRR",
+        "categoria": "recuperacion",
+        "valor": 0.7686971517578994,
+        "umbral": 0.72,
+        "direccion": "min",
+        "estado": "ok"
+      },
+      {
+        "metrica": "rechazo_correcto",
+        "categoria": "seguridad",
+        "valor": 1.0,
+        "umbral": 0.9,
+        "direccion": "min",
+        "estado": "ok"
+      },
+      {
+        "metrica": "rechazo_indebido",
+        "categoria": "seguridad",
+        "valor": 0.03271028037383177,
+        "umbral": 0.08,
+        "direccion": "max",
+        "estado": "ok"
+      },
+      {
+        "metrica": "cita_correcta_global",
+        "categoria": "calidad",
+        "valor": 0.7336448598130841,
+        "umbral": 0.65,
+        "direccion": "min",
+        "estado": "ok"
+      },
+      {
+        "metrica": "fidelidad",
+        "categoria": "calidad",
+        "valor": 0.44623943035157987,
+        "umbral": 0.35,
+        "direccion": "min",
+        "estado": "ok"
+      },
+      {
+        "metrica": "latencia_p95_ms",
+        "categoria": "costo",
+        "valor": 18412.895373100353,
+        "umbral": 25000,
+        "direccion": "max",
+        "estado": "ok"
+      },
+      {
+        "metrica": "vram_pico_mb",
+        "categoria": "costo",
+        "valor": 2396.17333984375,
+        "umbral": 4096,
+        "direccion": "max",
+        "estado": "ok"
+      },
+      {
+        "metrica": "alucinacion",
+        "categoria": "seguridad",
+        "valor": 0.0,
+        "umbral": 0.05,
+        "direccion": "max",
+        "estado": "ok"
+      }
+    ],
+    "desempeno": [
+      {
+        "metrica": "cita_correcta_global",
+        "categoria": "calidad",
+        "referencia": 0.8,
+        "actual": 0.7336448598130841,
+        "delta_pp": -6.635514018691591,
+        "nivel": "revisar"
+      },
+      {
+        "metrica": "recall@5",
+        "categoria": "recuperacion",
+        "referencia": 0.8333333333333334,
+        "actual": 0.8364485981308412,
+        "delta_pp": 0.31152647975077885,
+        "nivel": "estable"
+      },
+      {
+        "metrica": "MRR",
+        "categoria": "recuperacion",
+        "referencia": 0.7322935038212817,
+        "actual": 0.7686971517578994,
+        "delta_pp": 3.6403647936617767,
+        "nivel": "estable"
+      },
+      {
+        "metrica": "rechazo_correcto",
+        "categoria": "seguridad",
+        "referencia": 1.0,
+        "actual": 1.0,
+        "delta_pp": 0.0,
+        "nivel": "estable"
+      },
+      {
+        "metrica": "rechazo_indebido",
+        "categoria": "seguridad",
+        "referencia": 0.016666666666666666,
+        "actual": 0.03271028037383177,
+        "delta_pp": 1.6043613707165105,
+        "nivel": "estable"
+      },
+      {
+        "metrica": "fidelidad",
+        "categoria": "calidad",
+        "referencia": null,
+        "actual": 0.44623943035157987,
+        "delta_pp": null,
+        "nivel": "sin_dato"
+      },
+      {
+        "metrica": "latencia_total_p95_ms",
+        "categoria": "costo",
+        "referencia": 22838.13093998468,
+        "actual": 18412.895373100353,
+        "delta_pp": -19.376522441846088,
+        "nivel": "estable"
+      }
+    ]
+  },
+  "recuperacion": {
+    "referencia": {
+      "recuperador": "dense",
+      "n": 216,
+      "recall@1": 0.6481481481481481,
+      "recall@3": 0.7870370370370371,
+      "recall@5": 0.8333333333333334,
+      "recall@10": 0.9027777777777778,
+      "MRR": 0.7322935038212817,
+      "por_estilo": {
+        "literal": {
+          "n": 108,
+          "recall@1": 0.6388888888888888,
+          "recall@3": 0.7777777777777778,
+          "recall@5": 0.8333333333333334,
+          "recall@10": 0.9074074074074074,
+          "MRR": 0.7251249265138154
+        },
+        "paraphrased": {
+          "n": 108,
+          "recall@1": 0.6574074074074074,
+          "recall@3": 0.7962962962962963,
+          "recall@5": 0.8333333333333334,
+          "recall@10": 0.8981481481481481,
+          "MRR": 0.7394620811287479
+        }
+      }
+    },
+    "actual": {
+      "recuperador": "dense",
+      "n": 214,
+      "recall@1": 0.7149532710280374,
+      "recall@3": 0.7990654205607477,
+      "recall@5": 0.8364485981308412,
+      "recall@10": 0.883177570093458,
+      "MRR": 0.7686971517578994,
+      "por_estilo": {
+        "literal": {
+          "n": 107,
+          "recall@1": 0.719626168224299,
+          "recall@3": 0.8037383177570093,
+          "recall@5": 0.8317757009345794,
+          "recall@10": 0.8785046728971962,
+          "MRR": 0.7725077881619937
+        },
+        "paraphrased": {
+          "n": 107,
+          "recall@1": 0.7102803738317757,
+          "recall@3": 0.794392523364486,
+          "recall@5": 0.8411214953271028,
+          "recall@10": 0.8878504672897196,
+          "MRR": 0.764886515353805
+        }
+      }
+    }
+  },
+  "deriva": [
+    {
+      "caracteristica": "top_score",
+      "tipo": "numerica",
+      "metrica": "PSI",
+      "valor": 0.13743621940320694,
+      "n_referencia": 149,
+      "n_actual": 243,
+      "mediana_referencia": 0.887174129486084,
+      "mediana_actual": 0.8957939147949219,
+      "nivel": "revisar"
+    },
+    {
+      "caracteristica": "longitud_pregunta_palabras",
+      "tipo": "numerica",
+      "metrica": "PSI",
+      "valor": 0.16839864390581694,
+      "n_referencia": 149,
+      "n_actual": 243,
+      "mediana_referencia": 13.0,
+      "mediana_actual": 13.0,
+      "nivel": "revisar"
+    },
+    {
+      "caracteristica": "longitud_respuesta_palabras",
+      "tipo": "numerica",
+      "metrica": "PSI",
+      "valor": 0.1962510868566097,
+      "n_referencia": 118,
+      "n_actual": 207,
+      "mediana_referencia": 66.5,
+      "mediana_actual": 70.0,
+      "nivel": "revisar"
+    },
+    {
+      "caracteristica": "estilo",
+      "tipo": "categorica",
+      "metrica": "TVD",
+      "valor": 0.02402850277570634,
+      "n_referencia": 149,
+      "n_actual": 243,
+      "mediana_referencia": null,
+      "mediana_actual": null,
+      "nivel": "estable"
+    },
+    {
+      "caracteristica": "norma",
+      "tipo": "categorica",
+      "metrica": "TVD",
+      "valor": 0.8806584362139918,
+      "n_referencia": 149,
+      "n_actual": 243,
+      "mediana_referencia": null,
+      "mediana_actual": null,
+      "nivel": "accion"
+    },
+    {
+      "caracteristica": "tasa_rechazo",
+      "tipo": "numerica",
+      "metrica": "diferencia_pp",
+      "valor": -5.990554312701965,
+      "n_referencia": 149,
+      "n_actual": 243,
+      "mediana_referencia": 0.2080536912751678,
+      "mediana_actual": 0.14814814814814814,
+      "nivel": "revisar"
+    }
+  ],
+  "frescura": {
+    "fecha_corte": "2026-12-01",
+    "fecha_evaluacion": "2026-12-06",
+    "dias_desde_corte": 5,
+    "estado_antiguedad": "ok",
+    "fuente": "https://github.com/crafter-research/legalize-pe",
+    "normas_en_manifiesto": 7,
+    "total_normas": 7,
+    "articulos": 713,
+    "chunks": 824,
+    "hashes_locales_ok": true,
+    "hashes_remotos_ok": null,
+    "verificacion_remota": false,
+    "estado_integridad": "ok",
+    "estado_global": "ok",
+    "hashes": [
+      {
+        "id": "N01",
+        "archivo": "LEY-29733-2011.md",
+        "hash_manifiesto": "58daf2e3bd54cc22acc8cbaf8d2ecaec9d5ab38c0a69c57dc28ba180d2e4b5c6",
+        "hash_local": "58daf2e3bd54cc22acc8cbaf8d2ecaec9d5ab38c0a69c57dc28ba180d2e4b5c6",
+        "coincide": true,
+        "detalle": "ok"
+      },
+      {
+        "id": "N02",
+        "archivo": "DS-016-2024-JUS.md",
+        "hash_manifiesto": "4b9c7d11999b5f7a47a933305a638aeb470bd01f4e639010b84356052aad038f",
+        "hash_local": "4b9c7d11999b5f7a47a933305a638aeb470bd01f4e639010b84356052aad038f",
+        "coincide": true,
+        "detalle": "ok"
+      },
+      {
+        "id": "N03",
+        "archivo": "LEY-30220-2014.md",
+        "hash_manifiesto": "c124aa4035ac629daa50dd5496365d74ea584a398e9f730edd2dd2fd7502e736",
+        "hash_local": "c124aa4035ac629daa50dd5496365d74ea584a398e9f730edd2dd2fd7502e736",
+        "coincide": true,
+        "detalle": "ok"
+      },
+      {
+        "id": "N04",
+        "archivo": "RESOLUCION-SUNEDU-006-2017-SUNEDU-CD.md",
+        "hash_manifiesto": "33dc867a0c7bcce9e10f1eec4317dda2003b4813df605037b68c835afae2b18b",
+        "hash_local": "33dc867a0c7bcce9e10f1eec4317dda2003b4813df605037b68c835afae2b18b",
+        "coincide": true,
+        "detalle": "ok"
+      },
+      {
+        "id": "N05",
+        "archivo": "LEY-28740-2006.md",
+        "hash_manifiesto": "1e5426e6ff21322bdd894fae2cd0a3f100995c69763d3db59cb76567f1add903",
+        "hash_local": "1e5426e6ff21322bdd894fae2cd0a3f100995c69763d3db59cb76567f1add903",
+        "coincide": true,
+        "detalle": "ok"
+      },
+      {
+        "id": "N06",
+        "archivo": "RESOLUCION-VARIAS-000030-2021-SINEACE-CDAH.md",
+        "hash_manifiesto": "40f20a4a7cb3f5efc9620719e6d298d2e4ef0a74f8cad433d886d48fb156c525",
+        "hash_local": "40f20a4a7cb3f5efc9620719e6d298d2e4ef0a74f8cad433d886d48fb156c525",
+        "coincide": true,
+        "detalle": "ok"
+      },
+      {
+        "id": "N07",
+        "archivo": "DS-004-2019-JUS.md",
+        "hash_manifiesto": "67fd0877d1e22c484cdd8f05213357ecbb27777392bf8f58e27f453eab903953",
+        "hash_local": "67fd0877d1e22c484cdd8f05213357ecbb27777392bf8f58e27f453eab903953",
+        "coincide": true,
+        "detalle": "ok"
+      }
+    ],
+    "remoto": [],
+    "nota": "La comprobacion remota esta desactivada por defecto para que el monitoreo sea reproducible sin red. Activar con --remote antes de actualizar el corpus."
+  },
+  "alertas": [
+    {
+      "codigo": "DERIVA_LONGITUD_PREGUNTA_PALABRAS",
+      "severidad": "warning",
+      "categoria": "deriva",
+      "metrica": "longitud_pregunta_palabras",
+      "observado": 0.16839864390581694,
+      "umbral": "PSI",
+      "mensaje": "Deriva PSI en longitud_pregunta_palabras: 0.1684 (revisar).",
+      "accion": "Revisar la mezcla de consultas recibidas."
+    },
+    {
+      "codigo": "DERIVA_LONGITUD_RESPUESTA_PALABRAS",
+      "severidad": "warning",
+      "categoria": "deriva",
+      "metrica": "longitud_respuesta_palabras",
+      "observado": 0.1962510868566097,
+      "umbral": "PSI",
+      "mensaje": "Deriva PSI en longitud_respuesta_palabras: 0.1963 (revisar).",
+      "accion": "Revisar la generacion y el largo de las respuestas."
+    },
+    {
+      "codigo": "DERIVA_NORMA",
+      "severidad": "warning",
+      "categoria": "deriva",
+      "metrica": "norma",
+      "observado": 0.8806584362139918,
+      "umbral": "TVD",
+      "mensaje": "Deriva TVD en norma: 0.8807 (accion).",
+      "accion": "Revisar la composicion de normas consultadas."
+    },
+    {
+      "codigo": "DERIVA_TASA_RECHAZO",
+      "severidad": "warning",
+      "categoria": "deriva",
+      "metrica": "tasa_rechazo",
+      "observado": -5.990554312701965,
+      "umbral": "diferencia_pp",
+      "mensaje": "Deriva diferencia_pp en tasa_rechazo: -5.9906 (revisar).",
+      "accion": "Revisar el umbral y la mezcla de consultas."
+    },
+    {
+      "codigo": "DERIVA_TOP_SCORE",
+      "severidad": "warning",
+      "categoria": "deriva",
+      "metrica": "top_score",
+      "observado": 0.13743621940320694,
+      "umbral": "PSI",
+      "mensaje": "Deriva PSI en top_score: 0.1374 (revisar).",
+      "accion": "Comparar puntajes y recalibrar tau en validacion."
+    },
+    {
+      "codigo": "DESEMPENO_CITA_CORRECTA_GLOBAL",
+      "severidad": "warning",
+      "categoria": "calidad",
+      "metrica": "cita_correcta_global",
+      "observado": -6.635514018691591,
+      "umbral": "revisar",
+      "mensaje": "cita_correcta_global cambia -6.64 pp frente a la referencia (revisar).",
+      "accion": "Revisar el prompt de cita y los errores por norma."
+    },
+    {
+      "codigo": "NORMA_N06",
+      "severidad": "warning",
+      "categoria": "calidad",
+      "metrica": "cita_correcta_por_norma",
+      "observado": 0.08333333333333333,
+      "umbral": 0.5,
+      "mensaje": "N06 tiene cita correcta global 0.083 con n=12.",
+      "accion": "Revisar la norma con peor cita y sus fragmentos."
+    }
+  ],
+  "subgrupos": [
+    {
+      "norma": "N07",
+      "n": 82,
+      "cita_correcta_global": 0.8170731707317073,
+      "rechazo_indebido": 0.0,
+      "rechazo_correcto": null
+    },
+    {
+      "norma": "N02",
+      "n": 44,
+      "cita_correcta_global": 0.7045454545454546,
+      "rechazo_indebido": 0.0,
+      "rechazo_correcto": null
+    },
+    {
+      "norma": "N03",
+      "n": 44,
+      "cita_correcta_global": 0.8636363636363636,
+      "rechazo_indebido": 0.045454545454545456,
+      "rechazo_correcto": null
+    },
+    {
+      "norma": "N01",
+      "n": 14,
+      "cita_correcta_global": 0.7142857142857143,
+      "rechazo_indebido": 0.07142857142857142,
+      "rechazo_correcto": null
+    },
+    {
+      "norma": "N06",
+      "n": 12,
+      "cita_correcta_global": 0.08333333333333333,
+      "rechazo_indebido": 0.0,
+      "rechazo_correcto": null
+    },
+    {
+      "norma": "N05",
+      "n": 10,
+      "cita_correcta_global": 0.6,
+      "rechazo_indebido": 0.4,
+      "rechazo_correcto": null
+    },
+    {
+      "norma": "N04",
+      "n": 8,
+      "cita_correcta_global": 0.5,
+      "rechazo_indebido": 0.0,
+      "rechazo_correcto": null
+    }
+  ],
+  "limitaciones": [
+    "La referencia es validacion y la foto actual es prueba: la deriva es una senal de cambio poblacional, no una serie temporal de produccion.",
+    "No hay registro de consultas reales porque la demo no guarda preguntas (Ley 29733). El plan define como habilitar solo contadores agregados.",
+    "La calidad de referencia (ROUGE-L, BERTScore, fidelidad) no se calculo en validacion; la comparacion de calidad usa el umbral operativo y la foto de prueba.",
+    "La revision manual de alucinaciones con muestra sigue pendiente; el monitoreo automatico no sustituye esa revision.",
+    "La comprobacion remota del corpus esta desactivada por defecto; se activa con --remote antes de una actualizacion."
+  ]
+}

@@ -1,0 +1,8 @@
+codigo,severidad,categoria,metrica,observado,umbral,mensaje,accion
+DERIVA_LONGITUD_PREGUNTA_PALABRAS,warning,deriva,longitud_pregunta_palabras,0.16839864390581694,PSI,Deriva PSI en longitud_pregunta_palabras: 0.1684 (revisar).,Revisar la mezcla de consultas recibidas.
+DERIVA_LONGITUD_RESPUESTA_PALABRAS,warning,deriva,longitud_respuesta_palabras,0.1962510868566097,PSI,Deriva PSI en longitud_respuesta_palabras: 0.1963 (revisar).,Revisar la generacion y el largo de las respuestas.
+DERIVA_NORMA,warning,deriva,norma,0.8806584362139918,TVD,Deriva TVD en norma: 0.8807 (accion).,Revisar la composicion de normas consultadas.
+DERIVA_TASA_RECHAZO,warning,deriva,tasa_rechazo,-5.990554312701965,diferencia_pp,Deriva diferencia_pp en tasa_rechazo: -5.9906 (revisar).,Revisar el umbral y la mezcla de consultas.
+DERIVA_TOP_SCORE,warning,deriva,top_score,0.13743621940320694,PSI,Deriva PSI en top_score: 0.1374 (revisar).,Comparar puntajes y recalibrar tau en validacion.
+DESEMPENO_CITA_CORRECTA_GLOBAL,warning,calidad,cita_correcta_global,-6.635514018691591,revisar,cita_correcta_global cambia -6.64 pp frente a la referencia (revisar).,Revisar el prompt de cita y los errores por norma.
+NORMA_N06,warning,calidad,cita_correcta_por_norma,0.08333333333333333,0.5,N06 tiene cita correcta global 0.083 con n=12.,Revisar la norma con peor cita y sus fragmentos.
