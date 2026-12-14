@@ -9,9 +9,14 @@
 `app/app.py` reemplaza la interfaz de la Fase 3 sin cambiar el sistema: mismo recuperador, k, τ y modelo, porque
 importa el código de `Sprint2/Fase 3/src`. La idea central es que **la fuente se vea al lado de la respuesta**.
 
+**Identidad visual jurídica.** Membrete con un sello de balanza y doble filete, como un documento oficial. Usa el color
+lacre de los sellos notariales para la acción y la cita, y latón para los avisos. La tipografía es Libre Caslon, la de
+los libros de leyes. Los artículos se muestran con el formato de *El Peruano*: "**Artículo 6.-** *Principio de
+finalidad.* Texto…", bajo el título "Base legal consultada". La lista de normas lleva los códigos N01–N07 del corpus.
+
 - **La respuesta y su cita, enlazadas.** La cita aparece marcada dentro de la respuesta. El artículo citado se
   destaca entre los artículos consultados con un borde azul y la nota "Citado en la respuesta". Su texto se muestra
-  en tipografía de lectura (Literata), para verificarlo sin salir de la página.
+  en tipografía de lectura (Libre Caslon), para verificarlo sin salir de la página.
 - **El rechazo se explica.** Muestra la similitud del artículo más parecido frente al umbral τ (H3). Los artículos
   quedan plegados, para no distraer con textos que no responden la pregunta.
 - **Cada etapa se ve mientras ocurre.** Primero aparece "Buscando en las 7 normas…" y los artículos recuperados.
@@ -21,7 +26,7 @@ importa el código de `Sprint2/Fase 3/src`. La idea central es que **la fuente s
 - **El modo sin búsqueda se advierte.** Al desmarcar "Buscar en las normas antes de responder" aparece el aviso de que
   el modelo responde de memoria. Sirve para mostrar H1 en vivo.
 - **Ayudas para usarla:**
-  - preguntas de ejemplo que la demo responde bien, más una fuera del corpus;
+  - preguntas de ejemplo que la demo responde bien, más una fuera del corpus (un clic consulta directamente);
   - la lista de las 7 normas que conoce;
   - el tiempo de respuesta.
 - **Calidad de la interfaz:**

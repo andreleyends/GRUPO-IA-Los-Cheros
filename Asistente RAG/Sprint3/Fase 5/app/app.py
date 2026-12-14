@@ -57,75 +57,122 @@ EJEMPLOS = [
 AVISO = ("Este asistente orienta y no reemplaza la asesoría de un abogado. Verifique siempre el artículo citado y "
          "su vigencia: las normas están actualizadas al 01/12/2026. Las consultas no se guardan.")
 
-FONTS = ("https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600"
+FONTS = ("https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400"
          "&family=Public+Sans:wght@400;500;600;700&display=swap")
 
+# Identidad jurídica: papel de expediente, tinta azul noche, lacre de sello notarial y latón.
+# Los artículos se muestran como en El Peruano: "Artículo 6.- Título".
 CSS = """
 :root {
-  --papel: #F7F8FA; --tinta: #1A2433; --pizarra: #5A6474; --linea: #D9DEE6;
-  --sello: #23498A; --sello-suave: #E6EDF8; --ambar: #8A5300; --ambar-suave: #FDF3E1;
-  --serif: 'Literata', Georgia, serif; --sans: 'Public Sans', system-ui, sans-serif;
+  --papel: #ECEEF1; --hoja: #FFFFFF; --tinta: #16213A; --pizarra: #565E6E; --linea: #D5D9E0;
+  --lacre: #7A1E2C; --lacre-hondo: #5E1521; --lacre-suave: #F5E8EA; --laton: #7E5E22; --laton-suave: #F6EEDC;
+  --serif: 'Libre Caslon Text', Georgia, serif; --sans: 'Public Sans', system-ui, sans-serif;
 }
-body, gradio-app { background: var(--papel) !important; }
-details summary { cursor: pointer; color: var(--sello); font-weight: 600; font-size: 0.92rem; margin-bottom: 1rem; }
-details summary:focus-visible { outline: 3px solid #8FB0E8; outline-offset: 2px; }
-.gradio-container { background: var(--papel) !important; font-family: var(--sans) !important;
-  color: var(--tinta); max-width: 1180px !important; margin: 0 auto !important; }
-.cabecera h1 { font-family: var(--serif); font-weight: 600; font-size: 2.1rem; line-height: 1.15;
-  letter-spacing: -0.01em; margin: 0.4rem 0 0.35rem; color: var(--tinta); }
-.cabecera p { font-size: 1.02rem; color: var(--pizarra); max-width: 62ch; margin: 0; line-height: 1.5; }
-.panel-pregunta { gap: 14px !important; }
-.panel-pregunta textarea { font-size: 1.05rem !important; line-height: 1.45 !important; }
-#consultar { background: var(--sello) !important; color: #fff !important; border: none !important;
-  font-weight: 600 !important; font-size: 1rem !important; }
-#consultar:hover { background: #1B3A70 !important; }
-#consultar:focus-visible, .ejemplo:focus-visible { outline: 3px solid #8FB0E8; outline-offset: 2px; }
-.normas h3, .resultado h3 { font-size: 0.95rem; font-weight: 600; color: var(--pizarra); margin: 0 0 0.5rem; }
-.normas { margin-top: 1.5rem; }
-.normas ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 0 1.5rem;
-  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); }
-.normas li { padding: 0.45rem 0; border-top: 1px solid var(--linea); font-size: 0.9rem; line-height: 1.35; }
-.normas li b { display: block; font-weight: 600; color: var(--tinta); }
-.normas li span { color: var(--pizarra); }
+body, gradio-app, .gradio-container { background: var(--papel) !important; }
+.gradio-container { font-family: var(--sans) !important; color: var(--tinta); max-width: 1200px !important;
+  margin: 0 auto !important; }
+footer { display: none !important; }
 
-.resultado { font-family: var(--sans); color: var(--tinta); }
-.vacio { color: var(--pizarra); font-size: 1.02rem; line-height: 1.55; padding: 2.5rem 0.25rem; max-width: 52ch; }
-.respuesta { font-family: var(--serif); font-size: 1.22rem; line-height: 1.65; margin: 0 0 0.75rem;
-  max-width: 68ch; }
-.cita { font-family: var(--sans); font-size: 0.82rem; font-weight: 600; color: var(--sello);
-  background: var(--sello-suave); border-radius: 4px; padding: 0.1rem 0.4rem; white-space: nowrap; }
-.meta { font-size: 0.85rem; color: var(--pizarra); margin: 0 0 1.75rem; }
-.alerta { border-left: 4px solid var(--ambar); background: var(--ambar-suave); padding: 0.9rem 1.1rem;
-  margin: 0 0 1.5rem; border-radius: 0 6px 6px 0; line-height: 1.5; }
-.alerta strong { display: block; font-size: 1.05rem; margin-bottom: 0.25rem; }
-.fuente { border-left: 3px solid var(--linea); padding: 0.2rem 0 0.2rem 1rem; margin: 0 0 1.4rem; }
-.fuente.citada { border-left-color: var(--sello); }
-.fuente header { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.25rem 0.75rem; }
-.fuente h4 { font-size: 1rem; font-weight: 700; margin: 0; }
-.fuente .titulo { color: var(--pizarra); font-size: 0.92rem; }
-.fuente .marca { font-size: 0.78rem; font-weight: 600; color: var(--sello); }
-.fuente blockquote { font-family: var(--serif); font-size: 0.98rem; line-height: 1.7; margin: 0.2rem 0 0.3rem !important;
-  padding: 0; border: none; color: #2E3746; max-width: 70ch; }
-.similitud { font-size: 0.8rem; color: var(--pizarra); }
-.estado { display: flex; align-items: center; gap: 0.6rem; font-size: 0.92rem; color: var(--pizarra);
-  margin: 0 0 1.25rem; }
-.estado::before { content: ""; width: 0.7rem; height: 0.7rem; border-radius: 50%; flex: none;
-  border: 2px solid var(--sello); border-right-color: transparent; animation: girar 0.9s linear infinite; }
-.cursor::after { content: "▍"; color: var(--sello); animation: parpadeo 1s steps(1) infinite; }
+/* Membrete */
+.membrete { display: flex; gap: 1.25rem; align-items: center; padding: 0.6rem 0 1.4rem;
+  border-bottom: 3px double var(--tinta); margin-bottom: 0.5rem; }
+.membrete svg { flex: none; width: 64px; height: 64px; }
+.membrete h1 { font-family: var(--serif); font-weight: 700; font-size: 2.15rem; line-height: 1.1;
+  margin: 0 0 0.35rem; letter-spacing: -0.01em; }
+.membrete p { font-size: 1rem; line-height: 1.5; max-width: 64ch; margin: 0; }
+
+/* Panel de consulta */
+.panel-pregunta { background: var(--hoja) !important; border: 1px solid var(--linea) !important;
+  border-top: 4px solid var(--lacre) !important; border-radius: 4px !important; padding: 1.1rem !important;
+  gap: 12px !important; box-shadow: 0 1px 2px rgba(22,33,58,0.06); }
+.panel-pregunta .block, .panel-pregunta .form { background: transparent !important; border: none !important;
+  box-shadow: none !important; padding: 0 !important; }
+.panel-pregunta label span, .panel-pregunta .info { color: var(--pizarra) !important; }
+.panel-pregunta textarea { font-family: var(--serif) !important; font-size: 1.08rem !important; line-height: 1.55 !important;
+  background: #FBFBFC !important; color: var(--tinta) !important; border: 1px solid var(--linea) !important;
+  border-radius: 3px !important; }
+.panel-pregunta textarea:focus { border-color: var(--lacre) !important; box-shadow: 0 0 0 3px var(--lacre-suave) !important; }
+.panel-pregunta input[type=checkbox]:checked { background-color: var(--lacre) !important; border-color: var(--lacre) !important; }
+#consultar { background: var(--lacre) !important; color: #fff !important; border: none !important; border-radius: 3px !important;
+  font-weight: 600 !important; font-size: 1rem !important; letter-spacing: 0.01em; }
+#consultar:hover { background: var(--lacre-hondo) !important; }
+.ejemplos-titulo { font-family: var(--serif); font-style: italic; font-size: 0.98rem; margin: 0.6rem 0 0.1rem; }
+.ejemplo { justify-content: flex-start !important; text-align: left !important; background: transparent !important;
+  border: none !important; border-left: 2px solid var(--linea) !important; border-radius: 0 !important;
+  box-shadow: none !important; padding: 0.35rem 0 0.35rem 0.75rem !important; font-weight: 400 !important;
+  font-size: 0.92rem !important; color: var(--tinta) !important; min-height: 0 !important; }
+.ejemplo:hover { border-left-color: var(--lacre) !important; color: var(--lacre) !important; }
+#consultar:focus-visible, .ejemplo:focus-visible, details summary:focus-visible {
+  outline: 3px solid #C98A95 !important; outline-offset: 2px; }
+.nota-cpu { font-size: 0.85rem; line-height: 1.45; margin: 0; }
+
+/* Hoja de resultado */
+.hoja { background: var(--hoja); border: 1px solid var(--linea); border-radius: 4px; padding: 1.6rem 1.8rem 1.4rem;
+  box-shadow: 0 1px 2px rgba(22,33,58,0.06); font-family: var(--sans); }
+.hoja h3 { font-family: var(--serif); font-weight: 400; font-style: italic; font-size: 1.05rem; margin: 0 0 0.6rem;
+  padding-bottom: 0.4rem; border-bottom: 1px solid var(--linea); }
+.vacio { font-family: var(--serif); font-size: 1.08rem; line-height: 1.6; padding: 1.5rem 0; max-width: 50ch; margin: 0; }
+.respuesta { font-family: var(--serif); font-size: 1.25rem; line-height: 1.7; margin: 0 0 0.6rem; max-width: 66ch; }
+.cita { font-family: var(--sans); font-size: 0.8rem; font-weight: 600; background: var(--lacre-suave);
+  border: 1px solid #E3C4C9; border-radius: 2px; padding: 0.08rem 0.4rem; white-space: nowrap; }
+.meta { font-size: 0.84rem; margin: 0 0 1.6rem; }
+.alerta { border-left: 4px solid var(--laton); background: var(--laton-suave); padding: 0.9rem 1.1rem;
+  margin: 0 0 1.3rem; border-radius: 0 3px 3px 0; line-height: 1.55; }
+.alerta strong { display: block; font-family: var(--serif); font-size: 1.1rem; margin-bottom: 0.2rem; }
+
+/* Base legal, con el formato de El Peruano */
+.fuente { padding: 0.9rem 0 1rem 1.1rem; border-left: 3px solid var(--linea); margin: 0 0 0.4rem; position: relative; }
+.fuente.citada { border-left-color: var(--lacre); background: linear-gradient(90deg, var(--lacre-suave), transparent 55%); }
+.fuente .norma { font-size: 0.82rem; font-weight: 600; margin: 0 0 0.3rem; }
+.fuente .norma span { font-weight: 400; }
+.fuente .articulo { font-family: var(--serif); font-size: 1.02rem; line-height: 1.7; margin: 0; max-width: 70ch; }
+.fuente .articulo b { font-weight: 700; }
+.fuente .articulo i { font-style: italic; }
+.fuente .pie { display: flex; flex-wrap: wrap; gap: 0.3rem 0.9rem; align-items: center; margin-top: 0.45rem;
+  font-size: 0.8rem; }
+.sello-cita { font-weight: 700; font-size: 0.74rem; border: 1.5px solid var(--lacre); border-radius: 999px;
+  padding: 0.05rem 0.55rem; }
+details summary { cursor: pointer; font-weight: 600; font-size: 0.92rem; margin-bottom: 0.9rem; }
+
+/* Estados mientras responde */
+.estado { display: flex; align-items: center; gap: 0.6rem; font-size: 0.92rem; margin: 0 0 1.1rem; }
+.estado::before { content: ""; width: 0.75rem; height: 0.75rem; border-radius: 50%; flex: none;
+  border: 2px solid var(--lacre); border-right-color: transparent; animation: girar 0.9s linear infinite; }
+.cursor::after { content: "▍"; color: var(--lacre); animation: parpadeo 1s steps(1) infinite; }
 @keyframes girar { to { transform: rotate(360deg); } }
 @keyframes parpadeo { 50% { opacity: 0; } }
-.nota-cpu { font-size: 0.85rem; color: var(--pizarra); line-height: 1.45; margin: -4px 0 0; }
-.aviso { font-size: 0.85rem; color: var(--pizarra); border-top: 1px solid var(--linea); padding-top: 0.9rem;
-  margin-top: 0.5rem; max-width: 90ch; }
-/* Colores fijos aunque Gradio esté en modo oscuro */
-.resultado, .resultado p, .resultado h4, .respuesta, .alerta, .alerta strong, .fuente h4,
-.normas li b, .cabecera h1 { color: var(--tinta) !important; }
-.fuente blockquote { color: #2E3746 !important; }
-.vacio, .meta, .similitud, .fuente .titulo, .normas h3, .resultado h3, .normas li span, .aviso, .cabecera p,
+
+/* Índice de normas y aviso */
+.normas { margin-top: 1.8rem; }
+.normas h3 { font-family: var(--serif); font-weight: 400; font-style: italic; font-size: 1.15rem; margin: 0 0 0.6rem; }
+.normas ol { list-style: none; padding: 0; margin: 0; display: grid; gap: 0 1.6rem;
+  grid-template-columns: repeat(auto-fill, minmax(270px, 1fr)); counter-reset: norma; }
+.normas li { counter-increment: norma; display: grid; grid-template-columns: 2.2rem 1fr; padding: 0.55rem 0;
+  border-top: 1px solid var(--linea); font-size: 0.9rem; line-height: 1.35; }
+.normas li::before { content: "N" counter(norma, decimal-leading-zero); font-family: var(--serif); color: var(--laton); }
+.normas li b { display: block; font-weight: 600; }
+.aviso { font-size: 0.85rem; border-top: 3px double var(--tinta); padding-top: 0.9rem; margin-top: 1.2rem;
+  max-width: 95ch; line-height: 1.5; }
+
+/* Colores fijos aunque el navegador esté en modo oscuro */
+.membrete h1, .hoja, .hoja p, .respuesta, .alerta, .alerta strong, .fuente .norma, .fuente .articulo,
+.normas li b, .ejemplos-titulo { color: var(--tinta) !important; }
+.membrete p, .vacio, .meta, .hoja h3, .fuente .norma span, .fuente .pie, .normas h3, .normas li span, .aviso,
 .estado, .nota-cpu { color: var(--pizarra) !important; }
-.cita, .fuente .marca, details summary { color: var(--sello) !important; }
+.cita, .sello-cita, details summary { color: var(--lacre) !important; }
+@media (max-width: 640px) {
+  .membrete { flex-direction: column; align-items: flex-start; gap: 0.6rem; }
+  .membrete svg { width: 44px; height: 44px; } .membrete h1 { font-size: 1.6rem; }
+  .hoja { padding: 1.1rem 1rem; }
+}
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }
 """
+
+# Emblema: balanza dentro de un sello, en lacre.
+EMBLEMA = """<svg viewBox="0 0 64 64" aria-hidden="true" fill="none" stroke="#7A1E2C" stroke-width="1.6"
+ stroke-linecap="round" stroke-linejoin="round"><circle cx="32" cy="32" r="30"/><circle cx="32" cy="32" r="26"
+ stroke-dasharray="1.5 2.5"/><path d="M32 16v30M24 47h16M19 21h26"/><circle cx="32" cy="14" r="1.8"/>
+<path d="M19 21l-6 13h12zM45 21l-6 13h12z"/><path d="M13 34a6 3 0 0 0 12 0M39 34a6 3 0 0 0 12 0"/></svg>"""
 
 # El diseño es claro: si el navegador está en modo oscuro, Gradio pondría texto blanco sobre fondo claro.
 FORCE_LIGHT = ("<script>(()=>{const u=new URL(location.href);if(u.searchParams.get('__theme')!=='light')"
@@ -145,26 +192,31 @@ def render_answer(text: str) -> str:
     return _CITE_RE.sub(lambda m: f'<span class="cita">{m.group(1)}</span>', e(text))
 
 
+NOMBRE_NORMA = dict(NORMAS)
+
+
 def render_sources(hits: list[dict], citations: list, tau: float | None) -> str:
+    """Base legal con el formato de El Peruano: "Artículo 6.- Título" seguido del texto."""
     if not hits:
         return ""
-    out = ["<h3>Artículos consultados</h3>"]
+    out = ["<h3>Base legal consultada</h3>"]
     for h in hits:
         cited = any(citation_is_correct([c], h["norm_short_title"], h["article_label"]) for c in citations)
         text, title = (h.get("text") or "").strip(), (h.get("article_title") or "").strip()
         if title and text.startswith(title):  # el fragmento repite el título del artículo al inicio
-            text = text[len(title):].lstrip()
+            text = text[len(title):].lstrip(" .-")
         words = text.split()
         body = " ".join(words[:120]) + (" …" if len(words) > 120 else "")
         sim = f"Similitud {h['score']:.3f}"
         if tau is not None and h["rank"] == 1:
             sim += f" (mínimo para responder: {tau:.3f})"
+        nombre = NOMBRE_NORMA.get(h["norm_short_title"])
         out.append(
-            f'<article class="fuente{" citada" if cited else ""}"><header>'
-            f'<h4>{e(h["norm_short_title"])}, {e(h["article_label"])}</h4>'
-            f'<span class="titulo">{e(h.get("article_title"))}</span>'
-            + ('<span class="marca">Citado en la respuesta</span>' if cited else "")
-            + f'</header><blockquote>{e(body)}</blockquote><div class="similitud">{sim}</div></article>')
+            f'<article class="fuente{" citada" if cited else ""}">'
+            f'<p class="norma">{e(h["norm_short_title"])}' + (f' <span>{e(nombre)}</span>' if nombre else "") + "</p>"
+            f'<p class="articulo"><b>{e(h["article_label"])}.-</b> ' + (f"<i>{e(title)}.</i> " if title else "")
+            + f'{e(body)}</p><div class="pie"><span>{sim}</span>'
+            + ('<span class="sello-cita">Citado en la respuesta</span>' if cited else "") + "</div></article>")
     return "".join(out)
 
 
@@ -175,12 +227,12 @@ def render_result(r: dict, use_retrieval: bool, tau: float | None, seconds: floa
         why = (f"El artículo más parecido ({e(top['norm_short_title'])}, {e(top['article_label'])}) tiene similitud "
                f"{top['score']:.3f} y el mínimo para responder es {tau:.3f}. Prefiere no responder antes que "
                "inventar.") if top else "No se recuperó ningún artículo."
-        return (f'<div class="resultado"><div class="alerta"><strong>No encuentro esta información en las normas '
+        return (f'<div class="resultado hoja"><div class="alerta"><strong>No encuentro esta información en las normas '
                 f'indexadas.</strong>{why} Pruebe con otra pregunta sobre las 7 normas de la lista.</div>'
                 f'<p class="meta">Respondido en {seconds:.1f} s</p>'
                 f'<details><summary>Ver los artículos más parecidos</summary>{render_sources(hits, [], tau)}'
                 '</details></div>')
-    parts = ['<div class="resultado">']
+    parts = ['<div class="resultado hoja">']
     if not use_retrieval:
         parts.append('<div class="alerta"><strong>Respuesta sin consultar las normas.</strong>El modelo responde de '
                      'memoria: puede citar artículos que no existen o que no dicen eso. Marque "Buscar en las normas antes '
@@ -189,21 +241,21 @@ def render_result(r: dict, use_retrieval: bool, tau: float | None, seconds: floa
         parts.append('<div class="alerta"><strong>Los artículos recuperados no responden la pregunta.</strong>'
                      'El modelo leyó los artículos de abajo y no encontró la respuesta en ellos.</div>')
     if not r["refused"]:
-        parts.append(f'<p class="respuesta">{render_answer(r["text"])}</p>')
+        parts.append(f'<h3>Respuesta</h3><p class="respuesta">{render_answer(r["text"])}</p>')
     parts.append(f'<p class="meta">Respondido en {seconds:.1f} s</p>')
     parts.append(render_sources(hits, r["citations"], tau))
     parts.append("</div>")
     return "".join(parts)
 
 
-EMPTY = ('<div class="resultado"><p class="vacio">Escriba una pregunta o elija un ejemplo. La respuesta aparece aquí, '
+EMPTY = ('<div class="resultado hoja"><p class="vacio">Escriba una pregunta o elija un ejemplo. La respuesta aparece aquí, '
          'junto con los artículos de la norma que la respaldan.</p></div>')
 
 
 def render_progress(status: str, text: str, hits: list[dict], tau: float | None) -> str:
     """Vista mientras se responde: estado, respuesta parcial y los artículos ya recuperados."""
     answer = f'<p class="respuesta cursor">{e(text)}</p>' if text else ""
-    return (f'<div class="resultado" aria-busy="true"><p class="estado" role="status">{e(status)}</p>{answer}'
+    return (f'<div class="resultado hoja" aria-busy="true"><p class="estado" role="status">{e(status)}</p>{answer}'
             f'{render_sources(hits, [], tau)}</div>')
 
 
@@ -267,7 +319,7 @@ def build_app(retriever_name: str = "dense", fake_generator: bool = False):
         """Mismos pasos que RAGSystem.answer (recuperar, umbral τ, generar), pero mostrando cada etapa."""
         q = (pregunta or "").strip()
         if not q:
-            yield ('<div class="resultado"><div class="alerta"><strong>Falta la pregunta.</strong>Escríbala en el '
+            yield ('<div class="resultado hoja"><div class="alerta"><strong>Falta la pregunta.</strong>Escríbala en el '
                    'cuadro de la izquierda o elija un ejemplo.</div></div>')
             return
         t0 = time.perf_counter()
@@ -298,15 +350,15 @@ def build_app(retriever_name: str = "dense", fake_generator: bool = False):
         return r["text"], [[h["rank"], h["norm_short_title"], h["article_label"], round(h["score"], 4),
                             (h["text"] or "")[:300]] for h in r["hits"]]
 
-    normas_html = ('<div class="normas"><h3>Normas que conoce</h3><ul>'
-                   + "".join(f"<li><b>{e(c)}</b><span>{e(n)}</span></li>" for c, n in NORMAS) + "</ul></div>")
+    normas_html = ('<div class="normas"><h3>Normas que conoce</h3><ol>'
+                   + "".join(f"<li><div><b>{e(c)}</b><span>{e(n)}</span></div></li>" for c, n in NORMAS) + "</ol></div>")
 
     style = {"css": CSS, "head": HEAD, "theme": gr.themes.Base()}
     gr6 = int(gr.__version__.split(".")[0]) >= 6  # Gradio 6 recibe el estilo en launch(); antes, en Blocks()
     with gr.Blocks(title="Asistente de normativa peruana", **({} if gr6 else style)) as demo:
-        gr.HTML('<header class="cabecera"><h1>Asistente de normativa peruana</h1><p>Responde preguntas sobre '
+        gr.HTML(f'<header class="membrete">{EMBLEMA}<div><h1>Asistente de normativa peruana</h1><p>Responde preguntas sobre '
                 'educación universitaria, datos personales y procedimiento administrativo citando el artículo que '
-                'lo respalda. Si la respuesta no está en sus 7 normas, lo dice.</p></header>')
+                'lo respalda. Si la respuesta no está en sus 7 normas, lo dice.</p></div></header>')
         with gr.Row(equal_height=False):
             with gr.Column(scale=5, min_width=300, elem_classes="panel-pregunta"):
                 pregunta = gr.Textbox(label="Su pregunta", lines=3, max_lines=6, autofocus=True,
@@ -318,7 +370,8 @@ def build_app(retriever_name: str = "dense", fake_generator: bool = False):
                     gr.HTML('<p class="nota-cpu">Este servidor gratuito no tiene GPU: la búsqueda es inmediata, pero '
                             'la redacción tarda alrededor de un minuto. Las preguntas fuera de las normas se '
                             'rechazan al instante.</p>')
-                gr.Examples(EJEMPLOS, inputs=pregunta, label="Ejemplos")
+                gr.HTML('<p class="ejemplos-titulo">Consultas de ejemplo</p>')
+                ejemplos = [(q, gr.Button(q, elem_classes="ejemplo", size="sm")) for q in EJEMPLOS]
             with gr.Column(scale=7, min_width=320):
                 salida = gr.HTML(EMPTY)
         gr.HTML(normas_html)
@@ -326,6 +379,9 @@ def build_app(retriever_name: str = "dense", fake_generator: bool = False):
 
         boton.click(consultar, [pregunta, usar], salida, api_name="consultar", show_progress="hidden")
         pregunta.submit(consultar, [pregunta, usar], salida, api_name=False, show_progress="hidden")
+        for q, b in ejemplos:  # el ejemplo llena la pregunta y consulta de una vez
+            b.click(lambda q=q: q, None, pregunta, api_name=False).then(
+                consultar, [pregunta, usar], salida, api_name=False, show_progress="hidden")
         # Endpoint oculto con la salida de la Fase 3 (lo usan las pruebas de humo).
         oculto_txt, oculto_tab = gr.Textbox(visible=False), gr.Dataframe(visible=False)
         gr.Button(visible=False).click(responder, [pregunta, usar], [oculto_txt, oculto_tab], api_name="responder")
