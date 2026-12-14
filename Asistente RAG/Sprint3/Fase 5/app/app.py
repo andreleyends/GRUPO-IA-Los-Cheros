@@ -117,10 +117,21 @@ details summary:focus-visible { outline: 3px solid #8FB0E8; outline-offset: 2px;
 .nota-cpu { font-size: 0.85rem; color: var(--pizarra); line-height: 1.45; margin: -4px 0 0; }
 .aviso { font-size: 0.85rem; color: var(--pizarra); border-top: 1px solid var(--linea); padding-top: 0.9rem;
   margin-top: 0.5rem; max-width: 90ch; }
+/* Colores fijos aunque Gradio esté en modo oscuro */
+.resultado, .resultado p, .resultado h4, .respuesta, .alerta, .alerta strong, .fuente h4,
+.normas li b, .cabecera h1 { color: var(--tinta) !important; }
+.fuente blockquote { color: #2E3746 !important; }
+.vacio, .meta, .similitud, .fuente .titulo, .normas h3, .resultado h3, .normas li span, .aviso, .cabecera p,
+.estado, .nota-cpu { color: var(--pizarra) !important; }
+.cita, .fuente .marca, details summary { color: var(--sello) !important; }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }
 """
 
-HEAD = f'<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="{FONTS}">'
+# El diseño es claro: si el navegador está en modo oscuro, Gradio pondría texto blanco sobre fondo claro.
+FORCE_LIGHT = ("<script>(()=>{const u=new URL(location.href);if(u.searchParams.get('__theme')!=='light')"
+               "{u.searchParams.set('__theme','light');location.replace(u.href);}})();</script>")
+HEAD = (f'<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="{FONTS}">'
+        + FORCE_LIGHT)
 
 _CITE_RE = re.compile(r"\[([^\[\]]+?)\]")
 
