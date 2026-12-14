@@ -14,6 +14,10 @@ importa el código de `Sprint2/Fase 3/src`. La idea central es que **la fuente s
   en tipografía de lectura (Literata), para verificarlo sin salir de la página.
 - **El rechazo se explica.** Muestra la similitud del artículo más parecido frente al umbral τ (H3). Los artículos
   quedan plegados, para no distraer con textos que no responden la pregunta.
+- **Cada etapa se ve mientras ocurre.** Primero aparece "Buscando en las 7 normas…" y los artículos recuperados.
+  Después, la respuesta se escribe token a token: misma decodificación greedy, mismo prompt y mismo
+  `max_new_tokens` que `HFGenerator.generate`, así que el texto final es el mismo. Sin GPU, una nota avisa que la
+  redacción tarda alrededor de un minuto.
 - **El modo sin búsqueda se advierte.** Al desmarcar "Buscar en las normas antes de responder" aparece el aviso de que
   el modelo responde de memoria. Sirve para mostrar H1 en vivo.
 - **Ayudas para usarla:**
@@ -42,8 +46,10 @@ real. Para revisar la interfaz sin GPU: `python app/app.py --retriever bm25 --fa
 | Enlace | `https://….gradio.live`, dura 72 h o hasta cerrar Colab | `https://huggingface.co/spaces/<usuario>/<nombre>`, permanente |
 | Cómo | Celdas 5 y 6 de `Fase 4/notebooks/Sprint3_Colab.ipynb` | `python scripts/build_space.py` y subir la carpeta `space/` |
 
-**Decisión:** en la feria se usa **A**, por la latencia. **B** queda como enlace permanente para el informe y el póster,
-y como respaldo si Colab falla.
+**Decisión:** se usa **A**. Desde diciembre de 2026, Hugging Face exige la suscripción PRO para alojar Spaces de
+Gradio, incluso en CPU básica: sin PRO responde `402 Payment Required` y gratis solo permite Spaces estáticos, que no
+pueden ejecutar el modelo. **B** queda preparado: `python scripts/build_space.py --push <usuario>/<nombre>` lo
+publica en un solo paso si el equipo activa PRO.
 
 ### A. Colab
 

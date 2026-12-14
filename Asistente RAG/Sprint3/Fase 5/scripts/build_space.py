@@ -5,8 +5,8 @@ validación y, si existe, el índice denso ya calculado. Solo cambia las rutas d
 dentro del Space. En un Space gratuito (CPU) Qwen corre en float32 sin cuantizar: funciona, pero tarda
 ≈ 30–90 s por respuesta. Para la feria se usa la demo en Colab con GPU (ver docs/Fase5_Despliegue.md).
 
-Uso:  python scripts/build_space.py [--out space]
-Después: subir la carpeta a un Space nuevo (ver README que se genera dentro).
+Uso:  python scripts/build_space.py [--out space] [--push usuario/nombre]
+--push crea el Space (si no existe) y sube la carpeta; antes: `hf auth login` con un token de escritura.
 """
 from __future__ import annotations
 
@@ -28,7 +28,9 @@ from demo.app import launch
 launch("dense")
 '''
 
-REQUIREMENTS = """torch
+# torch solo CPU: el Space gratuito no tiene GPU y la rueda CPU pesa ~10 veces menos que la de CUDA.
+REQUIREMENTS = """--extra-index-url https://download.pytorch.org/whl/cpu
+torch
 transformers>=4.44
 accelerate>=0.30
 sentence-transformers>=3.0
@@ -36,8 +38,7 @@ faiss-cpu>=1.7.4
 numpy
 pandas
 pyyaml
-gradio>=4.0
-"""
+"""  # gradio lo instala el Space según sdk_version
 
 README = """---
 title: Asistente RAG normativa peruana
@@ -45,6 +46,8 @@ emoji: ⚖️
 colorFrom: blue
 colorTo: gray
 sdk: gradio
+sdk_version: 6.30.0
+python_version: "3.12"
 app_file: app.py
 pinned: false
 ---
@@ -54,7 +57,8 @@ pinned: false
 Responde preguntas sobre 7 normas peruanas (Ley 30220, Ley 29733, Ley 28740, TUO Ley 27444, D.S. 016-2024-JUS,
 Res. SUNEDU y SINEACE) citando el artículo, y rechaza lo que el corpus no cubre.
 Recuperador intfloat/multilingual-e5-base + FAISS (k = 3), umbral de rechazo τ calibrado en validación,
-generador Qwen/Qwen2.5-1.5B-Instruct. En CPU cada respuesta tarda ≈ 30–90 s.
+generador Qwen/Qwen2.5-1.5B-Instruct. En CPU (Space gratuito) la respuesta se escribe en vivo y tarda ≈ 30–90 s;
+las preguntas fuera del corpus se rechazan al instante.
 
 **No reemplaza la asesoría de un abogado. Las consultas no se guardan (Ley N.° 29733).**
 """
@@ -63,6 +67,7 @@ generador Qwen/Qwen2.5-1.5B-Instruct. En CPU cada respuesta tarda ≈ 30–90 s.
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--out", default=str(FASE5 / "space"))
+    ap.add_argument("--push", metavar="USUARIO/NOMBRE", help="publica el Space en Hugging Face")
     a = ap.parse_args()
     sys.stdout.reconfigure(encoding="utf-8")
     out = Path(a.out)
@@ -98,6 +103,16 @@ def main() -> None:
     n = len(load_chunks(c))
     assert n > 0 and (c["_resolved"]["results_dir"] / "thresholds_val.json").exists()
     print(f"Space listo en {out} · {n} fragmentos · índice denso incluido: {any((out / 'indexes').glob('*/*'))}")
+
+    if a.push:
+        from huggingface_hub import HfApi
+
+        api = HfApi()
+        api.create_repo(a.push, repo_type="space", space_sdk="gradio", exist_ok=True)
+        api.upload_folder(repo_id=a.push, repo_type="space", folder_path=str(out),
+                          ignore_patterns=["**/__pycache__/**"],
+                          commit_message="Asistente RAG: demo de la Fase 5")
+        print(f"Publicado: https://huggingface.co/spaces/{a.push}")
 
 
 if __name__ == "__main__":
