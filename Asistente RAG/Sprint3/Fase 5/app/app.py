@@ -60,119 +60,178 @@ AVISO = ("Este asistente orienta y no reemplaza la asesoría de un abogado. Veri
 FONTS = ("https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400"
          "&family=Public+Sans:wght@400;500;600;700&display=swap")
 
-# Identidad jurídica: papel de expediente, tinta azul noche, lacre de sello notarial y latón.
-# Los artículos se muestran como en El Peruano: "Artículo 6.- Título".
+# Identidad jurídica: membrete azul noche con guilloché (el grabado de seguridad de títulos y billetes) y sello de
+# latón; lacre de sello notarial para la acción y la cita. Los artículos van con el formato de El Peruano.
 CSS = """
 :root {
-  --papel: #ECEEF1; --hoja: #FFFFFF; --tinta: #16213A; --pizarra: #565E6E; --linea: #D5D9E0;
-  --lacre: #7A1E2C; --lacre-hondo: #5E1521; --lacre-suave: #F5E8EA; --laton: #7E5E22; --laton-suave: #F6EEDC;
-  --serif: 'Libre Caslon Text', Georgia, serif; --sans: 'Public Sans', system-ui, sans-serif;
+  --papel: #E9ECF1; --hoja: #FFFFFF; --tinta: #16213A; --noche: #121C33; --pizarra: #556072; --linea: #D6DAE2;
+  --lacre: #7A1E2C; --lacre-hondo: #5E1521; --lacre-suave: #F7EBED; --laton: #7E5E22; --laton-claro: #CDA968;
+  --laton-suave: #F7EFDD; --serif: 'Libre Caslon Text', Georgia, serif; --sans: 'Public Sans', system-ui, sans-serif;
 }
 body, gradio-app, .gradio-container { background: var(--papel) !important; }
-.gradio-container { font-family: var(--sans) !important; color: var(--tinta); max-width: 1200px !important;
-  margin: 0 auto !important; }
+.gradio-container { font-family: var(--sans) !important; color: var(--tinta); max-width: 1220px !important;
+  margin: 0 auto !important; padding-top: 18px !important; }
 footer { display: none !important; }
 
-/* Membrete */
-.membrete { display: flex; gap: 1.25rem; align-items: center; padding: 0.6rem 0 1.4rem;
-  border-bottom: 3px double var(--tinta); margin-bottom: 0.5rem; }
-.membrete svg { flex: none; width: 64px; height: 64px; }
-.membrete h1 { font-family: var(--serif); font-weight: 700; font-size: 2.15rem; line-height: 1.1;
-  margin: 0 0 0.35rem; letter-spacing: -0.01em; }
-.membrete p { font-size: 1rem; line-height: 1.5; max-width: 64ch; margin: 0; }
+/* Membrete: la única pieza oscura de la página */
+.membrete { position: relative; overflow: hidden; background: var(--noche); border-radius: 6px;
+  padding: 2.1rem 2.4rem 1.9rem; display: flex; gap: 1.6rem; align-items: center;
+  box-shadow: 0 10px 30px -18px rgba(18,28,51,0.7); }
+.membrete::after { content: ""; position: absolute; inset: auto 0 0 0; height: 4px;
+  background: linear-gradient(90deg, var(--lacre) 0 33%, var(--laton-claro) 33% 66%, var(--lacre) 66%); }
+.membrete .guilloche { position: absolute; right: -90px; top: 50%; transform: translateY(-50%); width: 460px;
+  height: 460px; opacity: 0.18; pointer-events: none; }
+.membrete .emblema { flex: none; width: 84px; height: 84px; position: relative; }
+.membrete .texto { position: relative; }
+.membrete h1 { font-family: var(--serif); font-weight: 700; font-size: 2.5rem; line-height: 1.08; margin: 0 0 0.5rem;
+  letter-spacing: -0.015em; }
+.membrete p { font-size: 1.02rem; line-height: 1.55; max-width: 60ch; margin: 0; }
+.membrete .datos { display: flex; flex-wrap: wrap; gap: 0.4rem 1.4rem; margin-top: 1rem; font-size: 0.86rem; }
+.membrete .datos span { padding-left: 0.85rem; border-left: 2px solid var(--laton-claro); }
+.membrete .datos b { font-family: var(--serif); font-size: 1.1rem; margin-right: 0.3rem; }
 
 /* Panel de consulta */
+.fila-principal { margin-top: 22px !important; gap: 22px !important; align-items: flex-start !important; }
+.html-container { padding: 0 !important; }
+#salida { padding: 0 !important; margin: 0 !important; border: none !important; background: transparent !important; }
 .panel-pregunta { background: var(--hoja) !important; border: 1px solid var(--linea) !important;
-  border-top: 4px solid var(--lacre) !important; border-radius: 4px !important; padding: 1.1rem !important;
-  gap: 12px !important; box-shadow: 0 1px 2px rgba(22,33,58,0.06); }
+  border-radius: 6px !important; padding: 1.4rem 1.4rem 1.1rem !important; gap: 14px !important;
+  box-shadow: 0 1px 2px rgba(18,28,51,0.06), 0 8px 24px -16px rgba(18,28,51,0.25); }
 .panel-pregunta .block, .panel-pregunta .form { background: transparent !important; border: none !important;
   box-shadow: none !important; padding: 0 !important; }
-.panel-pregunta label span, .panel-pregunta .info { color: var(--pizarra) !important; }
-.panel-pregunta textarea { font-family: var(--serif) !important; font-size: 1.08rem !important; line-height: 1.55 !important;
-  background: #FBFBFC !important; color: var(--tinta) !important; border: 1px solid var(--linea) !important;
-  border-radius: 3px !important; }
+.panel-pregunta span[data-testid="block-info"] { font-family: var(--serif) !important; font-size: 1.2rem !important;
+  color: var(--tinta) !important; margin-bottom: 0.5rem !important; }
+.panel-pregunta textarea { font-family: var(--serif) !important; font-size: 1.1rem !important; line-height: 1.55 !important;
+  background: #FAFAFB !important; color: var(--tinta) !important; border: 1px solid var(--linea) !important;
+  border-radius: 4px !important; padding: 0.8rem 0.9rem !important; }
 .panel-pregunta textarea:focus { border-color: var(--lacre) !important; box-shadow: 0 0 0 3px var(--lacre-suave) !important; }
+.panel-pregunta .label-text { color: var(--tinta) !important; font-weight: 500; }
+.panel-pregunta .info-text { color: var(--pizarra) !important; font-size: 0.82rem !important; }
 .panel-pregunta input[type=checkbox]:checked { background-color: var(--lacre) !important; border-color: var(--lacre) !important; }
-#consultar { background: var(--lacre) !important; color: #fff !important; border: none !important; border-radius: 3px !important;
-  font-weight: 600 !important; font-size: 1rem !important; letter-spacing: 0.01em; }
+#consultar { background: var(--lacre) !important; color: #fff !important; border: none !important; border-radius: 4px !important;
+  font-weight: 600 !important; font-size: 1.02rem !important; padding: 0.8rem !important;
+  box-shadow: 0 6px 16px -10px rgba(122,30,44,0.9) !important; transition: background 0.15s, transform 0.15s; }
 #consultar:hover { background: var(--lacre-hondo) !important; }
-.ejemplos-titulo { font-family: var(--serif); font-style: italic; font-size: 0.98rem; margin: 0.6rem 0 0.1rem; }
+#consultar:active { transform: translateY(1px); }
+.ejemplos-titulo { font-family: var(--serif); font-style: italic; font-size: 1.05rem; margin: 0.5rem 0 0;
+  padding-top: 1rem; border-top: 1px solid var(--linea); }
 .ejemplo { justify-content: flex-start !important; text-align: left !important; background: transparent !important;
-  border: none !important; border-left: 2px solid var(--linea) !important; border-radius: 0 !important;
-  box-shadow: none !important; padding: 0.35rem 0 0.35rem 0.75rem !important; font-weight: 400 !important;
-  font-size: 0.92rem !important; color: var(--tinta) !important; min-height: 0 !important; }
-.ejemplo:hover { border-left-color: var(--lacre) !important; color: var(--lacre) !important; }
+  border: 1px solid transparent !important; border-left: 2px solid var(--linea) !important; border-radius: 0 4px 4px 0 !important;
+  box-shadow: none !important; padding: 0.5rem 0.7rem 0.5rem 0.8rem !important; font-weight: 400 !important;
+  font-size: 0.93rem !important; line-height: 1.4 !important; color: var(--tinta) !important; min-height: 0 !important;
+  transition: background 0.15s, border-color 0.15s; }
+.ejemplo:hover { background: var(--lacre-suave) !important; border-left-color: var(--lacre) !important; color: var(--lacre-hondo) !important; }
 #consultar:focus-visible, .ejemplo:focus-visible, details summary:focus-visible {
   outline: 3px solid #C98A95 !important; outline-offset: 2px; }
 .nota-cpu { font-size: 0.85rem; line-height: 1.45; margin: 0; }
 
-/* Hoja de resultado */
-.hoja { background: var(--hoja); border: 1px solid var(--linea); border-radius: 4px; padding: 1.6rem 1.8rem 1.4rem;
-  box-shadow: 0 1px 2px rgba(22,33,58,0.06); font-family: var(--sans); }
-.hoja h3 { font-family: var(--serif); font-weight: 400; font-style: italic; font-size: 1.05rem; margin: 0 0 0.6rem;
-  padding-bottom: 0.4rem; border-bottom: 1px solid var(--linea); }
-.vacio { font-family: var(--serif); font-size: 1.08rem; line-height: 1.6; padding: 1.5rem 0; max-width: 50ch; margin: 0; }
-.respuesta { font-family: var(--serif); font-size: 1.25rem; line-height: 1.7; margin: 0 0 0.6rem; max-width: 66ch; }
+/* Hoja de resultado, con sello de agua */
+.hoja { position: relative; overflow: hidden; background: var(--hoja); border: 1px solid var(--linea); border-radius: 6px;
+  padding: 1.7rem 2rem 1.5rem; font-family: var(--sans); min-height: 420px;
+  box-shadow: 0 1px 2px rgba(18,28,51,0.06), 0 8px 24px -16px rgba(18,28,51,0.25); }
+.hoja > * { position: relative; }
+.hoja .agua { position: absolute; right: -56px; bottom: -56px; width: 220px; height: 220px; opacity: 0.045; }
+.hoja h3 { font-family: var(--serif); font-weight: 400; font-style: italic; font-size: 1.1rem; margin: 0 0 0.7rem;
+  padding-bottom: 0.45rem; border-bottom: 1px solid var(--linea); }
+.encabezado-respuesta { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem;
+  border-bottom: 1px solid var(--linea); margin-bottom: 0.9rem; padding-bottom: 0.45rem; }
+.encabezado-respuesta h3 { border: none; margin: 0; padding: 0; }
+.meta { font-size: 0.82rem; margin: 0; white-space: nowrap; }
+.respuesta { font-family: var(--serif); font-size: 1.32rem; line-height: 1.7; margin: 0 0 1.8rem; max-width: 64ch; }
 .cita { font-family: var(--sans); font-size: 0.8rem; font-weight: 600; background: var(--lacre-suave);
-  border: 1px solid #E3C4C9; border-radius: 2px; padding: 0.08rem 0.4rem; white-space: nowrap; }
-.meta { font-size: 0.84rem; margin: 0 0 1.6rem; }
-.alerta { border-left: 4px solid var(--laton); background: var(--laton-suave); padding: 0.9rem 1.1rem;
-  margin: 0 0 1.3rem; border-radius: 0 3px 3px 0; line-height: 1.55; }
-.alerta strong { display: block; font-family: var(--serif); font-size: 1.1rem; margin-bottom: 0.2rem; }
+  border: 1px solid #E3C4C9; border-radius: 3px; padding: 0.1rem 0.45rem; white-space: nowrap; }
+.alerta { border-left: 4px solid var(--laton); background: var(--laton-suave); padding: 1rem 1.2rem;
+  margin: 0 0 1.3rem; border-radius: 0 4px 4px 0; line-height: 1.55; }
+.alerta strong { display: block; font-family: var(--serif); font-size: 1.15rem; margin-bottom: 0.25rem; }
+
+/* Vista inicial: cómo responde, en tres pasos */
+.inicio h2 { font-family: var(--serif); font-weight: 400; font-size: 1.55rem; line-height: 1.3; margin: 0.2rem 0 1.4rem;
+  max-width: 30ch; }
+.inicio ol { list-style: none; padding: 0; margin: 0; counter-reset: paso; display: grid; gap: 1.1rem; }
+.inicio li { counter-increment: paso; display: grid; grid-template-columns: 2.6rem 1fr; gap: 0.9rem; align-items: start;
+  font-size: 0.98rem; line-height: 1.55; }
+.inicio li::before { content: counter(paso); font-family: var(--serif); font-size: 1.15rem; color: var(--lacre);
+  width: 2.3rem; height: 2.3rem; border: 1.5px solid var(--lacre); border-radius: 50%; display: grid; place-items: center; }
+.inicio li b { display: block; font-weight: 600; margin-bottom: 0.1rem; }
 
 /* Base legal, con el formato de El Peruano */
-.fuente { padding: 0.9rem 0 1rem 1.1rem; border-left: 3px solid var(--linea); margin: 0 0 0.4rem; position: relative; }
-.fuente.citada { border-left-color: var(--lacre); background: linear-gradient(90deg, var(--lacre-suave), transparent 55%); }
-.fuente .norma { font-size: 0.82rem; font-weight: 600; margin: 0 0 0.3rem; }
+.fuente { padding: 0.95rem 0.9rem 1rem 1.15rem; border-left: 3px solid var(--linea); margin: 0 0 0.6rem;
+  border-radius: 0 4px 4px 0; }
+.fuente.citada { border-left-color: var(--lacre); background: linear-gradient(90deg, var(--lacre-suave), rgba(247,235,237,0) 70%); }
+.fuente .norma { font-size: 0.82rem; font-weight: 600; margin: 0 0 0.35rem; }
 .fuente .norma span { font-weight: 400; }
-.fuente .articulo { font-family: var(--serif); font-size: 1.02rem; line-height: 1.7; margin: 0; max-width: 70ch; }
+.fuente .articulo { font-family: var(--serif); font-size: 1.02rem; line-height: 1.72; margin: 0; max-width: 70ch; }
 .fuente .articulo b { font-weight: 700; }
-.fuente .articulo i { font-style: italic; }
-.fuente .pie { display: flex; flex-wrap: wrap; gap: 0.3rem 0.9rem; align-items: center; margin-top: 0.45rem;
-  font-size: 0.8rem; }
+.fuente .pie { display: flex; flex-wrap: wrap; gap: 0.3rem 0.9rem; align-items: center; margin-top: 0.5rem; font-size: 0.8rem; }
 .sello-cita { font-weight: 700; font-size: 0.74rem; border: 1.5px solid var(--lacre); border-radius: 999px;
-  padding: 0.05rem 0.55rem; }
+  padding: 0.08rem 0.6rem; background: #fff; }
 details summary { cursor: pointer; font-weight: 600; font-size: 0.92rem; margin-bottom: 0.9rem; }
 
 /* Estados mientras responde */
 .estado { display: flex; align-items: center; gap: 0.6rem; font-size: 0.92rem; margin: 0 0 1.1rem; }
-.estado::before { content: ""; width: 0.75rem; height: 0.75rem; border-radius: 50%; flex: none;
+.estado::before { content: ""; width: 0.8rem; height: 0.8rem; border-radius: 50%; flex: none;
   border: 2px solid var(--lacre); border-right-color: transparent; animation: girar 0.9s linear infinite; }
 .cursor::after { content: "▍"; color: var(--lacre); animation: parpadeo 1s steps(1) infinite; }
 @keyframes girar { to { transform: rotate(360deg); } }
 @keyframes parpadeo { 50% { opacity: 0; } }
 
-/* Índice de normas y aviso */
-.normas { margin-top: 1.8rem; }
-.normas h3 { font-family: var(--serif); font-weight: 400; font-style: italic; font-size: 1.15rem; margin: 0 0 0.6rem; }
-.normas ol { list-style: none; padding: 0; margin: 0; display: grid; gap: 0 1.6rem;
+/* Fichas de normas y aviso */
+.normas { margin-top: 2.2rem; }
+.normas h3 { font-family: var(--serif); font-weight: 400; font-style: italic; font-size: 1.3rem; margin: 0 0 0.9rem; }
+.normas ol { list-style: none; padding: 0; margin: 0; display: grid; gap: 12px;
   grid-template-columns: repeat(auto-fill, minmax(270px, 1fr)); counter-reset: norma; }
-.normas li { counter-increment: norma; display: grid; grid-template-columns: 2.2rem 1fr; padding: 0.55rem 0;
-  border-top: 1px solid var(--linea); font-size: 0.9rem; line-height: 1.35; }
-.normas li::before { content: "N" counter(norma, decimal-leading-zero); font-family: var(--serif); color: var(--laton); }
-.normas li b { display: block; font-weight: 600; }
-.aviso { font-size: 0.85rem; border-top: 3px double var(--tinta); padding-top: 0.9rem; margin-top: 1.2rem;
-  max-width: 95ch; line-height: 1.5; }
+.normas li { counter-increment: norma; display: grid; grid-template-columns: 2.7rem 1fr; gap: 0.2rem;
+  background: var(--hoja); border: 1px solid var(--linea); border-radius: 6px; padding: 0.85rem 1rem;
+  font-size: 0.9rem; line-height: 1.4; }
+.normas li::before { content: "N" counter(norma, decimal-leading-zero); font-family: var(--serif); font-size: 1rem;
+  color: var(--laton); }
+.normas li b { display: block; font-weight: 700; margin-bottom: 0.1rem; }
+.aviso { display: flex; gap: 0.8rem; align-items: flex-start; font-size: 0.86rem; margin-top: 1.6rem;
+  padding: 1rem 1.2rem; border: 1px solid var(--linea); border-left: 4px solid var(--tinta); border-radius: 0 6px 6px 0;
+  background: rgba(255,255,255,0.55); line-height: 1.55; }
+.aviso svg { flex: none; width: 20px; height: 20px; margin-top: 1px; }
 
 /* Colores fijos aunque el navegador esté en modo oscuro */
-.membrete h1, .hoja, .hoja p, .respuesta, .alerta, .alerta strong, .fuente .norma, .fuente .articulo,
-.normas li b, .ejemplos-titulo { color: var(--tinta) !important; }
-.membrete p, .vacio, .meta, .hoja h3, .fuente .norma span, .fuente .pie, .normas h3, .normas li span, .aviso,
+.membrete h1, .membrete .datos b { color: #FFFFFF !important; }
+.membrete p, .membrete .datos, .membrete .datos span { color: #C3CBDA !important; }
+.hoja, .hoja p, .respuesta, .alerta, .alerta strong, .fuente .norma, .fuente .articulo, .inicio h2, .inicio li b,
+.normas li b, .ejemplos-titulo, .aviso { color: var(--tinta) !important; }
+.vacio, .meta, .hoja h3, .fuente .norma span, .fuente .pie, .normas h3, .normas li span, .inicio li,
 .estado, .nota-cpu { color: var(--pizarra) !important; }
 .cita, .sello-cita, details summary { color: var(--lacre) !important; }
-@media (max-width: 640px) {
-  .membrete { flex-direction: column; align-items: flex-start; gap: 0.6rem; }
-  .membrete svg { width: 44px; height: 44px; } .membrete h1 { font-size: 1.6rem; }
-  .hoja { padding: 1.1rem 1rem; }
+@media (max-width: 720px) {
+  .membrete { flex-direction: column; align-items: flex-start; gap: 0.9rem; padding: 1.5rem 1.3rem 1.5rem; }
+  .membrete .emblema { width: 56px; height: 56px; } .membrete h1 { font-size: 1.75rem; }
+  .membrete .guilloche { width: 340px; height: 340px; right: -150px; top: 30%; }
+  .hoja { padding: 1.2rem 1.1rem; min-height: 0; } .respuesta { font-size: 1.18rem; }
 }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }
 """
 
-# Emblema: balanza dentro de un sello, en lacre.
-EMBLEMA = """<svg viewBox="0 0 64 64" aria-hidden="true" fill="none" stroke="#7A1E2C" stroke-width="1.6"
- stroke-linecap="round" stroke-linejoin="round"><circle cx="32" cy="32" r="30"/><circle cx="32" cy="32" r="26"
- stroke-dasharray="1.5 2.5"/><path d="M32 16v30M24 47h16M19 21h26"/><circle cx="32" cy="14" r="1.8"/>
-<path d="M19 21l-6 13h12zM45 21l-6 13h12z"/><path d="M13 34a6 3 0 0 0 12 0M39 34a6 3 0 0 0 12 0"/></svg>"""
+
+def _guilloche(color: str, n: int = 36) -> str:
+    """Rosetón de elipses rotadas, como el grabado de seguridad de los documentos oficiales."""
+    el = "".join(f'<ellipse cx="200" cy="200" rx="190" ry="70" transform="rotate({i * 180 / n:.1f} 200 200)"/>'
+                 f'<ellipse cx="200" cy="200" rx="120" ry="38" transform="rotate({i * 180 / n + 2.5:.1f} 200 200)"/>'
+                 for i in range(n))
+    return (f'<svg class="guilloche" viewBox="0 0 400 400" aria-hidden="true" fill="none" stroke="{color}" '
+            f'stroke-width="0.6">{el}<circle cx="200" cy="200" r="196"/><circle cx="200" cy="200" r="60"/></svg>')
+
+
+def _emblema(color: str, cls: str) -> str:
+    """Balanza dentro de un sello."""
+    return (f'<svg class="{cls}" viewBox="0 0 64 64" aria-hidden="true" fill="none" stroke="{color}" stroke-width="1.6" '
+            'stroke-linecap="round" stroke-linejoin="round"><circle cx="32" cy="32" r="30"/>'
+            '<circle cx="32" cy="32" r="26" stroke-dasharray="1.5 2.5"/><path d="M32 16v30M24 47h16M19 21h26"/>'
+            '<circle cx="32" cy="14" r="1.8"/><path d="M19 21l-6 13h12zM45 21l-6 13h12z"/>'
+            '<path d="M13 34a6 3 0 0 0 12 0M39 34a6 3 0 0 0 12 0"/></svg>')
+
+
+GUILLOCHE = _guilloche("#CDA968")
+EMBLEMA = _emblema("#CDA968", "emblema")
+AGUA = _emblema("#16213A", "agua")
+ICONO_AVISO = ('<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#16213A" stroke-width="1.8" '
+               'stroke-linecap="round"><circle cx="12" cy="12" r="9.5"/><path d="M12 7.5v6M12 16.5v.01"/></svg>')
 
 # El diseño es claro: si el navegador está en modo oscuro, Gradio pondría texto blanco sobre fondo claro.
 FORCE_LIGHT = ("<script>(()=>{const u=new URL(location.href);if(u.searchParams.get('__theme')!=='light')"
@@ -220,6 +279,11 @@ def render_sources(hits: list[dict], citations: list, tau: float | None) -> str:
     return "".join(out)
 
 
+def encabezado(seconds: float | None = None) -> str:
+    meta = f'<p class="meta">Respondido en {seconds:.1f} s</p>' if seconds is not None else ""
+    return f'<div class="encabezado-respuesta"><h3>Respuesta</h3>{meta}</div>'
+
+
 def render_result(r: dict, use_retrieval: bool, tau: float | None, seconds: float) -> str:
     hits = r["hits"]
     if r["refused_by_threshold"]:
@@ -227,12 +291,11 @@ def render_result(r: dict, use_retrieval: bool, tau: float | None, seconds: floa
         why = (f"El artículo más parecido ({e(top['norm_short_title'])}, {e(top['article_label'])}) tiene similitud "
                f"{top['score']:.3f} y el mínimo para responder es {tau:.3f}. Prefiere no responder antes que "
                "inventar.") if top else "No se recuperó ningún artículo."
-        return (f'<div class="resultado hoja"><div class="alerta"><strong>No encuentro esta información en las normas '
-                f'indexadas.</strong>{why} Pruebe con otra pregunta sobre las 7 normas de la lista.</div>'
-                f'<p class="meta">Respondido en {seconds:.1f} s</p>'
-                f'<details><summary>Ver los artículos más parecidos</summary>{render_sources(hits, [], tau)}'
+        return (f'<div class="resultado hoja">{AGUA}{encabezado(seconds)}<div class="alerta"><strong>No encuentro esta '
+                f'información en las normas indexadas.</strong>{why} Pruebe con otra pregunta sobre las 7 normas de la '
+                f'lista.</div><details><summary>Ver los artículos más parecidos</summary>{render_sources(hits, [], tau)}'
                 '</details></div>')
-    parts = ['<div class="resultado hoja">']
+    parts = [f'<div class="resultado hoja">{AGUA}{encabezado(seconds)}']
     if not use_retrieval:
         parts.append('<div class="alerta"><strong>Respuesta sin consultar las normas.</strong>El modelo responde de '
                      'memoria: puede citar artículos que no existen o que no dicen eso. Marque "Buscar en las normas antes '
@@ -241,21 +304,25 @@ def render_result(r: dict, use_retrieval: bool, tau: float | None, seconds: floa
         parts.append('<div class="alerta"><strong>Los artículos recuperados no responden la pregunta.</strong>'
                      'El modelo leyó los artículos de abajo y no encontró la respuesta en ellos.</div>')
     if not r["refused"]:
-        parts.append(f'<h3>Respuesta</h3><p class="respuesta">{render_answer(r["text"])}</p>')
-    parts.append(f'<p class="meta">Respondido en {seconds:.1f} s</p>')
+        parts.append(f'<p class="respuesta">{render_answer(r["text"])}</p>')
     parts.append(render_sources(hits, r["citations"], tau))
     parts.append("</div>")
     return "".join(parts)
 
 
-EMPTY = ('<div class="resultado hoja"><p class="vacio">Escriba una pregunta o elija un ejemplo. La respuesta aparece aquí, '
-         'junto con los artículos de la norma que la respaldan.</p></div>')
+EMPTY = (f'<div class="resultado hoja inicio">{AGUA}<h2>Escriba su consulta o elija un ejemplo. Así la responde:</h2><ol>'
+         '<li><div><b>Busca en las 7 normas</b>Encuentra los 3 artículos más parecidos a su pregunta.</div></li>'
+         '<li><div><b>Decide si puede responder</b>Si ningún artículo se parece lo suficiente, lo dice en lugar de '
+         'inventar.</div></li>'
+         '<li><div><b>Responde citando el artículo</b>La cita aparece resaltada y el texto del artículo queda abajo '
+         'para que lo verifique.</div></li></ol></div>')
 
 
 def render_progress(status: str, text: str, hits: list[dict], tau: float | None) -> str:
     """Vista mientras se responde: estado, respuesta parcial y los artículos ya recuperados."""
     answer = f'<p class="respuesta cursor">{e(text)}</p>' if text else ""
-    return (f'<div class="resultado hoja" aria-busy="true"><p class="estado" role="status">{e(status)}</p>{answer}'
+    return (f'<div class="resultado hoja" aria-busy="true">{AGUA}{encabezado()}'
+            f'<p class="estado" role="status">{e(status)}</p>{answer}'
             f'{render_sources(hits, [], tau)}</div>')
 
 
@@ -356,10 +423,13 @@ def build_app(retriever_name: str = "dense", fake_generator: bool = False):
     style = {"css": CSS, "head": HEAD, "theme": gr.themes.Base()}
     gr6 = int(gr.__version__.split(".")[0]) >= 6  # Gradio 6 recibe el estilo en launch(); antes, en Blocks()
     with gr.Blocks(title="Asistente de normativa peruana", **({} if gr6 else style)) as demo:
-        gr.HTML(f'<header class="membrete">{EMBLEMA}<div><h1>Asistente de normativa peruana</h1><p>Responde preguntas sobre '
-                'educación universitaria, datos personales y procedimiento administrativo citando el artículo que '
-                'lo respalda. Si la respuesta no está en sus 7 normas, lo dice.</p></div></header>')
-        with gr.Row(equal_height=False):
+        gr.HTML(f'<header class="membrete">{GUILLOCHE}{EMBLEMA}<div class="texto"><h1>Asistente de normativa peruana</h1>'
+                '<p>Responde preguntas sobre educación universitaria, datos personales y procedimiento administrativo '
+                'citando el artículo que lo respalda. Si la respuesta no está en sus normas, lo dice.</p>'
+                f'<div class="datos"><span><b>{len(NORMAS)}</b>normas peruanas</span>'
+                f'<span><b>{len(chunks)}</b>fragmentos indexados</span>'
+                '<span><b>01/12/2026</b>fecha de corte</span></div></div></header>')
+        with gr.Row(equal_height=False, elem_classes="fila-principal"):
             with gr.Column(scale=5, min_width=300, elem_classes="panel-pregunta"):
                 pregunta = gr.Textbox(label="Su pregunta", lines=3, max_lines=6, autofocus=True,
                                       placeholder="Por ejemplo: ¿en cuántos días debe practicarse una notificación?")
@@ -373,9 +443,9 @@ def build_app(retriever_name: str = "dense", fake_generator: bool = False):
                 gr.HTML('<p class="ejemplos-titulo">Consultas de ejemplo</p>')
                 ejemplos = [(q, gr.Button(q, elem_classes="ejemplo", size="sm")) for q in EJEMPLOS]
             with gr.Column(scale=7, min_width=320):
-                salida = gr.HTML(EMPTY)
+                salida = gr.HTML(EMPTY, elem_id="salida")
         gr.HTML(normas_html)
-        gr.HTML(f'<p class="aviso">{AVISO}</p>')
+        gr.HTML(f'<div class="aviso">{ICONO_AVISO}<p style="margin:0">{AVISO}</p></div>')
 
         boton.click(consultar, [pregunta, usar], salida, api_name="consultar", show_progress="hidden")
         pregunta.submit(consultar, [pregunta, usar], salida, api_name=False, show_progress="hidden")

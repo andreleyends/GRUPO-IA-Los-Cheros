@@ -9,7 +9,7 @@
 `app/app.py` reemplaza la interfaz de la Fase 3 sin cambiar el sistema: mismo recuperador, k, τ y modelo, porque
 importa el código de `Sprint2/Fase 3/src`. La idea central es que **la fuente se vea al lado de la respuesta**.
 
-**Identidad visual jurídica.** Membrete con un sello de balanza y doble filete, como un documento oficial. Usa el color
+**Identidad visual jurídica.** Membrete azul noche con un sello de balanza en latón y un guilloché, el grabado de seguridad de títulos y billetes, más los datos del corpus (7 normas, 824 fragmentos, corte al 01/12/2026). La vista inicial explica en tres pasos cómo responde, y la hoja de respuesta lleva el sello como marca de agua. Usa el color
 lacre de los sellos notariales para la acción y la cita, y latón para los avisos. La tipografía es Libre Caslon, la de
 los libros de leyes. Los artículos se muestran con el formato de *El Peruano*: "**Artículo 6.-** *Principio de
 finalidad.* Texto…", bajo el título "Base legal consultada". La lista de normas lleva los códigos N01–N07 del corpus.
@@ -37,7 +37,7 @@ finalidad.* Texto…", bajo el título "Base legal consultada". La lista de norm
 - **Compatibilidad:** mantiene el endpoint `/responder` de la Fase 3, así que `scripts/test_demo.py` sigue
   funcionando.
 
-Capturas en `results/capturas/`: `interfaz_respuesta.png`, `interfaz_rechazo.png` e `interfaz_celular.png`. Se
+Capturas en `results/capturas/`: `interfaz_inicio.png`, `interfaz_respuesta.png`, `interfaz_rechazo.png` e `interfaz_celular.png`. Se
 tomaron en local con BM25 y el generador de prueba, por eso la respuesta es un texto fijo; con Qwen la respuesta es
 real. Para revisar la interfaz sin GPU: `python app/app.py --retriever bm25 --fake-generator`.
 
