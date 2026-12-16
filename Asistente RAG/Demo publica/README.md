@@ -1,6 +1,6 @@
 # Demo pública · Asistente RAG sobre normativa peruana
 
-**Enlace:** https://8f5cb15f6d0223b22b.gradio.live
+**Enlace:** https://6fc7fc05fe0782b337.gradio.live
 
 Demo en Gradio del sistema final (Fase 5): denso multilingual-e5-base + FAISS, k = 3, umbral τ = 0.849 y
 Qwen2.5-1.5B-Instruct en 4 bits. Corre en Google Colab con GPU T4 (`Sprint3/Fase 4/notebooks/Sprint3_Colab.ipynb`).
