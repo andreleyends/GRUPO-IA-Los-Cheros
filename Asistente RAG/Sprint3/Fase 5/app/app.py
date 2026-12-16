@@ -54,7 +54,7 @@ EJEMPLOS = [
     "¿Cuántos días de vacaciones le corresponden a un trabajador?",
 ]
 
-AVISO = ("Este asistente orienta y no reemplaza la asesoría de un abogado. Verifique siempre el artículo citado y "
+AVISO = ("Este sistema orienta y no reemplaza la asesoría de un abogado. Verifique siempre el artículo citado y "
          "su vigencia: las normas están actualizadas al 01/12/2026. Las consultas no se guardan.")
 
 FONTS = ("https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400"
@@ -422,8 +422,8 @@ def build_app(retriever_name: str = "dense", fake_generator: bool = False):
 
     style = {"css": CSS, "head": HEAD, "theme": gr.themes.Base()}
     gr6 = int(gr.__version__.split(".")[0]) >= 6  # Gradio 6 recibe el estilo en launch(); antes, en Blocks()
-    with gr.Blocks(title="Asistente de normativa peruana", **({} if gr6 else style)) as demo:
-        gr.HTML(f'<header class="membrete">{GUILLOCHE}{EMBLEMA}<div class="texto"><h1>Asistente de normativa peruana</h1>'
+    with gr.Blocks(title="Sistema inteligente RAG de normativa peruana", **({} if gr6 else style)) as demo:
+        gr.HTML(f'<header class="membrete">{GUILLOCHE}{EMBLEMA}<div class="texto"><h1>Sistema inteligente RAG de normativa peruana</h1>'
                 '<p>Responde preguntas sobre educación universitaria, datos personales y procedimiento administrativo '
                 'citando el artículo que lo respalda. Si la respuesta no está en sus normas, lo dice.</p>'
                 f'<div class="datos"><span><b>{len(NORMAS)}</b>normas peruanas</span>'

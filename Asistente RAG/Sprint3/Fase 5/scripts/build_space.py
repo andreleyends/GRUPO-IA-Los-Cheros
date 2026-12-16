@@ -41,7 +41,7 @@ pyyaml
 """  # gradio lo instala el Space según sdk_version
 
 README = """---
-title: Asistente RAG normativa peruana
+title: Sistema inteligente RAG de normativa peruana
 emoji: ⚖️
 colorFrom: blue
 colorTo: gray
